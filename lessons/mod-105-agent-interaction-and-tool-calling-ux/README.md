@@ -1,0 +1,46 @@
+# mod-105: Agent Interaction and Tool-Calling UX
+
+**Estimated effort:** 16 hours
+
+The AI-UX surface where the model *acts* — calls tools, modifies state, writes to artefacts, runs multi-step plans — rather than just *responds*. Built directly on top of the confidence / hallucination / streaming / refusal / disclosure discipline from [mod-104](../mod-104-ai-specific-ux-patterns/), extended with the surfaces unique to agents: the chat-plus-canvas split, tool-call cards, authorisation gates, run / trace / replay, agent memory, and voice. The working references the module cites across chapters are [Anthropic Artifacts](https://www.anthropic.com/news/artifacts) and [OpenAI Canvas](https://openai.com/index/introducing-canvas/) for the canvas surface; [Claude's tool-use UI](https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview), [Cursor](https://www.cursor.com/), and [Linear agents](https://linear.app/) for tool-call and run surfaces; [ChatGPT Memory](https://openai.com/index/memory-and-new-controls-for-chatgpt/) for memory; and the [OpenAI Realtime API](https://openai.com/index/introducing-the-realtime-api/) + [LiveKit Agents](https://docs.livekit.io/agents/) lineage for voice.
+
+## Learning objectives
+
+- Design the agent chat-plus-canvas surface — Anthropic-Artifacts-style side-by-side UX, when to fork a canvas, when to inline-render, when to leave it in the chat.
+- Design tool-call UI — tool-call cards, parameters display, result rendering, failure modes, 'what the agent is about to do' preview, authorisation gates for high-impact actions (send email, charge card, delete data).
+- Design run / trace / replay surfaces — expose multi-step reasoning without overwhelming, show the retries and backtracks, let the user interrupt / correct / rewind; model Cursor and Linear agent patterns as working references.
+- Design agent memory UX — surfaces for 'what the agent knows about you', consent and deletion affordances, the recall / context-window boundary made visible; coordinate with [`ai-privacy-engineer-learning`](../../../ai-privacy-engineer-learning/) on consent flows.
+- Design voice-agent UX — barge-in, turn-taking, latency tolerance, visual-when-headless companions, error states when speech recognition fails; coordinate with [`voice-agent-engineer-learning`](../../../voice-agent-engineer-learning/) (peer, level 25) on the voice stack.
+- Depth-cap: consumer / prosumer / developer-tool agent surfaces. Frontier-agent deeper safety-UX research is linked out to [`agentic-safety-engineer`](../../../agentic-safety-engineer-learning/) (level 40).
+
+## Chapters
+
+1. [Chapter 01 — The Chat-Plus-Canvas Surface](01-chat-plus-canvas-surface.md). The two-pane layout — conversation on one side, artefact (canvas) on the other — that the industry converged on around Anthropic Artifacts and OpenAI Canvas. When to inline-render, when to open a canvas, when to fork vs. edit-in-place, when the canvas is primary (coding and research agents) and the chat is the accessory. Co-streaming across panes, references-across-panes as a click not prose, mobile-narrow collapse, accessibility of a two-pane surface.
+2. [Chapter 02 — Tool-Call UI, Previews, and Authorisation Gates](02-tool-call-ui-and-authorisation.md). The tool-call card as the primitive (collapsed / expanded / in-progress altitudes). Parameters display, result rendering, failure modes (errored, timed out, unexpected shape, rate-limited, permission-denied). The "about to do" preview — narrated vs. preview-and-approve. A five-tier impact taxonomy (read-only → low write → reversible → irreversible → destructive/financial) mapped to five gates. Auto-accept modes, OAuth-style tool consent, MCP as the source of presentation metadata, prompt-injection provenance.
+3. [Chapter 03 — Run, Trace, Replay, and the Interrupt Loop](03-run-trace-replay-and-interrupt.md). The run surface — step list, current-step marker, honest retries and backtracks. Interrupt / correct / rewind as three distinct interventions (one-keystroke interrupt, mid-run correction, state-restoring rewind). The trace as an auditable record after the run; replay as the interactive form. Long-run management (elapsed, remaining, cost, cap). Sharing runs as a first-class social surface. Interrupt as a safety feature.
+4. [Chapter 04 — Agent Memory, Consent, and the Context Boundary](04-agent-memory-and-consent.md). Three kinds of memory (session, project, long-term personal) and the CRUD memory surface. Capture with consent (inline chip, batched review, pre-capture ask), deletion as prominent as save, right-to-erasure. The context-window boundary made visible — composer chips, used-memory annotations, "memory off" and temporary chat modes. Multi-user contexts, companion-app caveats, GDPR anchors; coordinate with [`ai-privacy-engineer-learning`](../../../ai-privacy-engineer-learning/).
+5. [Chapter 05 — Voice-Agent UX — Barge-In, Turn-Taking, Latency](05-voice-agent-barge-in-and-turn-taking.md). Turn-taking (end-of-turn detection, grace period, overlap management). Barge-in as the default, nearly instant, committing to listening, with narrow safety-critical exceptions. Latency budgets tighter than text (TTFA 400–800 ms). Visual-when-headless companions. Error states (misheard, no transcription, low confidence, ambient noise, refusals over voice, mode mismatch). Consent and bystander awareness; coordinate with [`voice-agent-engineer-learning`](../../../voice-agent-engineer-learning/).
+6. [Chapter 06 — Depth Cap — Consumer, Prosumer, Developer-Tool](06-consumer-prosumer-devtool-depth-cap.md). The three altitudes and how each chapter-1–5 surface renders differently at each. Where the Founding Designer stops — frontier safety-UX to [`agentic-safety-engineer`](../../../agentic-safety-engineer-learning/), voice stack to [`voice-agent-engineer-learning`](../../../voice-agent-engineer-learning/), guardrail backend to [`ai-risk-engineer-learning`](../../../ai-risk-engineer-learning/), privacy engineering to [`ai-privacy-engineer-learning`](../../../ai-privacy-engineer-learning/), platform engineering to the agent-infrastructure track. Diagnostic for picking an altitude; common cross-altitude anti-patterns; small-team pragmatics.
+
+## Exercises
+
+1. [Exercise 01 — Chat-Plus-Canvas Surface Exploration](exercises/exercise-01-chat-plus-canvas-surface-exploration.md). Audit three live chat-plus-canvas products, then design the canvas surface for one of your own. Produce the inline-vs-canvas rules, the fork-vs-edit decision map, and a hi-fi mockup set. ~3 hours.
+2. [Exercise 02 — Tool-Call Card Pattern Library](exercises/exercise-02-tool-call-card-pattern-library.md). Produce a tool-call card pattern library for one agent product — collapsed / expanded / in-progress / errored for five tool types — plus the authorisation-gate pattern at each of five impact tiers. ~3 hours.
+3. [Exercise 03 — Run, Trace, Replay Review UX](exercises/exercise-03-run-trace-replay-review-ux.md). Design the run surface, trace export, and replay for an agent run. Produce the hi-fi for a 12-step run including one retry and one backtrack, and the shareable-trace export. ~3 hours.
+4. [Exercise 04 — Agent Memory Surface and Consent](exercises/exercise-04-agent-memory-surface-and-consent.md). Produce the full memory-management surface for one agent product — CRUD list, capture chip, deletion flow, context boundary — mapped to GDPR Articles 15 / 16 / 17. ~3 hours.
+5. [Exercise 05 — Voice-Agent Barge-In and Turn-Taking UX](exercises/exercise-05-voice-agent-barge-in-and-turn-taking-ux.md). Design the voice-agent interaction flow — turn-taking, barge-in, companion visual, error recovery — for one agent product. Produce a scripted dialogue and a state machine for turn / barge / recovery. ~2 hours.
+6. [Exercise 06 — High-Impact Action Approval Gate](exercises/exercise-06-high-impact-action-approval-gate.md). Design the authorisation-gate stack for three high-impact agent actions (send email, charge payment, delete data). Produce a tier-mapping, three approval mockups, an auto-accept toggle, and a coordination memo for the guardrail-backend counterpart. ~2 hours.
+
+## Resources
+
+- [`resources.md`](resources.md) — primary and authoritative references grouped by chapter.
+- [`labs/`](labs/) — long-form labs (currently none for this module).
+- [`quizzes/`](quizzes/) — knowledge checks (currently none for this module).
+
+## Prerequisites
+
+See the track-level [PREREQUISITES.md](../../PREREQUISITES.md). This module assumes you have completed [mod-101](../mod-101-founding-designer-position-and-ai-startup-operating-cadence/) through [mod-104](../mod-104-ai-specific-ux-patterns/), or have equivalent working familiarity. In particular, the confidence, citation, streaming, refusal, and disclosure surfaces from [mod-104](../mod-104-ai-specific-ux-patterns/) are the ground this module builds on; the two-pane canvas, tool-call cards, run surfaces, memory, and voice are all elaborations of those patterns in the agent setting.
+
+## Next module
+
+After mod-105, proceed to [`mod-106-founding-stage-brand-identity`](../mod-106-founding-stage-brand-identity/) — brand, typography, voice, and naming decisions for a founding-stage AI product. The agent surfaces from this module need an identity layer on top; mod-106 is where that identity work lives.

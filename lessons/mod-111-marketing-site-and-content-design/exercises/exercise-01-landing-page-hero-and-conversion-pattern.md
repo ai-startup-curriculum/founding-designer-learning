@@ -1,0 +1,99 @@
+# exercise-01: Landing Page Hero And Conversion Pattern
+
+**Estimated effort:** 2 hours
+
+## Objective
+
+Design a full founding-stage marketing homepage end-to-end — hero, feature band, social proof, FAQ, CTA pair, footer — grounded in [chapter 02](../02-landing-page-hero-and-conversion.md). Pick a hero shape (demo-first, docs-first, or video-first) and defend it; pick a CTA pattern (self-serve vs. request-access) and defend it; pick an audience split (single-audience, dual-audience, or enterprise-pivot) and defend it. Deliverable is a Figma file (or equivalent) in light + dark themes plus a short critique memo.
+
+The exercise is scoped to one homepage. Pricing design is scoped out (see [mod-110 exercise 01](../../mod-110-pricing-onboarding-and-activation-design/exercises/exercise-01-pricing-page-tier-layout-drill.md)); docs design is scoped to [exercise 02](exercise-02-docs-and-quickstart-ia.md).
+
+## Prerequisites
+
+- Read [chapter 01 — The Marketing Site as a Founding-Stage Surface](../01-marketing-site-surface.md) and [chapter 02 — Landing Page Hero and Conversion Pattern](../02-landing-page-hero-and-conversion.md).
+- Pick one of: (a) your actual founding-stage product, (b) a chosen reference AI product you want to redesign, or (c) the fictional product **Groundline** — an agent-evaluation harness for teams shipping LLM features, with a Python and TypeScript SDK and a hosted dashboard.
+- A design tool (Figma recommended) with the design-system tokens from [mod-107](../../mod-107-design-system-and-tokens-at-small-team-scale/) <!-- needs-research: confirm mod-107 slug --> available, or a project-scoped stand-in.
+- Access to competitor homepages at [Linear](https://linear.app/) <!-- needs-research: confirm URL -->, [Vercel](https://vercel.com/) <!-- needs-research: confirm URL -->, [Stripe](https://stripe.com/) <!-- needs-research: confirm URL -->, [Resend](https://resend.com/) <!-- needs-research: confirm URL -->, [Anthropic](https://www.anthropic.com/) <!-- needs-research: confirm URL -->, [v0](https://v0.dev/) <!-- needs-research: confirm URL -->, open in separate tabs for scan reference.
+
+## Problem statement
+
+The founder has asked you to ship the homepage in a sprint. The product is live, developer-facing, has a free tier and a paid tier (placeholder pricing), and will have an enterprise motion by month three but does not yet. There is no existing homepage.
+
+The specific question: **does the homepage in its first-shipped form honestly answer the three visitor jobs (curious reader, evaluator, forwarder) and does the hero pattern match the shape of the product?**
+
+## Requirements
+
+### Part 1 — pick the hero shape and audience split (~15 min)
+
+Document these choices in writing *before* opening the design tool.
+
+- **Hero shape.** Demo-first, docs-first, or video-first — per chapter 02. Write two to three sentences arguing the pick against your product's shape (one legible interaction? developer-facing with an API? multi-step workflow?). Note any constraints you're accepting (a demo endpoint will need rate-limiting; a video needs re-shooting cadence; a code snippet needs to stay current).
+- **Audience split.** Single-audience (one path), dual-audience (two CTAs, one page), or developer-first-with-enterprise-pivot. Argue the pick in one paragraph.
+- **CTA pair.** Primary (self-serve or request-access) and secondary (read the docs, book a demo, see how it works, view on GitHub, watch a demo). One sentence per choice.
+
+### Part 2 — design the hero (~30 min)
+
+Design the top 600 vertical pixels of the homepage at desktop (1440 px wide) and mobile (375 px wide), in both light and dark themes. At minimum:
+
+- **Category pre-headline** (if used): one phrase naming the category.
+- **Headline:** six to twelve words, verb-forward, names the transformation.
+- **Subhead:** one to two sentences, 15–30 words.
+- **Hero visual:** the chosen shape — a live demo embed sketch (what surface, what input, what output), a code snippet (six to twelve lines, in the primary language, syntax-highlighted), or a product-recording placeholder with duration noted.
+- **Primary CTA** with the chosen verb; secondary CTA with the chosen verb.
+- **Top nav:** logo, 3–5 links (likely `Docs`, `Pricing`, `Changelog`, and one of `Blog` / `Customers` / `Enterprise` if applicable), one sign-in / sign-up control. Verify the nav shape is sustainable per [chapter 01](../01-marketing-site-surface.md)'s pitfalls (no empty `Enterprise` link on a product without enterprise, etc.).
+
+### Part 3 — design the three sections below the hero (~45 min)
+
+- **Feature band.** Three to five features. Each has: icon or small illustration, verb-forward heading, two-sentence description. No icon-strip-only layout; no six-feature grid.
+- **Social proof.** Pick one shape: logo strip, named testimonials (1–2), or metric callout. If no honest social proof exists yet, *omit the section* and note the omission in the critique memo.
+- **FAQ.** Four to eight questions. At minimum cover: what is it, who is it for, how does it compare to the nearest adjacent tool, do you use my data to train models, pricing (one-line + link to `/pricing`), how to contact you. Each answer deep-linkable (anchor ID on each question) and 2–4 sentences. Accordion pattern (Radix `Collapsible` or [APG `Disclosure`](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/) <!-- needs-research: confirm APG Disclosure URL -->).
+
+### Part 4 — design the footer (~15 min)
+
+Four columns per chapter 01. Each column has 3–5 links. Columns empty of real surfaces are *omitted*, not padded with placeholders. Plus:
+
+- Logomark + one-line tagline on the left.
+- Social icons on the right — only the ones that have real activity.
+- Copyright line, small, bottom row.
+
+### Part 5 — write the critique memo (~15 min)
+
+A 400–600 word memo arguing the homepage decisions against the three visitor jobs. Structure:
+
+- **The three visitor jobs** (curious reader, evaluator, forwarder) — one paragraph each on what each visitor lands on, what above the fold answers them, what below the fold reassures, which URL they go to next.
+- **Hero shape rationale.** Why demo / docs / video, and the specific trade-offs accepted.
+- **CTA pair rationale.** Why self-serve or request-access as primary; why the specific secondary.
+- **Audience split rationale.** How the page handles the developer and enterprise audiences; where they diverge in the IA; whether an `/enterprise` landing page exists in month-three plans.
+- **What you cut.** At least two sections considered and rejected (hero re-pitch, customer-case-studies archive carousel, testimonials wall, feature comparison matrix, newsletter signup) with a sentence each on why.
+
+## Starter guidance
+
+- **Sketch first, colour later.** Figma rectangles with placeholder text. Argue the structure before committing to typography.
+- **Open 3 competitor homepages side by side.** Scan each: what's the hero shape, what does the headline say, what's the primary CTA. Note the strongest homepages' similarities. Your homepage should be a sensible middle of the ones you compared, not a copy of any one.
+- **Write the headline eight different ways.** Keep the one that names the *transformation* in the fewest words. A good headline is usually the fifth draft, not the first.
+- **Verify the hero in both themes together.** Light-only hero designs often hide dark-mode contrast fails behind brand-color-on-dark gradients. Test contrast on the headline, the CTA, and the feature-band icons.
+- **Check the fold.** The visible part on a 1440 × 900 laptop monitor must include the headline, subhead, primary CTA, and enough of the hero visual to be recognizable. If anything load-bearing slips below, resize.
+- **The mobile hero is a distinct design, not a resize.** The hero visual usually stacks below the headline; the CTA is usually full-width; the nav is a hamburger. Design this explicitly.
+- **Do not ship empty sections.** If social proof is absent, omit. If no case studies exist, omit. "Trusted by" with four unknown logos is worse than no logos.
+
+## Acceptance criteria
+
+The exercise is complete when:
+
+- A Figma file (or equivalent) contains the full homepage at desktop (1440 px) and mobile (375 px) widths, in light and dark themes.
+- Hero includes category pre-headline (if chosen), headline, subhead, chosen hero visual with the correct shape (demo / docs / video), primary + secondary CTAs with verbs that match visitor intent, and top nav.
+- Feature band with 3–5 features, each with icon / illustration + verb-forward heading + two-sentence description.
+- Social proof present *with honest content* or deliberately omitted (and the omission noted in the memo).
+- FAQ with 4–8 questions covering the six founding-stage topics plus product-specific ones; accordion pattern; deep-linkable.
+- Footer with four columns (or fewer if columns are honest about being empty), real social icons, copyright line.
+- Critique memo (400–600 words) covers three visitor jobs, hero-shape rationale, CTA-pair rationale, audience-split rationale, what you cut.
+- All text / non-text pairings in both themes meet WCAG 2.2 AA contrast per [mod-109](../../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 slug -->.
+- No `TBD`, `lorem ipsum`, or placeholder-only sections — every section either ships or is honestly omitted with a note.
+
+## Stretch goals
+
+- **Design the `/enterprise` dedicated landing page** that the developer-first homepage's enterprise pivot leads to. Different language (per chapter 02's vocabulary swap), security-first framing, "Contact sales" CTA. Covered at founding-stage shape.
+- **Design the OG image** for the homepage using the chapter 05 template. 1200 × 630. Verify it renders as a Slack preview.
+- **A/B test candidates.** List 2–3 A/B test candidates worth running on the hero when traffic justifies it — different headline, different hero visual, different primary CTA. Hypothesis and primary metric per surface.
+- **A prototype of the hero in code.** Build the hero as a React component (or Framer / v0 prototype) and deploy to a staging URL. Reveal any design decisions that don't survive the code pass.
+- **Monthly re-skin plan.** A month-by-month shape of how the homepage evolves (month one: launch; month three: add `/customers` card when there are case studies; month six: first homepage refresh when a dedicated marketing designer is hired). Pulls forward from [chapter 06](../06-depth-cap-and-handoff.md).
