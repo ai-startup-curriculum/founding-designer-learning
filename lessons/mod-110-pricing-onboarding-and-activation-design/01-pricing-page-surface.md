@@ -4,7 +4,7 @@
 
 The pricing page is the **highest-leverage single page a founding-stage SaaS ships**. It is the page the enterprise champion forwards to procurement, the page the self-serve visitor lands on from a Hacker News post, the page the investor opens before the second meeting. It converts or it does not. The founder is not going to rebuild the model-of-the-business between the first visit and the signup click — but the pricing page can either land the model clearly in thirty seconds or send the visitor away to assume the product is "probably enterprise".
 
-The Founding Designer does not set the pricing or pick the packaging tiers — that work lives with the founders and the peer [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) <!-- needs-research: confirm startup-product-gtm-curriculum repo URL --> ([chapter 06](06-ownership-boundary-with-gtm.md) draws that line). What the Founding Designer *owns* is the **pricing page as a surface** — the tier card layout, the model framing, the feature-comparison table, the contact-sales pivot, and the FAQ shape. The quality of that surface is often the difference between a confused bounce and a self-serve signup.
+The Founding Designer does not set the pricing or pick the packaging tiers — that work lives with the founders and the peer [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) ([chapter 06](06-ownership-boundary-with-gtm.md) draws that line). What the Founding Designer *owns* is the **pricing page as a surface** — the tier card layout, the model framing, the feature-comparison table, the contact-sales pivot, and the FAQ shape. The quality of that surface is often the difference between a confused bounce and a self-serve signup.
 
 This chapter walks six sections.
 
@@ -15,7 +15,7 @@ This chapter walks six sections.
 - **The contact-sales pivot.** Where self-serve ends and "talk to us" begins.
 - **The FAQ shape.** The six questions every founding-stage pricing page answers.
 
-The reference points are the [OpenView 2023 SaaS Benchmarks Report](https://openviewpartners.com/benchmarks/) <!-- needs-research: confirm current OpenView benchmarks URL and most-recent published year, note that OpenView wound down in 2023 and the research was republished under new ownership --> and the usage-based pricing work OpenView published before the firm wound down, together with the [Stripe Atlas pricing guides](https://stripe.com/atlas/guides) <!-- needs-research: confirm current Stripe Atlas Guides URL -->. Comparison patterns throughout are drawn from publicly-observable pricing pages at [Linear](https://linear.app/pricing) <!-- needs-research: confirm Linear pricing URL and current structure -->, [Vercel](https://vercel.com/pricing) <!-- needs-research: confirm Vercel pricing URL -->, [Stripe](https://stripe.com/pricing) <!-- needs-research: confirm Stripe pricing URL -->, [OpenAI](https://openai.com/api/pricing/) <!-- needs-research: confirm OpenAI API pricing URL -->, and [Anthropic](https://www.anthropic.com/pricing) <!-- needs-research: confirm Anthropic pricing URL --> — treat those as live references that may have changed since authoring.
+The reference points are the OpenView SaaS Benchmarks Reports (last published for 2023 before the firm wound down; the PDF is widely mirrored but the original URL is no longer live) and the usage-based pricing work OpenView published before the firm wound down, together with the [Stripe Atlas guides](https://stripe.com/atlas/guides). Comparison patterns throughout are drawn from publicly-observable pricing pages at [Linear](https://linear.app/pricing), [Vercel](https://vercel.com/pricing), [Stripe](https://stripe.com/pricing), [OpenAI](https://platform.openai.com/docs/pricing), and [Anthropic](https://claude.com/pricing) — treat those as live references that may have changed since authoring.
 
 ## What the pricing page is for
 
@@ -35,7 +35,7 @@ The first design decision is not "what are the tiers" — it is **which pricing 
 
 ### Usage-based (per unit of product value)
 
-The customer pays as they use — per API call, per token, per message, per MB ingested, per automation run. Common in AI products where the cost of serving scales with usage. [OpenView's 2023 report](https://openviewpartners.com/2023-saas-benchmarks-report/) <!-- needs-research: confirm OpenView 2023 SaaS Benchmarks Report URL and whether the research is still accessible post-OpenView wind-down --> documented usage-based pricing continuing its multi-year rise across the SaaS category and adopted by 61% of the sample at one point. AI-era startups ([OpenAI API](https://openai.com/api/pricing/) <!-- needs-research: confirm URL -->, [Anthropic API](https://www.anthropic.com/pricing) <!-- needs-research: confirm URL -->, [Replicate](https://replicate.com/pricing) <!-- needs-research: confirm Replicate pricing URL -->) ship almost exclusively usage-based.
+The customer pays as they use — per API call, per token, per message, per MB ingested, per automation run. Common in AI products where the cost of serving scales with usage. OpenView's 2023 SaaS Benchmarks Report (published jointly with Paddle before OpenView wound down, and now circulated only via mirrored PDFs) documented usage-based pricing continuing its multi-year rise across the SaaS category. AI-era startups ([OpenAI API](https://platform.openai.com/docs/pricing), [Anthropic API](https://docs.anthropic.com/en/docs/about-claude/pricing), [Replicate](https://replicate.com/pricing)) ship almost exclusively usage-based.
 
 **Surface consequences.**
 
@@ -55,7 +55,7 @@ The customer pays per team member. Standard for B2B collaboration tools (Linear,
 
 ### Flat / fixed-tier (per workspace or per plan)
 
-The customer pays a fixed price per plan, with usage and seats bundled. Common in mid-market SaaS ([Linear's tiers](https://linear.app/pricing) have a mix <!-- needs-research: confirm Linear pricing mix of flat and per-seat as of authoring -->) and some freemium products.
+The customer pays a fixed price per plan, with usage and seats bundled. Common in mid-market SaaS ([Linear's tiers](https://linear.app/pricing) combine a flat Free plan with per-seat paid tiers and a custom Enterprise row) and some freemium products.
 
 **Surface consequences.**
 
@@ -233,7 +233,7 @@ Beyond those six, add 3–7 product-specific questions — common ones for AI pr
 - **Deep-linkable.** `#billing`, `#refund`, `#trial`. Sales and support should be able to send a link straight to the relevant answer.
 - **Each answer is 2–4 sentences.** Longer answers are a signal that the pricing is confusing — fix the pricing model, not the FAQ.
 - **"Still have questions?" footer** with the sales / support contact. Captures the long-tail.
-- **Accessibility floor applies.** The accordion is a Radix `Collapsible` or APG `Disclosure` pattern ([mod-109 chapter 02](../mod-109-accessibility-and-inclusive-design/02-aria-authoring-practices-and-radix.md) <!-- needs-research: confirm mod-109 chapter 02 slug -->). Buttons, not divs; `aria-expanded` live; keyboard navigation.
+- **Accessibility floor applies.** The accordion is a Radix `Collapsible` or APG `Disclosure` pattern ([mod-109 chapter 02](../mod-109-accessibility-and-inclusive-design/02-aria-authoring-practices-and-radix.md)). Buttons, not divs; `aria-expanded` live; keyboard navigation.
 
 ## What the pricing page is *not*
 
