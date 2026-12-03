@@ -4,9 +4,9 @@
 
 The pricing page converts a cold visitor to a free account ([chapter 01](01-pricing-page-surface.md)). The onboarding funnel converts an account to an activated user ([chapter 02](02-activation-funnel-first-session.md)). This chapter is the **third conversion surface**: the moment inside the product where an activated free user hits a boundary and is offered the paid plan — and the mirror-image moment where a paying user tries to cancel.
 
-Both surfaces are design-sensitive. A badly-designed upgrade moment either converts no one (too hidden) or trains the user to hate the product (too aggressive). A badly-designed cancellation flow either loses customers it could have saved (no save-attempt at all) or traps them (a "Roach Motel" dark pattern that the [FTC's 2024 Click-to-Cancel rule](https://www.ftc.gov/legal-library/browse/rules/negative-option-rule) <!-- needs-research: confirm FTC Click-to-Cancel final rule URL and current status given 2024 court challenges --> and the [EU Consumer Rights Directive](https://eur-lex.europa.eu/eli/dir/2011/83/oj) <!-- needs-research: confirm EU CRD URL --> now explicitly ban).
+Both surfaces are design-sensitive. A badly-designed upgrade moment either converts no one (too hidden) or trains the user to hate the product (too aggressive). A badly-designed cancellation flow either loses customers it could have saved (no save-attempt at all) or traps them (a "Roach Motel" dark pattern that the FTC's 2024 [Click-to-Cancel amendments to the Negative Option Rule](https://www.ftc.gov/legal-library/browse/rules/negative-option-rule) targeted — though the Eighth Circuit vacated the rule in July 2025 on procedural grounds and the FTC has since re-opened rulemaking — and that the [EU Consumer Rights Directive (2011/83/EU)](https://eur-lex.europa.eu/eli/dir/2011/83/oj) and related EU consumer-protection regimes constrain in parallel).
 
-The Founding Designer owns both surfaces as design artefacts, not as business policy. The decision about *which features sit behind the paywall, what the hard caps are, how long the trial is* is a pricing-strategy decision ([chapter 06](06-ownership-boundary-with-gtm.md) draws the line with [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) <!-- needs-research: confirm peer repo URL -->). The *moment design* — when the upsell appears, what it says, how the user clears it, how they cancel without being trapped — is this chapter.
+The Founding Designer owns both surfaces as design artefacts, not as business policy. The decision about *which features sit behind the paywall, what the hard caps are, how long the trial is* is a pricing-strategy decision ([chapter 06](06-ownership-boundary-with-gtm.md) draws the line with [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum)). The *moment design* — when the upsell appears, what it says, how the user clears it, how they cancel without being trapped — is this chapter.
 
 The chapter walks:
 
@@ -17,7 +17,7 @@ The chapter walks:
 - **Retention-friendly deactivation.** Cancel flow; pause-instead; the dark-pattern taxonomy and the legal baseline.
 - **AI-specific upgrade moments.** Token limits, model-tier upgrades, context-window caps, memory and personalisation surfaces.
 
-Reference work: [Nielsen Norman Group on upsell UX](https://www.nngroup.com/) <!-- needs-research: confirm Nielsen Norman Group has written material on in-product upsell patterns -->, [Harry Brignull's *Deceptive Patterns* taxonomy](https://www.deceptive.design/) <!-- needs-research: confirm deceptive.design URL, previously darkpatterns.org -->, the FTC and EU rules cited above, and publicly-observable upgrade moments at [Dropbox](https://www.dropbox.com/) <!-- needs-research: confirm Dropbox limit-reached moment -->, [Figma](https://www.figma.com/) <!-- needs-research: confirm Figma limit-reached moment -->, [Vercel](https://vercel.com/) <!-- needs-research: confirm Vercel overage moment -->, and [Linear](https://linear.app/) <!-- needs-research: confirm Linear upgrade moment -->.
+Reference work: Nielsen Norman Group on [modal and nonmodal dialogs for upsell](https://www.nngroup.com/articles/modal-nonmodal-dialog/) and selling-strategy UX, [Harry Brignull's *Deceptive Patterns* taxonomy at deceptive.design](https://www.deceptive.design/) (formerly darkpatterns.org), the FTC and EU rules cited above, and publicly-observable upgrade moments at [Dropbox](https://www.dropbox.com/) (persistent-but-dismissible storage-limit prompt), [Figma](https://www.figma.com/) (3-file Starter cap), [Vercel](https://vercel.com/) (spend-management thresholds and bandwidth overages), and [Linear](https://linear.app/) (250-issue Free cap).
 
 ## The contextual upsell
 
@@ -54,7 +54,7 @@ The first two are high-intent moments; the upsell converts there at multiples of
 - **The persistent nag banner.** A "Upgrade to Pro!" banner that lives in the top chrome forever. The user learns to ignore it; worse, they learn to associate the product with being sold to.
 - **The modal on every third page load.** Users exit the tab.
 - **The upsell dressed as a product tour.** "Click here to try the new export feature!" — click → modal → "You need to upgrade." Trains the user not to click anything.
-- **The upsell that cannot be dismissed on a mobile viewport.** The "X" button is behind the keyboard; the user cannot escape. Acceptance review ([mod-108](../mod-108-prototyping-with-ai-and-code-handoff/) <!-- needs-research: confirm mod-108 handoff chapter --> ) catches this.
+- **The upsell that cannot be dismissed on a mobile viewport.** The "X" button is behind the keyboard; the user cannot escape. Acceptance review ([mod-108 chapter 05](../mod-108-prototyping-with-ai-and-code-handoff/05-handoff-contract-dev-mode-and-done-done.md)) catches this.
 - **Comparative framing that insults the current plan.** "Still on Free?" is a bad headline. The user is not "still" on anything; they are on a valid product tier.
 
 ### Writing the upsell copy
@@ -65,7 +65,7 @@ The copy carries most of the weight. A rough template:
 > \<What the limit or feature is\>. \<The one or two plan-relevant features\>.
 > \[Upgrade to \<plan\> — $\<price\>\]  \[Not now\]
 
-Warm, specific, honest. The anti-pattern is marketing register ("Unlock more!", "Supercharge!"). The brand voice work from [mod-106](../mod-106-founding-stage-brand-identity/) <!-- needs-research: confirm mod-106 chapter on voice --> applies here as much as anywhere; the upsell is a voice test.
+Warm, specific, honest. The anti-pattern is marketing register ("Unlock more!", "Supercharge!"). The brand voice work from [mod-106 chapter 03](../mod-106-founding-stage-brand-identity/03-typographic-voice.md) applies here as much as anywhere; the upsell is a voice test.
 
 ## Usage-approaching-limit
 
@@ -94,7 +94,7 @@ If the limit is daily, the meter resets daily. If monthly, monthly. The bar must
 
 ### Accessibility floor
 
-The usage meter is informational; screen-reader users need the number too. The `<progress>` element is the native fit, with `aria-valuetext` carrying the human-readable value ("50 of 100 messages used this month"). [mod-109 chapter 01](../mod-109-accessibility-and-inclusive-design/01-wcag-22-aa-baseline.md) <!-- needs-research: confirm mod-109 chapter 01 slug --> floor applies.
+The usage meter is informational; screen-reader users need the number too. The `<progress>` element is the native fit, with `aria-valuetext` carrying the human-readable value ("50 of 100 messages used this month"). [mod-109 chapter 01](../mod-109-accessibility-and-inclusive-design/01-wcag-22-aa-baseline.md) floor applies.
 
 ## Hard paywall vs. soft paywall
 
@@ -150,7 +150,7 @@ Pick one with the founders. A product with a free tier should default to expiry-
 
 ## Retention-friendly deactivation
 
-The cancellation flow is a design surface. It is also a regulated one — the [FTC's Click-to-Cancel rule](https://www.ftc.gov/legal-library/browse/rules/negative-option-rule) <!-- needs-research: confirm current status of FTC Click-to-Cancel final rule given 2024 legal challenges and whether it is in force at time of authoring --> requires that cancelling is as easy as signing up, and the EU's Consumer Rights Directive and various member-state consumer-protection regimes prohibit the dark-pattern shapes below. Counsel sign-off before shipping is mandatory.
+The cancellation flow is a design surface. It is also a regulated one. The FTC's [Click-to-Cancel amendments to the Negative Option Rule](https://www.ftc.gov/legal-library/browse/rules/negative-option-rule), finalised in October 2024, would have required that cancelling be as easy as signing up; the Eighth Circuit vacated that final rule on procedural grounds in July 2025, and the FTC has since re-opened rulemaking — so at time of reading, the federal rule is *not* in force, but the FTC continues to bring Section 5 enforcement actions against subscription dark patterns, and the EU's Consumer Rights Directive and various member-state consumer-protection regimes continue to prohibit the dark-pattern shapes below. Counsel sign-off before shipping is mandatory.
 
 ### The honest cancel flow
 
@@ -188,7 +188,7 @@ The rule of thumb: **one save attempt, one click to skip past it, honest copy.**
 
 ### The dark-pattern taxonomy to avoid
 
-Reference [Harry Brignull's taxonomy at deceptive.design](https://www.deceptive.design/) <!-- needs-research: confirm URL --> for the full list. The ones most often seen in cancel flows:
+Reference [Harry Brignull's taxonomy at deceptive.design](https://www.deceptive.design/) (formerly darkpatterns.org) for the full list. The ones most often seen in cancel flows:
 
 - **Roach Motel.** Easy to sign up, hard to cancel. The whole shape of the flow being legally defective.
 - **Confirmshaming.** "Are you sure? You'll lose access to \<features\>. [Cancel my account] [Keep my benefits]". The decline button is written to shame the user.
@@ -200,7 +200,7 @@ Every one of these shows up on competitor products. Every one is a brand liabili
 
 ### The Fogg-model of a save attempt
 
-A frame worth thinking in: [BJ Fogg's Behaviour Model](https://behaviormodel.org/) <!-- needs-research: confirm behaviormodel.org URL --> says behaviour requires motivation × ability × prompt. The user cancelling is prompted and able; what dropped is motivation. A save attempt that raises motivation (reminding them of value, offering a smaller plan) is legitimate. One that **reduces ability** (adding friction, hiding the cancel button) is a dark pattern.
+A frame worth thinking in: [BJ Fogg's Behaviour Model](https://behaviormodel.org/) (B = MAP) says behaviour requires motivation × ability × prompt. The user cancelling is prompted and able; what dropped is motivation. A save attempt that raises motivation (reminding them of value, offering a smaller plan) is legitimate. One that **reduces ability** (adding friction, hiding the cancel button) is a dark pattern.
 
 ## The AI-specific upgrade moments
 

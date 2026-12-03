@@ -30,7 +30,7 @@ The team cannot improve activation if the team has not named what counts as acti
 - **Causal, not vanity.** Correlates with 30-day retention or paid conversion. "Logged in" rarely is; "sent a message that got a response" usually is.
 - **Reachable in one session.** The whole funnel-wiring point is to set a bar that a well-onboarded new user can clear in the first 20 minutes. "Used the product daily for a week" is not an activation metric — it is retention.
 
-A widely cited public example is **Slack's "2,000 messages in a team"** threshold — the point at which retention curves flatten. <!-- needs-research: confirm original source for the Slack 2,000-messages number; attributed to Stewart Butterfield in First Round Review pieces but verify before citing in production work -->. The number is team-level not user-level; the design implication — every onboarding decision pushes toward getting a new team to 2,000 messages fast — is the pattern.
+A widely cited public example is **Slack's "2,000 messages in a team"** threshold — the point at which retention curves flatten, attributed to Stewart Butterfield in interviews ("any team that has exchanged 2,000 messages has really tried Slack"). The number is team-level not user-level; the design implication — every onboarding decision pushes toward getting a new team to 2,000 messages fast — is the pattern.
 
 ### Finding the number when data is thin
 
@@ -60,7 +60,7 @@ Every onboarding decision costs time. The **time-to-value (TTV)** budget — min
 
 A rough founding-stage target: **first value inside 5 minutes of signup, with less than 90 seconds of mandatory setup before the user is in the product.** Products that miss this bar bleed. Some concrete implications.
 
-- **"Verify your email before you can start" is a 5–30 minute delay that costs 20–40% of signups** <!-- needs-research: confirm published benchmark; often cited by email-verification vendors but needs a primary source -->. Fine for products with a security-sensitive posture; not fine for a self-serve AI product. The pattern that works: let the user in immediately; verify email in the background; block only sensitive actions (payment, invites) until verified.
+- **"Verify your email before you can start" is a 5–30 minute delay that costs a meaningful share of signups** (vendor-reported completion rates typically fall in the 60–80% band, with the hard-gate loss shaped by inbox latency and user context). Fine for products with a security-sensitive posture; not fine for a self-serve AI product. The pattern that works: let the user in immediately; verify email in the background; block only sensitive actions (payment, invites) until verified.
 - **"Install the CLI / IDE extension / browser extension" is a 2–10 minute delay.** If your product ships through an extension, assume half of users never install it in-session. Ship a web fallback or a skip-for-now path.
 - **"Fill 12 fields of profile before you can use the product"** is a conversion killer. Ask for the three fields the first session actually needs; collect the rest on demand later.
 
@@ -90,8 +90,8 @@ The **aha moment** (sometimes "magic moment", sometimes "wow moment") is the sin
 ### Four common aha-moment shapes
 
 - **The result.** "I typed a messy email and it came back polished." A single generated artefact that the user would not have been able to make this fast without the product.
-- **The find.** "I asked a question across all my documents and got back the exact answer with citation." Retrieval-grounded aha; particularly common in [`rag-engineer-learning`](https://github.com/ai-engineering-curriculum/rag-engineer-learning) <!-- needs-research: confirm peer repo URL --> product shapes.
-- **The automation.** "I set up a trigger, it fired, and it did the thing without me." Agent-shaped aha; particularly relevant to [`agentic-ai-developer-learning`](https://github.com/ai-engineering-curriculum/agentic-ai-developer-learning) <!-- needs-research: confirm peer repo URL --> products ([mod-105](../mod-105-agent-interaction-and-tool-calling-ux/)).
+- **The find.** "I asked a question across all my documents and got back the exact answer with citation." Retrieval-grounded aha; particularly common in [`rag-engineer-learning`](https://github.com/ai-engineering-curriculum/rag-engineer-learning) product shapes.
+- **The automation.** "I set up a trigger, it fired, and it did the thing without me." Agent-shaped aha; particularly relevant to [`agentic-ai-developer-learning`](https://github.com/ai-engineering-curriculum/agentic-ai-developer-learning) products ([mod-105](../mod-105-agent-interaction-and-tool-calling-ux/)).
 - **The team moment.** "A teammate commented on my work." Collaboration-driven aha. Requires at least a second human in the account, which often puts it past first-session.
 
 Most founding products have one dominant shape and one or two secondary ones. The job is to design the first session around the dominant shape.
@@ -165,7 +165,7 @@ Pros: every user sees the product working immediately; the aha moment can happen
 
 Cons: the user's first content is not theirs; the "delete the sample stuff" moment is friction; the transition from sample-world to real-world is a cliff.
 
-Works well for: products where the value is visible in a snapshot (dashboards, analytics, reports, presentations, dashboards). Figma works this way with the Figma file samples <!-- needs-research: confirm Figma's onboarding currently includes sample files -->; many analytics products populate a demo workspace.
+Works well for: products where the value is visible in a snapshot (dashboards, analytics, reports, presentations, dashboards). Figma works this way, pre-loading "Figma Basics" and "FigJam Basics" interactive sample files into a new workspace on first login; many analytics products populate a demo workspace.
 
 ### Real-data onboarding
 
@@ -212,7 +212,7 @@ Common pattern: a small floating widget (bottom-right) or a persistent card in t
 
 ### Accessibility floor applies
 
-The checklist is a navigable list, not a decoration. Screen-reader users must be able to Tab through it, hear the completion state, dismiss it with keyboard, and have the "congratulations, you completed it" state be announced via a polite live region ([mod-109 chapter 02](../mod-109-accessibility-and-inclusive-design/02-aria-authoring-practices-and-radix.md) <!-- needs-research: confirm mod-109 chapter 02 slug -->).
+The checklist is a navigable list, not a decoration. Screen-reader users must be able to Tab through it, hear the completion state, dismiss it with keyboard, and have the "congratulations, you completed it" state be announced via a polite live region ([mod-109 chapter 02](../mod-109-accessibility-and-inclusive-design/02-aria-authoring-practices-and-radix.md)).
 
 ## The AI-specific first session
 
@@ -220,7 +220,7 @@ AI products have first-session failure modes generic SaaS does not. Four to desi
 
 ### Streaming latency and perceived speed
 
-The first prompt a user sends is the aha moment and also the first chance to feel slow. Latency chapter from [mod-104](../mod-104-ai-specific-ux-patterns/) <!-- needs-research: confirm mod-104 chapter on streaming/latency exists --> applies — show partial tokens as they arrive, show a thinking state that explains the delay, never show a generic spinner for a 15-second operation. **The first-session streaming moment sets the user's "this is fast / slow" impression for the whole product.**
+The first prompt a user sends is the aha moment and also the first chance to feel slow. The streaming / cancel chapter from [mod-104](../mod-104-ai-specific-ux-patterns/04-streaming-cancel-and-motion-signature.md) applies — show partial tokens as they arrive, show a thinking state that explains the delay, never show a generic spinner for a 15-second operation. **The first-session streaming moment sets the user's "this is fast / slow" impression for the whole product.**
 
 ### First-prompt suggestion
 
@@ -235,11 +235,11 @@ A blank text box with cursor-blink is the "what do I type?" problem that kills f
 The first time a new user sees a wrong answer, most of them leave. Two founding-stage defences:
 
 - **Pin the first-session prompt to a low-risk, high-success task.** Prompt suggestions should not be "Ask a hard medical question"; they should be "Summarise this paragraph", "Draft a short email", "Suggest three names". Set the user up for a visible win.
-- **Transparency markers on confidence.** Confidence displays, citations, source links from [mod-104](../mod-104-ai-specific-ux-patterns/) <!-- needs-research: confirm --> apply hardest in the first session, where the user is calibrating.
+- **Transparency markers on confidence.** Confidence displays, citations, source links from [mod-104](../mod-104-ai-specific-ux-patterns/) (chapters [02](../mod-104-ai-specific-ux-patterns/02-confidence-display-ux.md) and [03](../mod-104-ai-specific-ux-patterns/03-hallucination-citation-and-error-ux.md)) apply hardest in the first session, where the user is calibrating.
 
 ### Consent and data-use disclosure
 
-Most AI products ingest user data (prompts, uploads, context) that may or may not train future models. The first session must disclose this clearly (short, in context, linking to the DPA) and default to the most-conservative option. Coordination surface with peer [`ai-privacy-engineer-learning`](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning) <!-- needs-research: confirm peer repo URL -->.
+Most AI products ingest user data (prompts, uploads, context) that may or may not train future models. The first session must disclose this clearly (short, in context, linking to the DPA) and default to the most-conservative option. Coordination surface with peer [`ai-privacy-engineer-learning`](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning).
 
 ## Summary
 
