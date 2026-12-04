@@ -31,7 +31,7 @@ Founding-stage AI-product homepages converge on three patterns, each coupled to 
 
 **Cost.** The highest build cost of the three. A public demo endpoint has a cost-per-request budget, an abuse-mitigation surface (rate-limits per IP, prompt-length caps, Turnstile or hCaptcha, content filter), a latency floor (one second or you lose the visitor), and an evergreen maintenance burden.
 
-**Examples to observe (verify at authoring time).** The in-page prompt-and-output patterns on [OpenAI's homepage](https://openai.com/) <!-- needs-research: confirm OpenAI homepage shape at authoring time -->, [Claude on anthropic.com](https://www.anthropic.com/claude) <!-- needs-research: confirm Anthropic claude page shape -->, [v0.dev](https://v0.dev/) <!-- needs-research: confirm v0.dev hero shape -->, and image-generation sites like [Replicate](https://replicate.com/) <!-- needs-research: confirm Replicate hero shape -->.
+**Examples to observe (verify at authoring time; hero shapes change).** The in-page prompt-and-output patterns on [OpenAI's homepage](https://openai.com/), [Claude](https://claude.com/product/overview), [v0](https://v0.app/), and image-generation sites like [Replicate](https://replicate.com/).
 
 ### Docs-first — the proof is in the code
 
@@ -45,7 +45,7 @@ Founding-stage AI-product homepages converge on three patterns, each coupled to 
 
 **Cost.** Moderate. The snippet needs to be authentic (runnable, current with the SDK version, consistent with the quickstart it links to), but it does not have a runtime cost like the demo. Keep the snippet short — six to twelve lines — and link to [the docs quickstart](03-docs-and-dx-surface.md) for the full version.
 
-**Examples to observe.** [Stripe's homepage code snippet](https://stripe.com/) <!-- needs-research: confirm Stripe homepage hero shape -->, [Resend](https://resend.com/) <!-- needs-research: confirm Resend hero shape -->, [Supabase](https://supabase.com/) <!-- needs-research: confirm Supabase hero shape -->, [Anthropic's API page](https://www.anthropic.com/api) <!-- needs-research: confirm Anthropic API page shape -->.
+**Examples to observe (verify at authoring time; hero shapes change).** [Stripe](https://stripe.com/), [Resend](https://resend.com/), [Supabase](https://supabase.com/), and [Anthropic's API platform](https://claude.com/platform/api) are frequently-cited examples of the docs-first pattern.
 
 ### Video-first — a thirty-second recording of the real product
 
@@ -59,7 +59,7 @@ Founding-stage AI-product homepages converge on three patterns, each coupled to 
 
 **Cost.** Low-to-moderate for the shipping, but there is an ongoing freshness cost — the recording has to be re-shot every time the UI changes meaningfully, and it rots fast at founding-stage when the UI is changing weekly. Commit to re-shooting on a cadence (monthly at launch, then as the UI stabilizes).
 
-**Examples to observe.** [Linear's homepage product recording](https://linear.app/) <!-- needs-research: confirm Linear homepage hero shape -->, [Arc Browser](https://arc.net/) <!-- needs-research: confirm Arc hero shape -->, [Cursor](https://cursor.com/) <!-- needs-research: confirm Cursor hero shape -->, [Granola](https://www.granola.ai/) <!-- needs-research: confirm Granola hero shape -->.
+**Examples to observe (verify at authoring time; hero shapes change).** [Linear](https://linear.app/), [Cursor](https://cursor.com/), and [Granola](https://www.granola.ai/) are frequently-cited examples of the video-first pattern.
 
 ### Picking between the three
 
@@ -158,7 +158,7 @@ The solution is almost always a **split-audience IA** that is legible from the h
 
 Primary CTA for the dominant audience (usually developer: *"Get an API key"*), with a clearly-labelled secondary CTA for the other audience (*"For teams →"*, *"Enterprise →"*). The secondary routes to an enterprise-specific landing page that speaks a different language: no code, security-first, case studies, "contact sales".
 
-The homepage is still developer-leaning; the enterprise page is the forwardable surface for the champion. This is the shape Linear, Vercel, and most developer-tools startups ship. Verify at authoring time: [Linear's enterprise page](https://linear.app/enterprise) <!-- needs-research: confirm Linear enterprise page URL and shape -->, [Vercel's enterprise page](https://vercel.com/enterprise) <!-- needs-research: confirm Vercel enterprise page URL -->.
+The homepage is still developer-leaning; the enterprise page is the forwardable surface for the champion. This is the shape Linear, Vercel, and most developer-tools startups ship. Verify at authoring time: [Linear's enterprise page](https://linear.app/enterprise), [Vercel's enterprise page](https://vercel.com/enterprise).
 
 ### Shape 2 — audience-split from the nav
 
@@ -212,7 +212,7 @@ If there is no real social proof yet — no public customers, no recognizable lo
 
 ### FAQ
 
-Four to eight questions. Collapsed accordions (Radix `Collapsible` or [APG `Disclosure`](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/) <!-- needs-research: confirm W3C APG Disclosure pattern URL -->), deep-linkable, 2–4 sentence answers.
+Four to eight questions. Collapsed accordions (Radix `Collapsible` or [APG `Disclosure`](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/)), deep-linkable, 2–4 sentence answers.
 
 The founding-stage homepage FAQ is a different beast from the pricing-page FAQ ([mod-110 chapter 01](../mod-110-pricing-onboarding-and-activation-design/01-pricing-page-surface.md)). It is weighted toward *do-I-care* questions, not *how-do-I-buy* ones.
 

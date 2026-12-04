@@ -14,7 +14,7 @@ This chapter walks five sections.
 - **Reference, recipes, and the example gallery.** The three content types that sit under the quickstart and how each is shaped.
 - **The changelog as a developer-facing trust surface.** Why it is a DX surface, not a marketing one, and how to build it to last.
 
-Reference points: [Stripe's developer docs](https://docs.stripe.com/) <!-- needs-research: confirm Stripe docs URL -->, [Linear's developer docs](https://linear.app/developers) <!-- needs-research: confirm Linear developer docs URL -->, [Vercel's docs](https://vercel.com/docs) <!-- needs-research: confirm Vercel docs URL -->, [Anthropic's API docs](https://docs.anthropic.com/) <!-- needs-research: confirm Anthropic docs URL -->, [OpenAI's API reference](https://platform.openai.com/docs) <!-- needs-research: confirm URL -->, and the [Diátaxis framework](https://diataxis.fr/) <!-- needs-research: confirm Diátaxis URL --> that formalises most of the IA shape used below.
+Reference points: [Stripe's developer docs](https://docs.stripe.com/), [Linear's developer docs](https://linear.app/developers), [Vercel's docs](https://vercel.com/docs), [Anthropic's API docs](https://docs.anthropic.com/), [OpenAI's API reference](https://platform.openai.com/docs), and the [Diátaxis framework](https://diataxis.fr/) that formalises most of the IA shape used below.
 
 ## The three docs jobs
 
@@ -66,7 +66,7 @@ Four to eight recipes at launch is enough. Add one per week as support tickets r
 
 Full, runnable example projects — a repo, a CodeSandbox, a Vercel template, a Replit. Each with: a two-line description, the stack (framework, language), a prominent "Try it" or "Clone" button, a screenshot or recording, and a link to the GitHub source.
 
-Three to six examples at launch. Pick them to span the common integration shapes (one Python backend, one Next.js app, one agent-with-tools, one evaluation harness). Examples are the single highest-leverage DX surface *after* the quickstart — a developer who can clone a working repo and inspect it saves hours over reading reference alone. Reference: [Vercel's template gallery](https://vercel.com/templates) <!-- needs-research: confirm Vercel templates URL -->, [the OpenAI Cookbook](https://cookbook.openai.com/) <!-- needs-research: confirm cookbook URL -->, [Anthropic's examples directory](https://github.com/anthropics/anthropic-cookbook) <!-- needs-research: confirm Anthropic cookbook repo URL -->.
+Three to six examples at launch. Pick them to span the common integration shapes (one Python backend, one Next.js app, one agent-with-tools, one evaluation harness). Examples are the single highest-leverage DX surface *after* the quickstart — a developer who can clone a working repo and inspect it saves hours over reading reference alone. Reference: [Vercel's template gallery](https://vercel.com/templates), [the OpenAI Cookbook](https://cookbook.openai.com/), [Anthropic's Claude Cookbooks](https://github.com/anthropics/claude-cookbooks).
 
 ### 5. Changelog — `/changelog`
 
@@ -226,7 +226,7 @@ Each entry has: a **date** (ISO or `MMMM D, YYYY`), a **short title**, three-to-
 
 - **Edited, not auto-generated.** A per-PR dump is noise; a hand-edited weekly entry is signal. A weekly release cadence usually works at founding-stage.
 - **Each release has a named owner.** Someone writes the entry, someone reviews it, someone ships it.
-- **RSS feed at `/changelog.xml`** or equivalent. Developers subscribe to changelogs; make subscription free. Reference: [Stripe's changelog RSS](https://stripe.com/docs/changelog) <!-- needs-research: confirm Stripe changelog RSS URL -->.
+- **RSS feed at `/changelog.xml`** or equivalent. Developers subscribe to changelogs; make subscription free. Reference: [Stripe's changelog](https://docs.stripe.com/changelog).
 - **Tagged entries.** Separate the API changelog from the dashboard / product changelog if both move on different cadences. Developers subscribed to the API feed do not want dashboard-copy updates.
 
 Reference: [Linear's changelog](https://linear.app/changelog) <!-- needs-research: confirm Linear changelog URL and shape -->, [Vercel's changelog](https://vercel.com/changelog) <!-- needs-research: confirm Vercel changelog URL -->, [Stripe's API changelog](https://stripe.com/docs/upgrades) <!-- needs-research: confirm Stripe changelog URL -->.
