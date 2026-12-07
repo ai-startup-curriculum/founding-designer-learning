@@ -16,7 +16,7 @@ This chapter walks:
 - **Tax, compliance, and the regulatory surface.** PCI, SCA / 3-D Secure, sales tax, VAT MOSS, EU EER, and when Stripe handles it for you.
 - **What the Founding Designer actually ships.** Deliverables for a working checkout surface.
 
-Primary references: [Stripe's checkout product overview](https://stripe.com/payments/checkout), [Stripe Elements documentation](https://stripe.com/docs/payments/elements) <!-- needs-research: confirm Stripe Elements docs URL -->, [Stripe Billing docs](https://stripe.com/docs/billing) <!-- needs-research: confirm Stripe Billing docs URL -->, [Stripe Tax](https://stripe.com/tax) <!-- needs-research: confirm Stripe Tax product URL -->, and the [Stripe Atlas Guide to US sales tax, VAT and other tax issues for SaaS](https://stripe.com/atlas/guides) <!-- needs-research: confirm Stripe Atlas Guides URL and whether a specific tax guide for SaaS exists -->. Alternative-processor references: [Paddle](https://www.paddle.com/) <!-- needs-research: confirm URL --> (merchant-of-record), [Lemon Squeezy](https://www.lemonsqueezy.com/) <!-- needs-research: confirm URL -->, [Chargebee](https://www.chargebee.com/) <!-- needs-research: confirm URL --> (subscription-management layer above Stripe). PSD2 / SCA baseline: [EU Payment Services Directive 2 (Directive 2015/2366)](https://eur-lex.europa.eu/eli/dir/2015/2366/oj) <!-- needs-research: confirm PSD2 URL -->.
+Primary references: [Stripe's checkout product overview](https://stripe.com/payments/checkout), [Stripe Elements documentation](https://docs.stripe.com/payments/elements), [Stripe Billing docs](https://docs.stripe.com/billing), [Stripe Tax](https://stripe.com/tax), and the [Stripe Atlas guides](https://stripe.com/atlas/guides) (which include a general "Business taxes" overview). Alternative-processor references: [Paddle](https://www.paddle.com/) (merchant-of-record), [Lemon Squeezy](https://www.lemonsqueezy.com/) (note: announced shutdown on 31 March 2027), [Chargebee](https://www.chargebee.com/) (subscription-management layer above Stripe). PSD2 / SCA baseline: [EU Payment Services Directive 2 (Directive 2015/2366)](https://eur-lex.europa.eu/eli/dir/2015/2366/oj/eng).
 
 ## The three Stripe integration shapes
 
@@ -51,7 +51,7 @@ Stripe has spent ten years converging on three primary integration patterns. The
 
 **What you get.** Full control of the surface. The checkout looks like your product and nothing else. Can tailor the information collected, the order of fields, the confirmation step, the handoff to the next surface.
 
-**What you give up.** Weeks of engineering vs. a day. Ongoing maintenance of a checkout flow that Stripe keeps improving under you. Higher PCI compliance scope (SAQ A-EP rather than SAQ A, roughly — check with counsel and ops <!-- needs-research: confirm current PCI SAQ scoping for Elements vs. Checkout, as PCI DSS v4 shifted some requirements in 2024-2025 -->).
+**What you give up.** Weeks of engineering vs. a day. Ongoing maintenance of a checkout flow that Stripe keeps improving under you. Higher PCI compliance scope (SAQ A-EP rather than SAQ A — Elements embeds Stripe iframes inside a merchant-controlled page, which is the SAQ A-EP scope profile under PCI DSS v4.0.1; check with counsel and ops).
 
 ### 4. Fully custom / direct card-on-file (rarely the right call)
 
@@ -59,7 +59,7 @@ Taking the card number directly into your own server, PCI DSS Level 1 or 2 SAQ, 
 
 ## The conversion-cost ladder
 
-The industry's rough consensus — supported by public benchmarks published periodically by [Stripe](https://stripe.com/) <!-- needs-research: confirm Stripe has published checkout-conversion benchmarks and locate them -->, [Baymard Institute](https://baymard.com/) <!-- needs-research: confirm Baymard URL and that they publish checkout-conversion research, primarily on e-commerce but with SaaS-relevant data -->, and the activation-focused work at [Reforge](https://www.reforge.com/) <!-- needs-research: confirm Reforge has specific checkout-conversion content --> — is:
+The industry's rough consensus — supported by public benchmarks published periodically by [Stripe](https://stripe.com/blog/how-we-tested-the-conversion-impact-of-global-payment-methods), the primarily e-commerce [Baymard Institute checkout UX research](https://baymard.com/blog/checkout-flow-ux-optimization), and the activation-focused work at [Reforge](https://www.reforge.com/) — is:
 
 - **Stripe-hosted and Embedded Checkout convert highest on average**, especially for first-time payers and mobile users, because Stripe has tuned the conversion details (wallet surface order, 3DS challenge presentation, loading-state honesty, inline validation copy) across tens of millions of flows.
 - **Well-built Elements checkouts can match or beat hosted on conversion** for specific segments — notably power users, enterprise-adjacent users, and brand-sensitive audiences — but they only beat it when well built, which is non-trivial.
@@ -94,7 +94,7 @@ A short framework for the Founding Designer × founder × CTO conversation.
 
 ### The default position
 
-**Ship Stripe-hosted or Embedded Checkout at founding stage.** It is the right call for ~80% of AI SaaS products. Revisit the decision at the Series A milestone, when the brand surface investment is justifiable and the engineering capacity exists. The [`mod-112`](../mod-112-design-program-leadership/) <!-- needs-research: confirm mod-112 slug --> readiness-bump pattern applies — a hosted-to-Elements migration is a legitimate Series-A quarter investment, not a founding-stage one.
+**Ship Stripe-hosted or Embedded Checkout at founding stage.** It is the right call for ~80% of AI SaaS products. Revisit the decision at the Series A milestone, when the brand surface investment is justifiable and the engineering capacity exists. The [`mod-112`](../mod-112-design-program-leadership/) readiness-bump pattern applies — a hosted-to-Elements migration is a legitimate Series-A quarter investment, not a founding-stage one.
 
 ### What "default" does not mean
 
@@ -160,7 +160,7 @@ Rules of thumb.
 
 ### The billing portal
 
-Stripe's [Customer Portal](https://stripe.com/docs/customer-management) <!-- needs-research: confirm Stripe Customer Portal URL --> is a prebuilt page where paying users can update payment methods, download invoices, change plans, and cancel. On the hosted stack, enabling it is a configuration toggle. Design calls:
+Stripe's [Customer Portal](https://docs.stripe.com/customer-management) is a prebuilt page where paying users can update payment methods, download invoices, change plans, and cancel. On the hosted stack, enabling it is a configuration toggle. Design calls:
 
 - **Link to it from the product's own Billing settings page.** A "Manage subscription in Stripe →" link is fine; a full embed is not necessary.
 - **Preserve feature parity.** Everything the user can do in your Billing page (cancel, change plan, download invoice) they can do in the Stripe Portal. Do not fragment.
@@ -170,7 +170,7 @@ Stripe's [Customer Portal](https://stripe.com/docs/customer-management) <!-- nee
 
 Stripe sends receipts automatically; configure the email branding in Dashboard. The design surface:
 
-- **Logo and primary colour** from the brand system ([mod-106](../mod-106-founding-stage-brand-identity/) <!-- needs-research: confirm mod-106 slug -->).
+- **Logo and primary colour** from the brand system ([mod-106](../mod-106-founding-stage-brand-identity/)).
 - **"From" name and reply address** that match the product (not `stripe@`).
 - **Invoice memo field** — for business customers, add fields that the user's finance team will need (VAT number, PO reference). Stripe supports this; the product's billing page needs a place to capture them.
 
@@ -188,10 +188,10 @@ Cards decline, 3DS challenges fail, subscriptions dunning. Stripe handles the re
 Three transactional emails the Founding Designer should design or at least template:
 
 1. **Receipt** — the one Stripe sends. Branded template.
-2. **Trial-ending reminder** — 3 days before the trial converts to paid. Required under some consumer-protection rules in the EU and UK. <!-- needs-research: confirm whether EU / UK consumer-protection rules mandate specific trial-ending notice periods at time of authoring -->.
+2. **Trial-ending reminder** — 3 days before the trial converts to paid. Required under the UK's incoming [Digital Markets, Competition and Consumers Act 2024 subscription-contracts regime](https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf) (in force 2027) and analogous EU consumer-protection provisions — the required notice period is a "reasonable" one, not a fixed number of days.
 3. **Payment failed / dunning** — triggered when the card fails. Short, direct, link to update payment.
 
-Coordination with lifecycle email sits with [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) <!-- needs-research: confirm --> ([chapter 06](06-ownership-boundary-with-gtm.md)); the templates themselves are a design deliverable.
+Coordination with lifecycle email sits with [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) ([chapter 06](06-ownership-boundary-with-gtm.md)); the templates themselves are a design deliverable.
 
 ## Subscription-model specifics
 
@@ -212,17 +212,17 @@ Hosted Checkout → **SAQ A** (shortest form, effectively Stripe handles everyth
 Embedded Checkout → **SAQ A** (same scope, Stripe iframe). <br>
 Stripe Elements → **SAQ A-EP** (slightly broader; still mostly Stripe). <br>
 Fully custom → **SAQ D or Level 1/2** (significant compliance program). <br>
-<!-- needs-research: confirm current PCI SAQ scoping per Stripe integration shape; PCI DSS v4.0 changes effective 2025 may have shifted some requirements -->
+(PCI DSS v4.0.1 became mandatory in March 2025; some sub-requirements shifted but the tier mapping above still holds — verify with counsel.)
 
 Design implication: **the hosted integrations keep the product in the lightest PCI tier**, which is a meaningful founding-stage advantage.
 
 ### SCA / 3-D Secure (EU, UK, parts of Asia)
 
-[PSD2 strong customer authentication](https://eur-lex.europa.eu/eli/dir/2015/2366/oj) <!-- needs-research: confirm PSD2 URL --> requires two-factor for most EU card payments. Stripe handles the SCA challenge flow on hosted / embedded; Elements requires the product to handle it (via `confirmPayment`). The challenge is a redirect to the bank's 3DS page and back. Design implication: the checkout UI must handle a **mid-flow redirect that may take 5–30 seconds**; the loading state copy matters.
+[PSD2 strong customer authentication](https://eur-lex.europa.eu/eli/dir/2015/2366/oj/eng) requires two-factor for most EU card payments. Stripe handles the SCA challenge flow on hosted / embedded; Elements requires the product to handle it (via `confirmPayment`). The challenge is a redirect to the bank's 3DS page and back. Design implication: the checkout UI must handle a **mid-flow redirect that may take 5–30 seconds**; the loading state copy matters.
 
 ### Sales tax, VAT, GST
 
-Multi-region SaaS owes sales tax in US states, VAT in the EU and UK, GST in various Asia-Pacific jurisdictions. [Stripe Tax](https://stripe.com/tax) <!-- needs-research: confirm --> computes it at checkout; the surface change is that the pre-checkout and post-checkout screens show a tax line. Design-side: the pre-checkout confirmation needs to display the subtotal, tax, and total clearly before the user commits; the receipt needs to show the tax ID of the merchant and the customer's tax ID if captured.
+Multi-region SaaS owes sales tax in US states, VAT in the EU and UK, GST in various Asia-Pacific jurisdictions. [Stripe Tax](https://stripe.com/tax) computes it at checkout; the surface change is that the pre-checkout and post-checkout screens show a tax line. Design-side: the pre-checkout confirmation needs to display the subtotal, tax, and total clearly before the user commits; the receipt needs to show the tax ID of the merchant and the customer's tax ID if captured.
 
 ### Country / state availability
 
@@ -240,7 +240,7 @@ For a founding-stage team adopting hosted Checkout, the design deliverables are:
 6. **The failed-payment banner** — a dismissable-but-persistent surface in the product UI when dunning is active.
 7. **The transactional email templates** — receipt, trial-ending reminder, payment-failed. Rendered in HTML from the brand system.
 8. **The Stripe Dashboard branding configuration** — logo, primary colour, support email, support URL — handed off to the engineer or ops person who owns the Stripe account.
-9. **The accessibility pass** on everything above — [mod-109](../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 slug --> floor applies, and the billing surfaces are frequent pain points on SR testing.
+9. **The accessibility pass** on everything above — [mod-109](../mod-109-accessibility-and-inclusive-design/) floor applies, and the billing surfaces are frequent pain points on SR testing.
 10. **The analytics wire** — the checkout funnel events ([chapter 05](05-analytics-funnel-and-cohort-wire.md)): `upgrade_clicked`, `checkout_started`, `checkout_completed`, `checkout_abandoned`, `payment_failed`.
 
 For an Elements-based build, add: the entire checkout page layout, the wallet-button surface, the inline validation surfacing, the 3DS loading / challenge UX, the retry UX, and the mobile keyboard / viewport interaction design. Three to six weeks of extra work, versus one day on hosted. Budget it explicitly.
