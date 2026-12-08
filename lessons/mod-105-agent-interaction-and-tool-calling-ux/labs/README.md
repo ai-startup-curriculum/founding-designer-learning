@@ -1,5 +1,20 @@
 # Labs for mod-105-agent-interaction-and-tool-calling-ux (Agent Interaction and Tool-Calling UX)
 
-Planned labs:
+Guided, step-by-step hands-on sessions that exercise the practices the chapters introduce. Labs are deliberately distinct from the module's [exercises](../exercises/) — exercises produce the operating artefacts a Founding Designer carries into a company (canvas rule set, tool-call card pattern library, run-surface design with trace export, memory-management surface and GDPR memo, voice state machine, high-impact approval-gate stack); labs exercise the *decoding*, *measurement*, and *pattern-fluency* muscles those artefacts rely on.
 
-- `lab-01` — lab-01
+## Labs
+
+- [lab-01 — Tool-Call Card and Authorisation-Gate Decoding Across Live Agent Products](lab-01-tool-call-card-and-authorisation-gate-decoding.md). 90–105 min. Decode the three-altitude tool-call card (collapsed / expanded / in-progress), failure-mode treatment, and five-tier authorisation gates across four live agent products. Verify the chapter-02 auto-accept invariants, OAuth consent discipline, and prompt-injection provenance marking. Companion to [exercise-02](../exercises/exercise-02-tool-call-card-pattern-library.md) and [exercise-06](../exercises/exercise-06-high-impact-action-approval-gate.md).
+- [lab-02 — Run-Surface Interrupt Latency and Trace-Honesty Audit](lab-02-run-surface-interrupt-latency-and-trace-honesty-audit.md). 75–90 min. Stopwatch the 100 ms interrupt-acknowledgement rule from chapter 03 across three multi-step agent products. Decode the run-surface plan visibility, retry / backtrack honesty, correct / rewind semantics, and the dense-vs-shareable trace shape. Companion to [exercise-03](../exercises/exercise-03-run-trace-replay-review-ux.md).
+- [lab-03 — Memory-Surface and Context-Boundary Decoding](lab-03-memory-surface-and-context-boundary-decoding.md). 60–75 min. Seed and decode "what the agent knows about you" surfaces across three live consumer agent products on throw-away accounts. Probe the three capture patterns (inline chip / batched review / pre-capture ask), the deletion and right-to-erasure flow (burial check, retention-window honesty, confirmation of completion), the context-boundary visibility (composer chips, used-memory annotations, temporary-chat), and map each product against GDPR Articles 15 / 16 / 17 / 9. Companion to [exercise-04](../exercises/exercise-04-agent-memory-surface-and-consent.md).
+
+## How these relate to the exercises
+
+| Exercise | Companion lab(s) | What the lab adds |
+|---|---|---|
+| exercise-01 (chat-plus-canvas surface exploration) | — | Exercise-01 is itself a Part-1 audit of three live products; no further decode lab is needed before design. |
+| exercise-02 (tool-call card pattern library) | lab-01 | Lab-01 decodes the three-altitude card primitive and failure-mode treatment across four live products; the pattern library's consistency and error-state discipline rest on that reading. |
+| exercise-03 (run, trace, replay review UX) | lab-02 | Lab-02 stopwatch-measures the 100 ms interrupt-acknowledgement rule and decodes retry / backtrack honesty across three live multi-step agents; the 12-step mockup set rests on seeing what honest and dishonest retry display actually look like. |
+| exercise-04 (agent memory surface and consent) | lab-03 | Lab-03 decodes the CRUD list, capture patterns, right-to-erasure flow, and GDPR Article 15 / 16 / 17 / 9 user-surface satisfaction across three live products; the memory surface mockups and the privacy-engineer coordination memo rest on that reading. |
+| exercise-05 (voice-agent barge-in and turn-taking UX) | — | Exercise-05 is itself grounded in trying a modern voice agent long enough to form an opinion; no further decode lab is needed before scripting the dialogue and state machine. |
+| exercise-06 (high-impact action approval gate) | lab-01 | Lab-01's five-tier authorisation-gate decode (per-product gate shape, equal-weight approve/reject, full-payload display, auto-accept tier-4 escalation, prompt-injection provenance) is directly upstream of exercise-06's email / payment / delete gate designs. |
