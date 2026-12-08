@@ -20,7 +20,7 @@ This chapter walks four sections.
 - **The founding-call decision framework.** A seven-question decision tree and the common outcomes.
 - **Migration — the cost of changing later.** When you can walk away cheap, when you cannot.
 
-Reference points: [Framer](https://www.framer.com/) <!-- needs-research: confirm Framer URL -->, [Webflow](https://webflow.com/) <!-- needs-research: confirm URL -->, [v0](https://v0.dev/) <!-- needs-research: confirm URL -->, [Lovable](https://lovable.dev/) <!-- needs-research: confirm URL -->, [Next.js](https://nextjs.org/) <!-- needs-research: confirm URL -->, [MDX](https://mdxjs.com/) <!-- needs-research: confirm URL -->, [Contentlayer](https://www.contentlayer.dev/) <!-- needs-research: confirm Contentlayer URL and whether it is actively maintained -->, [Mintlify](https://mintlify.com/) <!-- needs-research: confirm URL -->, [Fern](https://buildwithfern.com/) <!-- needs-research: confirm URL -->, [ReadMe](https://readme.com/) <!-- needs-research: confirm URL -->, [Docusaurus](https://docusaurus.io/) <!-- needs-research: confirm URL -->, [GitBook](https://www.gitbook.com/) <!-- needs-research: confirm URL -->, [Astro](https://astro.build/) <!-- needs-research: confirm URL and whether to mention as an alternative to Next.js at this stage -->.
+Reference points: [Framer](https://www.framer.com/), [Webflow](https://webflow.com/), [v0](https://v0.app/), [Lovable](https://lovable.dev/), [Next.js](https://nextjs.org/), [MDX](https://mdxjs.com/), [Contentlayer](https://www.contentlayer.dev/) (last release June 2023; not actively maintained), [Mintlify](https://mintlify.com/), [Fern](https://buildwithfern.com/), [ReadMe](https://readme.com/), [Docusaurus](https://docusaurus.io/), [GitBook](https://www.gitbook.com/), [Astro](https://astro.build/).
 
 ## Four stacks, honestly compared
 
@@ -55,7 +55,7 @@ Reference points: [Framer](https://www.framer.com/) <!-- needs-research: confirm
 - **Blazing fast initial build.** A rough homepage in thirty minutes is plausible. Good for the "put something up in a day" launch window.
 - **You own the code afterwards.** No vendor lock-in once the codebase is generated — it is just Next.js + Tailwind.
 - **Low learning curve for designers comfortable with LLM tools.** The model does the React boilerplate the designer would otherwise have to ask an engineer for.
-- **Pairs well with [shadcn/ui](https://ui.shadcn.com/) <!-- needs-research: confirm shadcn/ui URL --> and [Tailwind](https://tailwindcss.com/) <!-- needs-research: confirm Tailwind URL -->** which the generated code tends to use natively.
+- **Pairs well with [shadcn/ui](https://ui.shadcn.com/) and [Tailwind](https://tailwindcss.com/)** which the generated code tends to use natively.
 
 **Weaknesses.**
 
@@ -115,12 +115,12 @@ Reference points: [Framer](https://www.framer.com/) <!-- needs-research: confirm
 
 **The tool landscape at authoring time (verify).**
 
-- [Mintlify](https://mintlify.com/) <!-- needs-research: confirm URL -->: strong default design, OpenAPI auto-generation, popular with AI startups.
-- [Fern](https://buildwithfern.com/) <!-- needs-research: confirm URL -->: SDK-generation + docs-generation from a single spec.
-- [ReadMe](https://readme.com/) <!-- needs-research: confirm URL -->: enterprise-flavoured docs product, rich interactivity.
-- [Docusaurus](https://docusaurus.io/) <!-- needs-research: confirm URL -->: Meta-maintained open source; self-host or deploy to Vercel. Closer to a framework than a hosted product but included here because many founding-stage teams reach for it.
-- [GitBook](https://www.gitbook.com/) <!-- needs-research: confirm URL -->: WYSIWYG author, strong for non-engineer-authored docs.
-- [Nextra](https://nextra.site/) <!-- needs-research: confirm Nextra URL -->: Next.js-based docs framework; a lighter alternative to the full custom MDX build.
+- [Mintlify](https://mintlify.com/): strong default design, OpenAPI auto-generation, popular with AI startups.
+- [Fern](https://buildwithfern.com/): SDK-generation + docs-generation from a single spec.
+- [ReadMe](https://readme.com/): enterprise-flavoured docs product, rich interactivity.
+- [Docusaurus](https://docusaurus.io/): Meta-maintained open source; self-host or deploy to Vercel. Closer to a framework than a hosted product but included here because many founding-stage teams reach for it.
+- [GitBook](https://www.gitbook.com/): WYSIWYG author, strong for non-engineer-authored docs.
+- [Nextra](https://nextra.site/): Next.js-based docs framework; a lighter alternative to the full custom MDX build.
 
 ## The split-stack pattern
 
@@ -146,7 +146,7 @@ The common combinations at founding stage.
 
 The two-stack pattern needs a small discipline layer so the site does not read as two sites.
 
-- **Shared brand tokens.** The marketing stack and the docs stack both ship the same color palette, type scale, and spacing scale from [mod-106](../mod-106-founding-stage-brand-identity/) <!-- needs-research: confirm mod-106 slug --> and [mod-107](../mod-107-design-system-and-tokens-at-small-team-scale/) <!-- needs-research: confirm mod-107 slug -->. In practice this is a `tokens.css` or `tokens.json` file copied between both projects, or a small `@brand/tokens` NPM package the team maintains.
+- **Shared brand tokens.** The marketing stack and the docs stack both ship the same color palette, type scale, and spacing scale from [mod-106](../mod-106-founding-stage-brand-identity/) and [mod-107](../mod-107-design-system-and-tokens-at-small-team-scale/) <!-- needs-research: confirm mod-107 slug -->. In practice this is a `tokens.css` or `tokens.json` file copied between both projects, or a small `@brand/tokens` NPM package the team maintains.
 - **Shared nav and footer.** The top nav on `/docs` matches the top nav on `/`. Same links, same style, same auth state (if any). Docs-tool themes usually have a slot for custom nav — use it.
 - **Consistent URLs.** `product.com/docs/...` and `product.com/pricing`, not `docs.product.com` and `pricing.product.com`. Cookie-handling, analytics, and SEO all prefer the same origin. Modern hosted-docs tools support subpath routing via a reverse proxy (`/docs/*` → docs tool; everything else → marketing site); [Vercel's docs rewrites](https://vercel.com/docs/edge-network/rewrites) <!-- needs-research: confirm Vercel rewrites URL --> are the common tool.
 - **Shared OG image template.** [Chapter 05](05-seo-and-og-baseline.md) covers the OG template; apply the same template to both stacks. Different OG images per surface is fine; different styles is not.

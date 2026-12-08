@@ -229,7 +229,7 @@ Each entry has: a **date** (ISO or `MMMM D, YYYY`), a **short title**, three-to-
 - **RSS feed at `/changelog.xml`** or equivalent. Developers subscribe to changelogs; make subscription free. Reference: [Stripe's changelog](https://docs.stripe.com/changelog).
 - **Tagged entries.** Separate the API changelog from the dashboard / product changelog if both move on different cadences. Developers subscribed to the API feed do not want dashboard-copy updates.
 
-Reference: [Linear's changelog](https://linear.app/changelog) <!-- needs-research: confirm Linear changelog URL and shape -->, [Vercel's changelog](https://vercel.com/changelog) <!-- needs-research: confirm Vercel changelog URL -->, [Stripe's API changelog](https://stripe.com/docs/upgrades) <!-- needs-research: confirm Stripe changelog URL -->.
+Reference: [Linear's changelog](https://linear.app/changelog), [Vercel's changelog](https://vercel.com/changelog), [Stripe's API changelog](https://docs.stripe.com/changelog).
 
 ## The docs IA in practice
 
