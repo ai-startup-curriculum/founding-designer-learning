@@ -1,5 +1,6 @@
 # Labs for mod-106-founding-stage-brand-identity (Founding-Stage Brand Identity and Visual System)
 
-Planned labs:
+Guided, step-by-step, hands-on sessions that complement the module's six [exercises](../exercises/) — the exercises *design* the founding-stage brand system end-to-end; the labs *decode* and *audit* real public surfaces so your design decisions have ground-truth to defend against, not just a chapter summary.
 
-- `lab-01` — lab-01
+- [`lab-01-airbnb-stripe-linear-compare-point-decode.md`](lab-01-airbnb-stripe-linear-compare-point-decode.md) — reverse-engineer the three public identities [chapter 01](../01-positioning-to-visual-identity.md) names as compare-points (Airbnb, Stripe, Linear) across the four craft decisions from [chapters 02](../02-logo-wordmark-symbol-scope.md)–[05](../05-motion-signature.md) (mark, type, colour, motion). Produce a comparative matrix, axis placement for your own product, and three forced decisions on your own [exercise-01](../exercises/exercise-01-positioning-to-identity-translation-drill.md)–[exercise-05](../exercises/exercise-05-motion-signature-primitive-set.md) design. 90–120 min.
+- [`lab-02-wcag-contrast-and-reduced-motion-audit.md`](lab-02-wcag-contrast-and-reduced-motion-audit.md) — audit a shipped, public surface against the two day-one accessibility obligations from [chapter 04](../04-colour-and-contrast.md) (WCAG 2.2 AA contrast — SC 1.4.3, 1.4.11, 1.4.1) and [chapter 05](../05-motion-signature.md) (`prefers-reduced-motion` — SC 2.3.3, 2.2.2). Produce a pass / fail audit table with WebAIM / DevTools evidence, specific chapter-cited remediations, and a one-paragraph ship-gate verdict. 75–90 min.

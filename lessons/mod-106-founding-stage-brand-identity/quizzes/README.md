@@ -1,3 +1,5 @@
-# Founding-Stage Brand Identity and Visual System quizzes
+# Quizzes for mod-106-founding-stage-brand-identity (Founding-Stage Brand Identity and Visual System)
 
-Authored under the autonomous fill-in loop.
+Knowledge-checks on the six chapters of this module. Each quiz tests understanding of the chapter arguments, not recall of wording. Answer keys include a one-to-two-sentence explanation per answer that points to the chapter it comes from.
+
+- [`quiz-01-positioning-marks-type-colour-motion-scope.md`](quiz-01-positioning-marks-type-colour-motion-scope.md) — 14 multiple-choice questions covering all six chapters: the Brand Gap and the Zag test ([chapter 01](../01-positioning-to-visual-identity.md)), mark-scope decision and the narrow-case-for-a-symbol ([chapter 02](../02-logo-wordmark-symbol-scope.md)), licensing audit and pairing rules ([chapter 03](../03-typographic-voice.md)), role-based tokens, parallel dark-mode design, and WCAG 2.2 AA ([chapter 04](../04-colour-and-contrast.md)), timing curves, the "model is thinking" signature, and `prefers-reduced-motion` ([chapter 05](../05-motion-signature.md)), and what belongs to a later brand hire ([chapter 06](../06-founding-stage-scope-and-defence.md)). ~15–20 min.
