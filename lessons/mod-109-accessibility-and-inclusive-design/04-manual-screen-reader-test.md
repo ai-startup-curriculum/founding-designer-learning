@@ -20,7 +20,7 @@ Chapter 02 is the ARIA / Radix foundation this chapter tests the behaviour of; c
 
 The two assistive technologies with substantial installed base among blind and low-vision users on the Western web:
 
-- **[NVDA (NonVisual Desktop Access)](https://www.nvaccess.org/)** <!-- needs-research: confirm current NV Access URL --> — free, open-source, Windows-only. The most widely-used screen reader in WebAIM's periodic [Screen Reader User Survey](https://webaim.org/projects/screenreadersurvey10/) <!-- needs-research: confirm current WebAIM screen reader user survey URL and that NVDA remains a top-tier reader -->.
+- **[NVDA (NonVisual Desktop Access)](https://www.nvaccess.org/)** — free, open-source, Windows-only. The most widely-used screen reader in WebAIM's periodic [Screen Reader User Survey](https://webaim.org/projects/screenreadersurvey10/) <!-- needs-research: confirm current WebAIM screen reader user survey URL and that NVDA remains a top-tier reader -->.
 - **[VoiceOver](https://support.apple.com/guide/voiceover/)** <!-- needs-research: confirm current VoiceOver user guide URL --> — built into macOS, iOS, iPadOS. The default on Apple platforms, and the only way to test the iPhone / iPad surface a mobile-web user actually experiences.
 - **JAWS (Freedom Scientific)** <!-- needs-research: confirm current JAWS URL and that it is still commercially shipping --> — commercial, paid, Windows. Still substantial installed base in some contexts (government, enterprise). Not required at founding stage; pick up at Series A if selling into enterprises where JAWS is dominant.
 - **TalkBack** (Android, built-in) — mobile Android equivalent of VoiceOver. Not required at founding stage unless the product has a significant Android-mobile-web user base.

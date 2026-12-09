@@ -4,7 +4,7 @@
 
 Accessibility at a founding-stage AI startup is not a specialism and it is not a quarterly audit. It is **the operating floor every surface sits on, every day**. The surface the founding designer ships without that floor is the surface that will have to be rebuilt by the first accessibility hire at Series A, with sales deals waiting on the fix list and enterprise security questionnaires asking why there is no VPAT.
 
-The floor the industry has settled on is the **[Web Content Accessibility Guidelines (WCAG) 2.2, Level AA](https://www.w3.org/TR/WCAG22/)** <!-- needs-research: confirm current WCAG 2.2 Recommendation URL and that 2.2 is still the operative version at time of authoring --> — a W3C Recommendation published in October 2023 that supersedes 2.1 (June 2018) and 2.0 (December 2008). WCAG 2.2 adds nine new success criteria at Levels A, AA, and AAA on top of 2.1 — most consequential for a product UI being around focus visibility, target size, drag alternatives, and consistent help.
+The floor the industry has settled on is the **[Web Content Accessibility Guidelines (WCAG) 2.2, Level AA](https://www.w3.org/TR/WCAG22/)** — a W3C Recommendation (first published October 2023, current revision 12 December 2024) that supersedes 2.1 (June 2018) and 2.0 (December 2008). WCAG 2.2 adds nine new success criteria at Levels A, AA, and AAA on top of 2.1 — most consequential for a product UI being around focus visibility, target size, drag alternatives, and consistent help.
 
 This chapter is the **floor-level treatment**: the set of concrete WCAG 2.2 AA rules a founding designer is responsible for holding across every product screen and every marketing-site page, with the specific manifestation each takes in a shadcn + Radix + Tailwind + Next.js stack ([mod-107](../mod-107-design-system-and-tokens-at-small-team-scale/), [mod-108](../mod-108-prototyping-with-ai-and-code-handoff/)).
 
@@ -24,7 +24,7 @@ Chapter 02 picks up WAI-ARIA and Radix as the component-level foundation. Chapte
 WCAG defines three conformance levels.
 
 - **Level A** — the minimum: no keyboard traps, image alternatives, no information conveyed by colour alone. Satisfying only Level A is not conformance in any serious sense; it is "not actively broken".
-- **Level AA** — the industry default. What procurement contracts, enterprise RFPs, government accessibility statements, and the US Department of Justice [ADA guidance](https://www.ada.gov/resources/web-guidance/) <!-- needs-research: confirm current DOJ ADA web-guidance URL --> all point to when they say "WCAG compliant".
+- **Level AA** — the industry default. What procurement contracts, enterprise RFPs, government accessibility statements, and the US Department of Justice [Guidance on Web Accessibility and the ADA](https://www.ada.gov/resources/web-guidance/) all point to when they say "WCAG compliant".
 - **Level AAA** — the aspirational tier. Required for some government and public-service contexts, but WCAG itself notes AAA "cannot be achieved for some content" — so Level AAA is a surface-by-surface goal, not a whole-product target.
 
 The founding-stage answer is unambiguous: **hold AA across the whole product and marketing site, treat AAA as a per-surface stretch goal where feasible**. AA is the bar that European Accessibility Act regulators, US federal procurement under Section 508, and the ADA Title II rule all reference ([chapter 05](05-ada-and-eaa-legal-baseline.md)). Going below AA produces a product the first enterprise customer rejects; going above AA costs time the founding stage does not have.
@@ -52,12 +52,12 @@ These six collapse the WCAG checklist into categories the designer touches. The 
 - **Large text** (≥ 24 px, or ≥ 18.66 px bold) needs **≥ 3:1**.
 - **Logos and incidental text** are exempt.
 
-Tokens, not raw values, are how you keep this honest. The token file from [mod-107 chapter 03](../mod-107-design-system-and-tokens-at-small-team-scale/03-shadcn-tailwind-and-tokens.md) <!-- needs-research: confirm mod-107 chapter 03 slug --> should pair each `color-text-*` token with the specific `color-bg-*` tokens it is designed to sit on, and the contrast must hold for *every* pair you ship. `--color-text-primary` on `--color-bg-surface` and on `--color-bg-muted` both need checking; a single bad pairing is the usual root cause of a surface failing audit.
+Tokens, not raw values, are how you keep this honest. The token file from [mod-107 chapter 03](../mod-107-design-system-and-tokens-at-small-team-scale/03-w3c-design-tokens-format.md) should pair each `color-text-*` token with the specific `color-bg-*` tokens it is designed to sit on, and the contrast must hold for *every* pair you ship. `--color-text-primary` on `--color-bg-surface` and on `--color-bg-muted` both need checking; a single bad pairing is the usual root cause of a surface failing audit.
 
 Two tools in the daily loop:
 
-- [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) <!-- needs-research: confirm current WebAIM Contrast Checker URL --> — paste two hex values, get the ratio and AA / AAA status.
-- [APCA (Advanced Perceptual Contrast Algorithm)](https://www.myndex.com/APCA/) <!-- needs-research: confirm current APCA URL --> — the next-generation algorithm currently under review for WCAG 3.0; useful for sanity-checking but WCAG 2.2 AA is still measured with the 2.0-era contrast formula.
+- [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) — paste two hex values, get the ratio and AA / AAA status.
+- [APCA (Advanced Perceptual Contrast Algorithm)](https://www.myndex.com/APCA/) — the next-generation algorithm currently under review for WCAG 3.0; useful for sanity-checking but WCAG 2.2 AA is still measured with the 2.0-era contrast formula.
 
 A token file with 24 colour tokens has roughly 24 × 6 = 144 potentially-bad pairings. You do not check them all; you check the pairings you actually use, which the real-token-usage audit catches ([chapter 03](03-automated-audit-wave-and-axe.md)).
 
@@ -198,7 +198,7 @@ A caption that says "[inaudible]" every 30 seconds is not a WCAG-passing caption
 
 ## The WCAG 2.2 additions (what changed from 2.1)
 
-[WCAG 2.2](https://www.w3.org/TR/WCAG22/) <!-- needs-research: confirm current WCAG 2.2 URL --> added nine new success criteria. The AA ones a founding designer must add to the baseline since 2.1:
+[WCAG 2.2](https://www.w3.org/TR/WCAG22/) added nine new success criteria. The AA ones a founding designer must add to the baseline since 2.1:
 
 - **2.4.11 Focus Not Obscured (Minimum) — AA.** Keyboard focus is not entirely hidden by author-created content.
 - **2.4.12 Focus Not Obscured (Enhanced) — AAA.** Entirely visible; AAA so aspirational, not floor.

@@ -2,14 +2,14 @@
 
 ## Why this chapter
 
-Automated accessibility tools catch an estimated **30–50% of WCAG failures** <!-- needs-research: confirm Deque's published "axe catches ~57% of WCAG issues automatically" figure and current percentage and source URL -->. That percentage is not a failure of the tools; it is the honest limit of what a static-analysis pass can catch without a human walking through the UI. The remaining 50–70% is manual — screen-reader behaviour ([chapter 04](04-manual-screen-reader-test.md)), cognitive flow, content clarity, inclusive-design judgement ([chapter 06](06-inclusive-design-beyond-compliance.md)).
+Automated accessibility tools catch an estimated **30–50% of WCAG failures** (Deque self-reports [~57% for its axe tooling](https://www.deque.com/axe/devtools/chrome-browser-extension/)). That percentage is not a failure of the tools; it is the honest limit of what a static-analysis pass can catch without a human walking through the UI. The remaining 50–70% is manual — screen-reader behaviour ([chapter 04](04-manual-screen-reader-test.md)), cognitive flow, content clarity, inclusive-design judgement ([chapter 06](06-inclusive-design-beyond-compliance.md)).
 
 But the automated 30–50% is **the cheap half**. It catches missing alt text, missing form labels, bad heading order, insufficient contrast on real-rendered tokens, invalid ARIA attributes, keyboard traps that are statically detectable. These are the issues the founding team should never ship past, because they are both easy to find and expensive to fix a quarter later.
 
 The chapter covers the two tools a founding designer runs on every critical surface before marking the handoff complete:
 
-- **[WebAIM WAVE](https://wave.webaim.org/)** <!-- needs-research: confirm current WAVE URL --> — browser-overlay audit, visual results on top of the live page.
-- **[Deque axe DevTools](https://www.deque.com/axe/devtools/)** <!-- needs-research: confirm current axe DevTools URL --> — DevTools-panel audit, structured issue list with severity and WCAG citation.
+- **[WebAIM WAVE](https://wave.webaim.org/)** — browser-overlay audit, visual results on top of the live page.
+- **[Deque axe DevTools](https://www.deque.com/axe/devtools/)** — DevTools-panel audit, structured issue list with severity and WCAG citation.
 
 The chapter is practical: tool setup, running the scan, reading the results, triaging into "fix now / fix later / accept".
 
@@ -28,10 +28,10 @@ Both tools are free. The audit flow below assumes both are installed.
 
 ### Installation and setup
 
-- **WAVE browser extension.** [Chrome / Edge / Firefox extensions](https://wave.webaim.org/extension/) <!-- needs-research: confirm current WAVE extension URL -->. 2-minute install. Open on any page.
-- **axe DevTools browser extension.** [Chrome / Firefox / Edge](https://www.deque.com/axe/devtools/chrome-browser-extension/) <!-- needs-research: confirm current axe DevTools Chrome extension URL -->. 2-minute install. Opens in a tab in browser DevTools.
-- **axe-core library in CI.** [axe-core](https://github.com/dequelabs/axe-core) <!-- needs-research: confirm current axe-core GitHub URL --> is the underlying engine; wrapped by [jest-axe](https://github.com/nickcolley/jest-axe) <!-- needs-research: confirm current jest-axe URL --> for unit tests, by [@axe-core/playwright](https://playwright.dev/docs/accessibility-testing) <!-- needs-research: confirm current Playwright accessibility-testing URL --> for e2e. The DevTools extension is the interactive surface; the library is the CI surface. Both are the same engine, so results are consistent.
-- **ESLint plugin for a11y in the code editor.** [eslint-plugin-jsx-a11y](https://github.com/jsx-eslint/eslint-plugin-jsx-a11y) <!-- needs-research: confirm current eslint-plugin-jsx-a11y URL --> catches class-of-issues at write-time — missing `htmlFor`, `<img>` without alt, click-without-key handlers. Any shadcn / Next.js starter includes this by default; verify it is on.
+- **WAVE browser extension.** [Chrome / Edge / Firefox extensions](https://wave.webaim.org/extension/). 2-minute install. Open on any page.
+- **axe DevTools browser extension.** [Chrome / Firefox / Edge](https://www.deque.com/axe/devtools/chrome-browser-extension/). 2-minute install. Opens in a tab in browser DevTools.
+- **axe-core library in CI.** [axe-core](https://github.com/dequelabs/axe-core) is the underlying engine; wrapped by [jest-axe](https://github.com/nickcolley/jest-axe) for unit tests, by [@axe-core/playwright](https://playwright.dev/docs/accessibility-testing) for e2e. The DevTools extension is the interactive surface; the library is the CI surface. Both are the same engine, so results are consistent.
+- **ESLint plugin for a11y in the code editor.** [eslint-plugin-jsx-a11y](https://github.com/jsx-eslint/eslint-plugin-jsx-a11y) catches class-of-issues at write-time — missing `htmlFor`, `<img>` without alt, click-without-key handlers. Any shadcn / Next.js starter includes this by default; verify it is on.
 
 ## What WAVE catches — a concrete list
 
@@ -85,7 +85,7 @@ How to fix: Add focus styles with sufficient contrast.
 
 For each issue in the axe list:
 
-1. **Is it a false positive?** axe is conservative; some rules fire on edge cases that are not actual failures. The rules documentation at [dequeuniversity.com/rules/axe](https://dequeuniversity.com/rules/axe/) <!-- needs-research: confirm current Deque University axe rules URL --> lets you check. False-positive rate is low but nonzero.
+1. **Is it a false positive?** axe is conservative; some rules fire on edge cases that are not actual failures. The rules documentation at [dequeuniversity.com/rules/axe](https://dequeuniversity.com/rules/axe/) lets you check. False-positive rate is low but nonzero.
 2. **If real, is this an "always ship with it fixed" issue or an "accept for now" issue?** Serious or Critical issues should be always-ship-fixed. Moderate and Minor issues can be filed as backlog if they touch the structural product shape rather than a single surface.
 3. **Fix the issue in the DOM or token file, not the audit output.** The correct fix for a missing label is `<label htmlFor="email">Email</label>`; the wrong fix is to add a rule that silences the finding.
 
@@ -130,7 +130,7 @@ Not every finding is a "fix now". The triage shape:
 
 The last bucket, **Accepted**, is load-bearing. An honest VPAT (Voluntary Product Accessibility Template) includes the known exceptions. A VPAT claiming "fully conformant" that any audit can falsify in five minutes is worse than no VPAT; enterprise procurement teams read these.
 
-The [VPAT 2.5 template from the Information Technology Industry Council (ITI)](https://www.itic.org/policy/accessibility/vpat) <!-- needs-research: confirm current ITI VPAT URL and version --> is the standard shape; the Accessibility Conformance Report (ACR) is the output document you share.
+The [VPAT 2.5Rev template from the Information Technology Industry Council (ITI)](https://www.itic.org/policy/accessibility/vpat) is the standard shape; the Accessibility Conformance Report (ACR) is the output document you share.
 
 ## The audit on the marketing site vs the product
 

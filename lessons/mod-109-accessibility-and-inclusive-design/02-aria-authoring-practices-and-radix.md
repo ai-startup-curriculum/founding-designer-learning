@@ -8,8 +8,8 @@ The core observation is unforgiving: **every custom component built from `<div>`
 
 The founding-stage answer is not to rebuild that contract per component. It is to compose two sources of truth:
 
-- **[WAI-ARIA Authoring Practices Guide (APG)](https://www.w3.org/WAI/ARIA/apg/)** <!-- needs-research: confirm current WAI-ARIA APG URL --> — the W3C-maintained reference describing the role, state, keyboard, and focus behaviour each widget is expected to implement. Not a specification; a pattern library.
-- **[Radix UI primitives](https://www.radix-ui.com/primitives)** <!-- needs-research: confirm current Radix Primitives URL --> — a headless component library that implements the APG patterns correctly, exposes them as unstyled React primitives, and is the accessibility foundation under [shadcn/ui](https://ui.shadcn.com/) — the default component system in [mod-107](../mod-107-design-system-and-tokens-at-small-team-scale/) and [mod-108](../mod-108-prototyping-with-ai-and-code-handoff/).
+- **[WAI-ARIA Authoring Practices Guide (APG)](https://www.w3.org/WAI/ARIA/apg/)** — the W3C-maintained reference describing the role, state, keyboard, and focus behaviour each widget is expected to implement. Not a specification; a pattern library.
+- **[Radix UI primitives](https://www.radix-ui.com/primitives)** — a headless component library that implements the APG patterns correctly, exposes them as unstyled React primitives, and is the accessibility foundation under [shadcn/ui](https://ui.shadcn.com/) — the default component system in [mod-107](../mod-107-design-system-and-tokens-at-small-team-scale/) and [mod-108](../mod-108-prototyping-with-ai-and-code-handoff/).
 
 This chapter covers five sections.
 
@@ -84,7 +84,7 @@ A fifth, specific to AI products:
 
 Radix UI publishes a set of **headless, unstyled, accessible React primitives**. "Headless" means the library provides the behaviour (focus management, keyboard handling, ARIA attributes) but not the visuals — you bring your own styles.
 
-Primitives in the Radix catalog include **Accordion, Alert Dialog, Avatar, Checkbox, Collapsible, Context Menu, Dialog, Dropdown Menu, Form, Hover Card, Label, Menubar, Navigation Menu, Popover, Progress, Radio Group, Scroll Area, Select, Separator, Slider, Switch, Tabs, Toast, Toggle, Toggle Group, Toolbar, Tooltip** <!-- needs-research: confirm current Radix primitive catalog is complete -->.
+Primitives in the Radix catalog include **Accordion, Alert Dialog, Aspect Ratio, Avatar, Checkbox, Collapsible, Context Menu, Dialog, Dropdown Menu, Form, Hover Card, Label, Menubar, Navigation Menu, Popover, Progress, Radio Group, Scroll Area, Select, Separator, Slider, Slot, Switch, Tabs, Toast, Toggle, Toggle Group, Toolbar, Tooltip, Visually Hidden**.
 
 Each primitive:
 
@@ -278,7 +278,7 @@ Radix now provides: arrow-key navigation along the tablist, Home / End jumps to 
 
 ### Conversion 4 — a DIY searchable select to Radix Combobox (community) or Select
 
-Radix core ships [Select](https://www.radix-ui.com/primitives/docs/components/select) <!-- needs-research: confirm current Radix Select URL -->, which is a non-searchable select. A searchable Combobox is often satisfied by [cmdk](https://cmdk.paco.me/) <!-- needs-research: confirm current cmdk URL --> (built by the same community, used widely in shadcn/ui's Command component) or by a composed Popover + input + list pattern that explicitly implements the Combobox APG pattern.
+Radix core ships [Select](https://www.radix-ui.com/primitives/docs/components/select), which is a non-searchable select. A searchable Combobox is often satisfied by [cmdk](https://github.com/dip/cmdk) (built by the same community, used widely in shadcn/ui's Command component) or by a composed Popover + input + list pattern that explicitly implements the Combobox APG pattern.
 
 The point of the fourth conversion is less about the specific primitive and more about the discipline: **a DIY searchable dropdown is a Combobox**, and the Combobox APG pattern is one of the most complex in the APG. Do not re-implement it; use cmdk or the equivalent.
 
@@ -286,7 +286,7 @@ The point of the fourth conversion is less about the specific primitive and more
 
 Radix covers a strong majority of the component surface. Where it does not — custom AI-specific UI, canvas-like editors, data-table virtualisation, novel interactions — the path is:
 
-1. **Check if cmdk, React Aria Components, or Headless UI covers it.** [React Aria Components](https://react-spectrum.adobe.com/react-aria/) <!-- needs-research: confirm current React Aria URL --> from Adobe is the closest alternative with broader widget coverage (Table, TreeGrid, Virtualizer). [Headless UI](https://headlessui.com/) <!-- needs-research: confirm current Headless UI URL --> from Tailwind Labs covers a smaller surface. Either is a credible foundation.
+1. **Check if cmdk, React Aria Components, or Headless UI covers it.** [React Aria Components](https://react-aria.adobe.com/) from Adobe is the closest alternative with broader widget coverage (Table, TreeGrid, Virtualizer). [Headless UI](https://headlessui.com/) from Tailwind Labs covers a smaller surface. Either is a credible foundation.
 2. **If still not covered, build from the APG spec directly.** Open the APG page for the matching pattern, implement roles / states / keyboard / focus in the order listed, and link the APG URL in the component's source as a reference.
 3. **Document the component's AT behaviour in the spec doc.** The [mod-108 chapter 05](../mod-108-prototyping-with-ai-and-code-handoff/05-handoff-contract-dev-mode-and-done-done.md) spec template includes an accessibility section; this is where the custom widget's roles, keyboard shortcuts, and focus behaviour are written out.
 4. **Test it with the audit flow from chapter 03 and the manual screen-reader walkthrough from chapter 04.** Automated audit alone will not catch custom-widget behaviour bugs.
