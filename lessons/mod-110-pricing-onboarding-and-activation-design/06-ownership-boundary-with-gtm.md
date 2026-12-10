@@ -10,7 +10,7 @@ Don't. Those are peer-curriculum and founder responsibilities, and taking them o
 - **GTM capture.** The Founding Designer disappears into ops-shaped work for a quarter; the brand system, the product-UX pattern language, and the design-handoff contract stop advancing.
 - **Hand-off debt.** The first GTM hire inherits a surface they did not design, a taxonomy they did not shape, and lifecycle email they did not write — all of which get rewritten.
 
-This chapter draws the line. The **Founding Designer owns the surface design and the measurement wire**; the **founders and the peer [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) <!-- needs-research: confirm peer repo URL --> own the strategy and the numbers**. The relationship is a close collaboration; the ownership is named explicitly.
+This chapter draws the line. The **Founding Designer owns the surface design and the measurement wire**; the **founders and the peer [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) own the strategy and the numbers**. The relationship is a close collaboration; the ownership is named explicitly.
 
 This chapter walks:
 
@@ -20,7 +20,7 @@ This chapter walks:
 - **Lifecycle email and the long tail of surfaces.** The next edge of ownership the designer will be pulled into.
 - **The Series A readiness bump.** How this chapter's boundaries shift when the GTM hire lands and the design team grows.
 
-Reference work: [Founder Mode](https://paulgraham.com/foundermode.html) <!-- needs-research: confirm Paul Graham's Founder Mode essay URL --> for the Founding-Designer-to-founder operating model this depends on; the operating cadence from [mod-101](../mod-101-founding-designer-position-and-ai-startup-operating-cadence/) <!-- needs-research: confirm mod-101 slug -->; the handoff-contract pattern from [mod-108](../mod-108-prototyping-with-ai-and-code-handoff/) <!-- needs-research: confirm mod-108 slug --> this chapter reapplies to GTM; [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) <!-- needs-research: confirm --> as the peer owner of the strategy side.
+Reference work: [Founder Mode](https://paulgraham.com/foundermode.html) for the Founding-Designer-to-founder operating model this depends on; the operating cadence from [mod-101](../mod-101-founding-designer-position-and-ai-startup-operating-cadence/); the handoff-contract pattern from [mod-108](../mod-108-prototyping-with-ai-and-code-handoff/) <!-- needs-research: confirm mod-108 slug --> this chapter reapplies to GTM; [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) <!-- needs-research: confirm --> as the peer owner of the strategy side.
 
 ## The three responsibility zones
 

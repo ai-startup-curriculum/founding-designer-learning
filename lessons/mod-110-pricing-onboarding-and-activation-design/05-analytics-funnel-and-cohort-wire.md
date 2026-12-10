@@ -16,15 +16,15 @@ This chapter walks:
 - **The growth-loop measurement collaboration.** The handoff to GTM; what the designer measures; what the operator measures.
 - **AI-specific measurement.** Prompt quality signals, model-cost cohorts, confidence-and-correction surfaces, memory-opt-in rates.
 
-Primary references: [PostHog product analytics documentation](https://posthog.com/docs), [Amplitude documentation](https://amplitude.com/docs), [Amplitude North Star Playbook](https://amplitude.com/north-star), [Mixpanel docs](https://developer.mixpanel.com/) <!-- needs-research: confirm Mixpanel docs URL -->, [Segment CDP docs](https://segment.com/docs/) <!-- needs-research: confirm Segment docs URL -->, [RudderStack docs](https://www.rudderstack.com/docs/) <!-- needs-research: confirm RudderStack docs URL -->, [Reforge growth courses](https://www.reforge.com/programs) <!-- needs-research: confirm Reforge programs URL and that a growth course exists at authoring time -->, the retention curve work most legibly captured in Dan Wolchonok's writing at Reforge <!-- needs-research: confirm Dan Wolchonok retention curve posts URL -->, and Ron Kohavi's [*Trustworthy Online Controlled Experiments*](https://experimentguide.com/) (Cambridge, 2020) <!-- needs-research: confirm experimentguide.com URL -->.
+Primary references: [PostHog product analytics documentation](https://posthog.com/docs), [Amplitude documentation](https://amplitude.com/docs), [Amplitude North Star Playbook](https://amplitude.com/north-star), [Mixpanel docs](https://docs.mixpanel.com/), [Segment CDP docs](https://segment.com/docs/), [RudderStack docs](https://www.rudderstack.com/docs/), [Reforge courses](https://www.reforge.com/programs), the retention curve work most legibly captured in [Dan Wolchonok's writing](https://www.danwolch.com/), and Ron Kohavi's [*Trustworthy Online Controlled Experiments*](https://experimentguide.com/) (Cambridge, 2020).
 
 ## The three tools — a one-screen decision
 
 Any of the three works for a founding-stage team; they diverge on secondary shape.
 
-- **[PostHog](https://posthog.com/)** <!-- needs-research: confirm URL -->. Open-source core, self-hostable, has analytics + feature flags + session replay + A/B testing in one SDK. Generous free tier (1M events/mo as of authoring <!-- needs-research: confirm current PostHog free-tier limits -->). The founding-stage default when the team wants one tool for everything.
-- **[Amplitude](https://amplitude.com/)** <!-- needs-research: confirm URL -->. Deeper native analytics, strong cohort tooling, the "North Star Playbook" is the richest publicly-available guide to naming your activation metric. More expensive on scale. Founding-stage free tier tends to be limited; appropriate when the team is analytics-first.
-- **[Mixpanel](https://mixpanel.com/)** <!-- needs-research: confirm URL -->. Historical founding-stage default; still solid. Strong funnel UI, retention chart is a reference pattern. Free tier generous for early-stage. Less all-in-one than PostHog; often paired with a separate feature-flag tool ([LaunchDarkly](https://launchdarkly.com/) <!-- needs-research: confirm --> or [Statsig](https://statsig.com/) <!-- needs-research: confirm -->).
+- **[PostHog](https://posthog.com/)**. Open-source core, self-hostable, has analytics + feature flags + session replay + A/B testing in one SDK. Generous free tier (first [1M product-analytics events/mo](https://posthog.com/pricing) as of authoring). The founding-stage default when the team wants one tool for everything.
+- **[Amplitude](https://amplitude.com/)**. Deeper native analytics, strong cohort tooling, the "North Star Playbook" is the richest publicly-available guide to naming your activation metric. More expensive on scale. Founding-stage free tier tends to be limited; appropriate when the team is analytics-first.
+- **[Mixpanel](https://mixpanel.com/)**. Historical founding-stage default; still solid. Strong funnel UI, retention chart is a reference pattern. Free tier generous for early-stage. Less all-in-one than PostHog; often paired with a separate feature-flag tool ([LaunchDarkly](https://launchdarkly.com/) or [Statsig](https://statsig.com/)).
 
 A one-screen decision for most founding-stage AI startups:
 
@@ -50,7 +50,7 @@ Event names are the *schema* the team is going to read in dashboards for the nex
 - **Lower-case with underscores.** Not CamelCase, not Title Case. Analytics tools mix these; a consistent one scans faster.
 - **Properties, not more events.** `message_sent` has a property `message_type ∈ {text, image, voice}`. Do not ship `message_sent_text`, `message_sent_image`, `message_sent_voice` as three different events. You'll regret it when you add `video` in a sprint.
 
-The canonical taxonomies: [Mixpanel's event naming guide](https://developer.mixpanel.com/docs/implementation-best-practices) <!-- needs-research: confirm URL -->, [Amplitude's behavioural taxonomy guide](https://amplitude.com/blog/taxonomy-playbook) <!-- needs-research: confirm Amplitude taxonomy playbook URL -->, [Segment's semantic events](https://segment.com/docs/connections/spec/semantic/) <!-- needs-research: confirm URL -->. Any of them is a starting template.
+The canonical taxonomies: [Mixpanel's events and properties guide](https://docs.mixpanel.com/docs/data-structure/events-and-properties), [Amplitude's data planning playbook](https://amplitude.com/docs/data/data-planning-playbook), [Segment's semantic events](https://segment.com/docs/connections/spec/semantic/). Any of them is a starting template.
 
 ### Founding-stage event set for pricing / onboarding / activation
 
@@ -109,7 +109,7 @@ Set **group / account properties** if the product is multi-tenant:
 
 - `account_id`, `account_tier`, `account_seat_count`, `account_created_at`, `account_mrr`.
 
-Both are critical for cohort slicing. The analytics tool's `identify()` / `group()` calls — [PostHog](https://posthog.com/docs/product-analytics/identify) <!-- needs-research: confirm PostHog identify docs URL -->, [Amplitude](https://amplitude.com/docs/sdks/analytics-sdks/browser/browser-sdk-2) <!-- needs-research: confirm Amplitude identify docs URL -->, [Mixpanel](https://developer.mixpanel.com/docs/javascript) <!-- needs-research: confirm Mixpanel identify docs URL --> — all have a "set this on first signup, update on change" shape. Ship both from day one.
+Both are critical for cohort slicing. The analytics tool's `identify()` / `group()` calls — [PostHog](https://posthog.com/docs/product-analytics/identify), [Amplitude](https://amplitude.com/docs/sdks/analytics/browser/browser-sdk-2), [Mixpanel](https://docs.mixpanel.com/docs/javascript) — all have a "set this on first signup, update on change" shape. Ship both from day one.
 
 ## The funnel wire
 
@@ -195,7 +195,7 @@ The Founding Designer should know which hat a flag is wearing for every surface 
 
 ## The growth-loop measurement collaboration
 
-A growth-loop strategy — a named sequence of acquisition → activation → retention → re-acquisition — is [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) <!-- needs-research: confirm --> territory. The Founding Designer collaborates by implementing the surface and instrumentation that makes the loop measurable. The handoff shape:
+A growth-loop strategy — a named sequence of acquisition → activation → retention → re-acquisition — is [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) territory. The Founding Designer collaborates by implementing the surface and instrumentation that makes the loop measurable. The handoff shape:
 
 - **GTM names the loop.** "Trial → Pro → referral → trial" is a loop; "signup → magic link → activation → paid" is a loop. Picking which the business is running is a business decision.
 - **GTM names the surfaces in the loop.** Which pages, which emails, which product moments are in the loop; which are not.
@@ -222,11 +222,11 @@ Updated on every surface change. Lives in the repo (`docs/analytics/surface-wire
 AI products have measurement surfaces generic SaaS does not. Six to wire.
 
 - **Prompt-level events.** `prompt_submitted` with properties for `prompt_length_chars`, `model_tier`, `has_attachment`. `prompt_response_received` with `latency_ms`, `tokens_in`, `tokens_out`, `cost_usd_estimate`. These let cost cohorts emerge later.
-- **Quality / feedback events.** `response_thumbs_up`, `response_thumbs_down`, `response_regenerated`, `response_edited_before_use`. The inline feedback events from AI-UX surfaces ([mod-104](../mod-104-ai-specific-ux-patterns/) <!-- needs-research: confirm mod-104 slug -->) become the quality signal.
+- **Quality / feedback events.** `response_thumbs_up`, `response_thumbs_down`, `response_regenerated`, `response_edited_before_use`. The inline feedback events from AI-UX surfaces ([mod-104](../mod-104-ai-specific-ux-patterns/)) become the quality signal.
 - **Model-tier cohorts.** Users who mostly use the cheap model vs. the smart model retain and convert differently. Slicing cohorts on model-tier reveals pricing implications.
 - **Error and refusal events.** `response_error`, `response_refused`, `response_safety_filtered`. The safety / refusal UX ([mod-104](../mod-104-ai-specific-ux-patterns/)) has conversion implications; if free-tier users see three refusals in their first session, activation plummets.
 - **Memory / personalisation opt-in.** `memory_opt_in_shown`, `memory_opt_in_accepted`, `memory_opt_out`. The consent surface from [chapter 02](02-activation-funnel-first-session.md#consent-and-data-use-disclosure) emits these.
-- **Agent / tool-call events.** For agent products ([mod-105](../mod-105-agent-interaction-and-tool-calling-ux/) <!-- needs-research: confirm mod-105 slug -->): `tool_call_proposed`, `tool_call_approved`, `tool_call_rejected`, `agent_run_completed`, `agent_run_errored`. Approval rates become a product-quality cohort.
+- **Agent / tool-call events.** For agent products ([mod-105](../mod-105-agent-interaction-and-tool-calling-ux/)): `tool_call_proposed`, `tool_call_approved`, `tool_call_rejected`, `agent_run_completed`, `agent_run_errored`. Approval rates become a product-quality cohort.
 
 The cost side of some of these is sensitive — do not send dollar amounts to a client-side analytics tool. Cost estimates should be computed server-side and attached to the event there, not in the browser.
 
@@ -239,7 +239,7 @@ A note the Founding Designer should know even if counsel runs it. Analytics even
 - **User-deletion handling.** When a user exercises a right-to-delete under GDPR, the analytics-tool user record is deleted too. Each tool has an API; the backend task runs on `user_deleted`.
 - **No prompt content in event properties.** `prompt_submitted` carries metadata (length, model) not the prompt text. Prompt text is covered by the DPA, not the analytics event stream.
 
-Peer coordination surface with [`ai-privacy-engineer-learning`](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning) <!-- needs-research: confirm peer repo URL -->.
+Peer coordination surface with [`ai-privacy-engineer-learning`](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning).
 
 ## Summary
 
