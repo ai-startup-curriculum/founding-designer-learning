@@ -9,7 +9,7 @@ Produce a working **opportunity solution tree (OST)** in the Teresa Torres shape
 ## Prerequisites
 
 - Read [chapter 01 — Continuous Discovery at Founding-Team Scale](../01-continuous-discovery-at-founding-scale.md) and [chapter 02 — JTBD for AI Products](../02-jtbd-for-ai-products.md).
-- Have skimmed Teresa Torres's [*Continuous Discovery Habits*](https://www.producttalk.org/continuous-discovery-habits/) overview and at least one OST-example post on the [Product Talk blog](https://www.producttalk.org/blog/). The canonical OST introduction post is a good single read if you have time for only one <!-- needs-research: cite the exact canonical Torres OST introduction post URL on producttalk.org (approx. 2016 "Opportunity Solution Tree: Visualize Your Discovery…") -->.
+- Have skimmed Teresa Torres's [*Continuous Discovery Habits*](https://www.producttalk.org/continuous-discovery-habits/) overview and at least one OST-example post on the [Product Talk blog](https://www.producttalk.org/blog/). The canonical OST introduction post — [*Opportunity Solution Trees: Visualize Your Discovery to Stay Aligned and Drive Outcomes*](https://www.producttalk.org/opportunity-solution-trees/) — is a good single read if you have time for only one.
 - Have the five-category assumption-test list from chapter 01 (desirability, viability, feasibility, usability, ethics) open while you build the level-4 test — the categories are also discussed in Marty Cagan's [*Inspired*](https://www.svpg.com/inspired-how-to-create-products-customers-love/) and the [SVPG product-discovery articles](https://www.svpg.com/articles/).
 - Pick a target company. Three options; pick one:
   1. A **real AI startup** you are working at, interviewing with, or would plausibly consider.
