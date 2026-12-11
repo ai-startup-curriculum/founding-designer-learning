@@ -28,7 +28,7 @@ The three are substitutable in the feature set that matters at founding scale. P
 
 At founding stage you are using any of these for:
 
-- **Event tracking.** Which events users perform, in what sequence. Keep an [explicit event-naming convention](https://posthog.com/docs/data/events) — [Noun]_[Verb]_[Modifier] (e.g., `summary_generated_from_meeting`). A sloppy event taxonomy in month one is a research debt you pay for every month after.
+- **Event tracking.** Which events users perform, in what sequence. Keep an [explicit event-naming convention](https://posthog.com/docs/data/events) — `[Noun]_[Verb]_[Modifier]` (e.g., `summary_generated_from_meeting`). A sloppy event taxonomy in month one is a research debt you pay for every month after.
 - **Funnel analysis.** Sequential conversion from step A to step B to step C. Useful for activation, onboarding, specific feature adoption.
 - **Retention / cohort analysis.** Did users from week 3 come back in week 4, week 5, week 8? The retention curve shape is the most load-bearing single analytics artifact at founding stage.
 - **Feature-flag-gated instrumentation.** Ship a change behind a flag, instrument both arms, compare — but see the small-N caveat below.
