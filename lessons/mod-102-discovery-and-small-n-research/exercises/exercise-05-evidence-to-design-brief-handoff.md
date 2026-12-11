@@ -57,7 +57,7 @@ Three to five sentences plus the six-section structure from chapter 06:
 A single paragraph plus the five-section structure from chapter 06:
 
 1. **What is being killed** (1 sentence; which candidate solution, linked to its original brief or sketch).
-2. **Why** (3–5 bullets, evidence-linked — the specific test result or quote that invalidated the load-bearing assumption). Each bullet names the assumption and its invalidating evidence, not just a vibe. ✅ *"Desirability assumption failed: 4 of 5 interviewees in [Dovetail: jtbd-interview-004..008] said they would rather paste into the existing tool than open ours."* ❌ *"Users didn't seem to want it."*
+2. **Why** (3–5 bullets, evidence-linked — the specific test result or quote that invalidated the load-bearing assumption). Each bullet names the assumption and its invalidating evidence, not just a vibe. ✅ *"Desirability assumption failed: 4 of 5 interviewees in \[Dovetail: jtbd-interview-004..008\] said they would rather paste into the existing tool than open ours."* ❌ *"Users didn't seem to want it."*
 3. **What we learned** — what we now know about the opportunity or the user that we did not before. One short paragraph.
 4. **What we are redirecting to** — the next bet or opportunity the resources flow into. Name the OST node or the next bet; "TBD" is not a redirect.
 5. **The state of the surface** — did we rip it out, hide it behind a flag, or is it never going to ship? If the surface is already in users' hands, include the one-line sunset or migration message you will send.
