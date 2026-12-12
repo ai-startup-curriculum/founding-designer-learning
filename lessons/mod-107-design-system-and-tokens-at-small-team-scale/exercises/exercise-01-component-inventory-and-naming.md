@@ -61,7 +61,7 @@ Produce the full table. Column format from chapter 01:
 
 Rules:
 
-- **`Name`**: PascalCase single noun. If sub-components exist, put them in a sub-row (`Dialog`, then `  DialogHeader`, `  DialogFooter`, `  DialogContent`, etc.).
+- **`Name`**: PascalCase single noun. If sub-components exist, put them in a sub-row (`Dialog`, then `DialogHeader`, `DialogFooter`, `DialogContent`, etc., indented in the table cell).
 - **`Source`**: `shadcn`, `Radix`, `app` (hand-built), or a specific library (`tiptap`, `tanstack-table`, `cmdk`). "Source" matters because it signals how much custom work has been put in.
 - **`Variants`**: a comma-separated flat list, or `—` if there are no variants. If the list exceeds five, that is a code smell — flag the component in part 5.
 - **`Used in`**: the top 1–3 places or a count. Empty = flag for deletion.
