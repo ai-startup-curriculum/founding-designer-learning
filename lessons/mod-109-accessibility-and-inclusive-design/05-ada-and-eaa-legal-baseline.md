@@ -20,7 +20,7 @@ A standing disclaimer: law and regulation change; enforcement actions evolve; sp
 
 ### What the ADA is
 
-The [Americans with Disabilities Act of 1990](https://www.ada.gov/) <!-- needs-research: confirm current ADA.gov URL --> is the US civil-rights statute prohibiting discrimination on the basis of disability. It has multiple titles; the two relevant to the web:
+The [Americans with Disabilities Act of 1990](https://www.ada.gov/) is the US civil-rights statute prohibiting discrimination on the basis of disability. It has multiple titles; the two relevant to the web:
 
 - **Title II** — state and local government services (including websites and web applications).
 - **Title III** — "public accommodations" operated by private entities. Historically covered physical stores, hotels, restaurants, offices. Case law has extended this to websites with nexus to a physical public accommodation; the extension to pure-digital-only businesses is more contested.
@@ -29,10 +29,10 @@ Both titles are enforced by the US Department of Justice (DOJ) and are also acti
 
 ### The 2024 DOJ Title II rule
 
-In April 2024 the US DOJ finalised a rule under ADA Title II explicitly adopting **WCAG 2.1, Level AA** as the technical standard for state and local government web content and mobile apps <!-- needs-research: confirm DOJ 2024 Title II rule final-rule date and that WCAG 2.1 AA is the adopted standard — rule is at 28 CFR Part 35 -->. Compliance deadlines:
+In April 2024 the US DOJ finalised a rule under ADA Title II ([89 FR 31320](https://www.ada.gov/assets/pdfs/web-rule.pdf), 28 CFR Part 35 subpart H) explicitly adopting **WCAG 2.1, Level AA** as the technical standard for state and local government web content and mobile apps. Compliance deadlines (as extended by the DOJ's April 2026 interim final rule):
 
-- **Public entities with a population of 50,000 or more**: **24 April 2026** <!-- needs-research: confirm exact compliance date -->.
-- **Public entities with a population of less than 50,000 and special district governments**: **26 April 2027** <!-- needs-research: confirm smaller-entity deadline -->.
+- **Public entities with a population of 50,000 or more**: **26 April 2027** (originally 26 April 2026 under the 2024 rule).
+- **Public entities with a population of less than 50,000 and special district governments**: **26 April 2028** (originally 26 April 2027).
 
 Why this matters to a startup that is not a government:
 
@@ -46,7 +46,7 @@ Title III of the ADA covers "places of public accommodation". Whether a pure-dig
 
 The practical founding-stage reality:
 
-- **ADA Title III private lawsuits are common.** Thousands of ADA web-accessibility lawsuits are filed per year in US federal court, concentrated in the Second, Ninth, and Eleventh Circuits <!-- needs-research: confirm current ADA-website-lawsuit annual totals; the Seyfarth Shaw annual report is often cited -->.
+- **ADA Title III private lawsuits are common.** Thousands of ADA web-accessibility lawsuits are filed per year in US federal court — [Seyfarth Shaw's ADA Title III tracker](https://www.adatitleiii.com/) recorded roughly 3,117 federal website-accessibility filings in 2025 — concentrated in New York (Second Circuit), Florida (Eleventh), and California (Ninth).
 - **Most settle.** Plaintiffs' demand letters typically require remediation plus a defined timeline plus legal fees; cases that go to trial are rare.
 - **Serial filers exist.** A small number of plaintiffs' firms file many cases per year; some are legitimate advocates, some are opportunistic. A founding startup is not the typical target, but the exposure scales with public visibility.
 - **Early remediation is the cheapest defence.** A product with WCAG 2.2 AA conformance and a current VPAT is a much harder target for a drive-by lawsuit; most will settle or move on.
@@ -62,7 +62,7 @@ The practical founding-stage reality:
 
 ### What the EAA is
 
-[Directive (EU) 2019/882](https://eur-lex.europa.eu/eli/dir/2019/882/oj) <!-- needs-research: confirm current EUR-Lex URL for the EAA; verify the directive number and that 2019/882 is the citation --> — the European Accessibility Act — is EU legislation that **requires private-sector accessibility across a defined list of digital products and services**. It was adopted in 2019; the **transposition deadline for EU member states was 28 June 2022**, and the **date of application — the date at which affected products and services must comply — is 28 June 2025** <!-- needs-research: confirm 2025-06-28 effective date and transposition status across member states -->.
+[Directive (EU) 2019/882](https://eur-lex.europa.eu/eli/dir/2019/882/oj) — the European Accessibility Act — is EU legislation that **requires private-sector accessibility across a defined list of digital products and services**. It was adopted in 2019; the **transposition deadline for EU member states was 28 June 2022**, and the **date of application — the date at which affected products and services must comply — is 28 June 2025**.
 
 The EAA covers:
 
@@ -74,12 +74,12 @@ The EAA covers:
 - **Passenger transport services** (web and mobile apps).
 - **Consumer terminal equipment** (self-service terminals, payment terminals, ticketing machines).
 
-The specific technical standard referenced is **[EN 301 549](https://www.etsi.org/standards#page=1&search=EN%20301%20549)** <!-- needs-research: confirm current ETSI EN 301 549 URL and current version -->, the European harmonised standard for ICT accessibility. EN 301 549 incorporates WCAG by reference — the current version aligns to WCAG 2.1 AA; a future EN 301 549 update is expected to reference WCAG 2.2.
+The specific technical standard referenced is **[EN 301 549](https://www.etsi.org/standards#page=1&search=EN%20301%20549)**, the European harmonised standard for ICT accessibility. EN 301 549 incorporates WCAG by reference — the version cited in the EU Official Journal (v3.2.1) aligns to WCAG 2.1 AA; a v4.1.1 update referencing WCAG 2.2 was published by ETSI in September 2026 and awaits OJ citation.
 
 ### What the EAA means for a startup
 
 - **If you sell a digital product or service to EU consumers that falls within scope, you must comply by 28 June 2025.**
-- **"Microenterprises" (fewer than 10 employees and under €2 million turnover) providing services are exempted from some obligations** <!-- needs-research: confirm microenterprise exemption text and scope in Directive 2019/882 Article 4(5) -->, but the exemption is narrow and should be verified with counsel for a specific product.
+- **"Microenterprises" (fewer than 10 employees and annual turnover or balance sheet total not exceeding €2 million) that provide services within scope are exempt from the services-side obligations under Article 4(5)** of Directive 2019/882; the exemption applies automatically to services only (not products), and status is re-tested against the thresholds each time — verify with counsel for a specific product.
 - **Enforcement is national.** Each EU member state has transposed the EAA into national law with its own enforcement regime; penalties and procedures vary.
 - **Procurement requires it.** EU public and private buyers increasingly require EAA / EN 301 549 conformance in RFPs; even a startup outside strict scope will see it in enterprise sales conversations.
 
@@ -91,7 +91,7 @@ The specific technical standard referenced is **[EN 301 549](https://www.etsi.or
 
 ## Section 508 — US federal procurement
 
-[Section 508 of the Rehabilitation Act](https://www.section508.gov/) <!-- needs-research: confirm current Section 508 URL --> requires US federal agencies to make their information and communication technology accessible. The current Revised 508 Standards (2017) harmonise with **WCAG 2.0 Level AA**; the standard has not formally been updated to 2.1 or 2.2 but there is active work toward it <!-- needs-research: confirm current Section 508 WCAG alignment; verify whether the Access Board has updated to 2.1 or 2.2 -->.
+[Section 508 of the Rehabilitation Act](https://www.section508.gov/) requires US federal agencies to make their information and communication technology accessible. The current Revised 508 Standards (the Access Board's 2017 final rule) still harmonise with **WCAG 2.0 Level AA**; no formal update to WCAG 2.1 or 2.2 has been issued.
 
 For a founding-stage startup not selling to federal government, Section 508 is not directly binding. It becomes relevant when:
 
@@ -104,12 +104,12 @@ Operating to WCAG 2.2 AA satisfies 508's WCAG 2.0 AA reference.
 
 ### What a VPAT is
 
-A **Voluntary Product Accessibility Template (VPAT)** is a document, authored by the vendor, stating the accessibility conformance of a specific product against one or more standards. The current template is **[VPAT 2.5 from the Information Technology Industry Council (ITI)](https://www.itic.org/policy/accessibility/vpat)** <!-- needs-research: confirm current ITI VPAT URL and latest version number -->; it has four editions:
+A **Voluntary Product Accessibility Template (VPAT)** is a document, authored by the vendor, stating the accessibility conformance of a specific product against one or more standards. The current template is **[VPAT 2.5Rev from the Information Technology Industry Council (ITI)](https://www.itic.org/policy/accessibility/vpat)** (released April 2025); it has four editions:
 
-- **VPAT 2.5 WCAG** — WCAG 2.0 / 2.1 / 2.2.
-- **VPAT 2.5 508** — Revised Section 508.
-- **VPAT 2.5 EU** — EN 301 549.
-- **VPAT 2.5 INT** — all three combined, the "international" edition.
+- **VPAT 2.5Rev WCAG** — WCAG 2.0 / 2.1 / 2.2.
+- **VPAT 2.5Rev 508** — Revised Section 508.
+- **VPAT 2.5Rev EU** — EN 301 549.
+- **VPAT 2.5Rev INT** — all three combined, the "international" edition.
 
 The output of the completed VPAT is called an **Accessibility Conformance Report (ACR)** — same document, different name depending on whether it has been filled in.
 
@@ -140,7 +140,7 @@ A VPAT that claims "Supports" everywhere and takes 10 minutes to generate is a V
 The vendor writes it. "Third-party audits" produce a VPAT signed by the auditor; that is the gold standard for enterprise sales. Founding-stage reality:
 
 - **Self-assessed VPAT** is the starting point. The founding designer or the implementing engineer completes it after running the audit flow from chapters 03 and 04.
-- **Third-party audit** becomes worth the money around **enterprise sales readiness** — typically Series A. Vendors include Deque, Level Access, TPGi <!-- needs-research: confirm current accessibility consultancy landscape and vendor names -->. Costs run $5k–$50k depending on surface area.
+- **Third-party audit** becomes worth the money around **enterprise sales readiness** — typically Series A. Established vendors include Deque, Level Access, and TPGi (now consolidated under Vispero, which also owns Freedom Scientific). Costs run $5k–$50k depending on surface area.
 
 ### Where the VPAT lives
 
@@ -160,7 +160,7 @@ An **Accessibility Statement** is a public page on the marketing site describing
 - **How to report accessibility issues** (email, form, dedicated address).
 - **Last reviewed date**.
 
-The EAA and a number of national regimes (e.g., [EU public-sector accessibility directive 2016/2102](https://eur-lex.europa.eu/eli/dir/2016/2102/oj) <!-- needs-research: confirm current EU Directive 2016/2102 URL --> for public-sector web, [Section 508 for US federal](https://www.section508.gov/)) have specific statement-content requirements. The [Web Accessibility Initiative Accessibility Statement generator](https://www.w3.org/WAI/planning/statements/) <!-- needs-research: confirm current W3C/WAI accessibility statement generator URL --> produces a compliant draft in under 30 minutes.
+The EAA and a number of national regimes (e.g., [EU public-sector accessibility directive 2016/2102](https://eur-lex.europa.eu/eli/dir/2016/2102/oj) for public-sector web, [Section 508 for US federal](https://www.section508.gov/)) have specific statement-content requirements. The [Web Accessibility Initiative Accessibility Statement generator](https://www.w3.org/WAI/planning/statements/) produces a compliant draft in under 30 minutes.
 
 ## The accessibility statement sits alongside the privacy policy
 

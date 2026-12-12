@@ -20,12 +20,12 @@ Chapter 02 is the ARIA / Radix foundation this chapter tests the behaviour of; c
 
 The two assistive technologies with substantial installed base among blind and low-vision users on the Western web:
 
-- **[NVDA (NonVisual Desktop Access)](https://www.nvaccess.org/)** — free, open-source, Windows-only. The most widely-used screen reader in WebAIM's periodic [Screen Reader User Survey](https://webaim.org/projects/screenreadersurvey10/) <!-- needs-research: confirm current WebAIM screen reader user survey URL and that NVDA remains a top-tier reader -->.
-- **[VoiceOver](https://support.apple.com/guide/voiceover/)** <!-- needs-research: confirm current VoiceOver user guide URL --> — built into macOS, iOS, iPadOS. The default on Apple platforms, and the only way to test the iPhone / iPad surface a mobile-web user actually experiences.
-- **JAWS (Freedom Scientific)** <!-- needs-research: confirm current JAWS URL and that it is still commercially shipping --> — commercial, paid, Windows. Still substantial installed base in some contexts (government, enterprise). Not required at founding stage; pick up at Series A if selling into enterprises where JAWS is dominant.
+- **[NVDA (NonVisual Desktop Access)](https://www.nvaccess.org/)** — free, open-source, Windows-only. Consistently among the most widely-used screen readers in WebAIM's periodic [Screen Reader User Survey](https://webaim.org/projects/screenreadersurvey10/).
+- **[VoiceOver](https://support.apple.com/guide/voiceover/)** — built into macOS, iOS, iPadOS. The default on Apple platforms, and the only way to test the iPhone / iPad surface a mobile-web user actually experiences.
+- **[JAWS](https://www.freedomscientific.com/products/software/jaws/)** (Freedom Scientific, a Vispero brand) — commercial, paid, Windows. Still substantial installed base in some contexts (government, enterprise). Not required at founding stage; pick up at Series A if selling into enterprises where JAWS is dominant.
 - **TalkBack** (Android, built-in) — mobile Android equivalent of VoiceOver. Not required at founding stage unless the product has a significant Android-mobile-web user base.
 
-The founding-stage starter set is **NVDA on Windows + VoiceOver on macOS**. If your team is Mac-only, [a Windows virtual machine with NVDA](https://www.nvaccess.org/download/) <!-- needs-research: confirm current NVDA download URL --> runs in Parallels / VMware / UTM in under 30 minutes.
+The founding-stage starter set is **NVDA on Windows + VoiceOver on macOS**. If your team is Mac-only, [a Windows virtual machine with NVDA](https://www.nvaccess.org/download/) runs in Parallels / VMware / UTM in under 30 minutes.
 
 ### Minimum keyboard shortcuts to know
 
@@ -55,7 +55,7 @@ You will not learn either screen reader in an hour. You will learn enough in an 
 - `Control` = stop speaking.
 - `Tab` / `Shift + Tab` = next / previous focusable element (works normally; VO reads each as you land).
 
-Both screen readers have [a gentle quick-start](https://webaim.org/articles/nvda/) <!-- needs-research: confirm current WebAIM NVDA article URL --> and [VoiceOver quick-start](https://webaim.org/articles/voiceover/) <!-- needs-research: confirm current WebAIM VoiceOver article URL --> documentation at WebAIM; 30-minute reads.
+Both screen readers have [a gentle quick-start](https://webaim.org/articles/nvda/) and [VoiceOver quick-start](https://webaim.org/articles/voiceover/) documentation at WebAIM; 30-minute reads.
 
 ## The critical-journey concept
 
@@ -224,9 +224,8 @@ The walkthrough-by-designer is **a necessary first pass**. It is not a substitut
 
 Running a 1-hour session with a screen-reader user, recruited through:
 
-- **[Access Works](https://www.accessworks.com/)** <!-- needs-research: confirm Fable (formerly Access Works) URL; the Fable platform runs user research with disabled participants -->,
-- **[Fable](https://makeitfable.com/)** <!-- needs-research: confirm current Fable URL -->,
-- **the local chapter of the [American Council of the Blind](https://www.acb.org/)** <!-- needs-research: confirm current ACB URL and that they facilitate user-research introductions --> or [RNIB](https://www.rnib.org.uk/) <!-- needs-research: confirm current RNIB URL --> for European contexts,
+- **[Fable](https://makeitfable.com/)**, an accessibility research platform powered by people with disabilities,
+- **the local chapter of the [American Council of the Blind](https://www.acb.org/)** or [RNIB](https://www.rnib.org.uk/) for European contexts,
 
 produces 10× the signal of a designer walkthrough. Budget this for the Series A readiness sprint; it is the highest-leverage single hour you can spend on accessibility as a product matures.
 
