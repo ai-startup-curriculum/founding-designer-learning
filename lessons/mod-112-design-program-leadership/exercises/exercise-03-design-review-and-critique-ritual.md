@@ -45,7 +45,12 @@ For each, name:
 - When it happens (day of week / stage of work / trigger condition).
 - Who attends (designers only? designer + engineer? designer + CEO? async or sync?).
 - The artefact going in (Figma link + written memo? prototype? PR preview?).
-- The artefact coming out (decision note? punch-list? sign-off checkbox in Linear?).
+- The artefact coming out (decision note? punch-list? sign-off checkbox in Linear?). Match the shape to the review per chapter 03: direction review outputs *"yes, design starts this week, with this scope"* or *"no, we need another conversation with two customers first"*; craft review outputs a shorter list of open questions than the designer came in with; ship review outputs *ship* or *block*. A cadence doc whose three "outputs" are all "notes in Notion" has not yet separated the reviews.
+
+Example row shapes:
+
+- ✅ *"Craft review — Tuesdays 10:00–10:45, designers only, async if London is out. In: 400-word memo + three Figma frames pinned in the file. Out: unresolved-threads list copied to the Figma file comments; author follows up by Thursday EOD."*
+- ❌ *"Design review — weekly, whoever can make it, bring what you have, we'll talk through it."* (no trigger, no attendee discipline, no input/output artefact — the review will collapse direction, craft, and ship into one meeting, which is the chapter's named failure mode.)
 
 The whole thing fits on one page. If it does not fit on one page, you are describing process, not cadence.
 
@@ -53,21 +58,34 @@ The whole thing fits on one page. If it does not fit on one page, you are descri
 
 A living document with at least **5 "good examples we point at"** entries and **5 "anti-patterns we have rejected"** entries. Each entry contains:
 
+- A **dated, attributed** header per chapter 03's two rules (every entry dated and attributed; entries get retired when they go stale).
 - A specific **interaction**, not a whole product. "Linear's keyboard shortcut overlay," not "Linear." "Stripe's inline card-input error state," not "Stripe."
 - A short paragraph (60–120 words) on *why* — what the interaction is doing well (or poorly), what principle it embodies, what surface of your product it maps to.
 - A screenshot or short Loom link where fair-use allows. At minimum, a URL to the live surface.
 
+Example entry shapes (mirror the chapter 03 examples):
+
+- ✅ *"2026-11-14 — GOOD (JF): Linear's issue-creator Cmd+Enter submit. Opening the issue-creator (C), typing the title, hitting Cmd+Enter to submit — all without touching the mouse, ~3s end-to-end. Our quick-add is ~7s because we're waiting on an animation; the craft move here is removing the animation when the keyboard is driving. Maps to our command palette and quick-add flow."*
+- ✅ *"2026-11-20 — ANTI-PATTERN (JF): the 'are you sure' modal on reversible actions. Rejected in the archive-project review. If we have to ask 'are you sure', the action is too destructive to be one click away — fix the entry point, don't add a confirmation. Exception: hard delete of billing-relevant data."*
+- ❌ *"Linear — good design." (no specific interaction, no date, no author, no rationale — this is a bookmark, not a craft-bar entry.)*
+
 Anti-patterns can be from competitors, from your own past work, or from well-known dark patterns. Name them without naming the team if the team is a peer company; the point is the pattern, not the shame.
+
+Add a short note at the bottom of the document on **retirement discipline** per chapter 03: if an anti-pattern has been impossible to avoid for three months, either the team re-litigates the rule or the rule was wrong. A craft-bar that only grows accumulates contradictions.
 
 ### Part 3 — the written-first critique template (~30 min)
 
-The ~400-word "what I am trying to do and what I am unsure about" memo template. Structure:
+The ~400-word "what I am trying to do and what I am unsure about" memo template. Mirror chapter 03's memo structure; the sections below are the exercise-required minimum. Structure:
 
 - **Context (80–100 words).** What is this surface, who uses it, what problem does it solve?
 - **What I am trying to do (100–120 words).** The specific design intent; the user story in one or two sentences, then the interaction shape.
 - **What I have tried (80–100 words).** Attempts, dead-ends, discarded directions. Named, not vague.
-- **What I am unsure about (80–100 words).** The specific question — framed tight enough that a reviewer can answer in a paragraph.
-- **What I am *not* asking about (20–40 words).** Explicit out-of-scope ("not asking about colour, type, spacing yet" or "not asking about the empty state in this pass").
+- **What I am unsure about (80–100 words).** The specific question — framed tight enough that a reviewer can answer in a paragraph. Example shapes:
+  - ✅ *"Help me decide between a full-screen modal and a right-side panel for the run-detail view. The panel lets users keep the list visible but caps content width at ~560px; the modal gives us ~900px but drops the user out of list context. I am leaning panel, but the comparison-across-runs use case (which three interviewees named) may fail at 560px."*
+  - ❌ *"Is this good?"* / *"Thoughts on the design?"* — unfalsifiable; the chapter calls out *is this good* as the single non-answerable critique question.
+- **What I am *not* asking about (20–40 words).** Explicit out-of-scope ("not asking about colour, type, spacing yet" or "not asking about the empty state in this pass"). This section is what keeps critique at the altitude you want; non-designers in particular will drift to colour and spacing if you leave the door open.
+
+Optional sections from the chapter's memo template — include if useful: **What I'm confident in** (2–3 bullets the team should *not* spend critique time on) and **What would be most useful from this critique** (one sentence: *"help me decide between X and Y"*).
 
 Then **fill the template in with a real design problem from your current work.** Not a hypothetical. Attach three Figma frames (or sketches) that correspond to "what I have tried." The real-problem constraint is the whole point of Part 3; if you skip it, the template never hits the friction that makes it useful.
 
@@ -75,27 +93,42 @@ Then **fill the template in with a real design problem from your current work.**
 
 A short plan for the next monthly calibration session per [chapter 03](../03-design-review-and-critique.md):
 
-- The **product** the team studies this month (e.g., [Raycast](https://www.raycast.com/) <!-- needs-research: confirm URL -->, [Height](https://height.app/) <!-- needs-research: confirm URL -->, [Arc](https://arc.net/) <!-- needs-research: confirm URL -->, [Linear](https://linear.app/) <!-- needs-research: confirm URL -->). Name a specific product.
+- The **product** the team studies this month (e.g., [Raycast](https://www.raycast.com/) <!-- needs-research: confirm URL -->, [Height](https://height.app/) <!-- needs-research: confirm URL -->, [Arc](https://arc.net/) <!-- needs-research: confirm URL -->, [Linear](https://linear.app/) <!-- needs-research: confirm URL -->). Name a specific product. Per chapter 03, rotate across sessions — the reference pool should widen to brand systems, editorial sites, hardware packaging over time, not collapse to "another product like us."
 - The **specific interactions** to screenshare — three to five, not the whole product. ("Raycast's command-palette fuzzy match + recent-items ordering," not "Raycast's UI.")
-- A **30-minute agenda** with timings — 5 min framing, 15 min walkthrough, 10 min "what we would steal / adapt / reject."
+  - ✅ *"Linear's cycle-view header: the week-range picker, the progress bar, the hover-affordance on each issue count."*
+  - ❌ *"Linear's cycles feature."* (too broad — the session will spend 10 minutes orienting and no time on specific craft moves.)
+- A **30-minute agenda** with timings — 5 min framing, 15 min walkthrough, 10 min "what we would steal / adapt / reject." For each interaction in the walkthrough, name the chapter 03 three-things prompt: *what the product does*, *what it explicitly does not do* (restraint is often the craft move), *what we would borrow or learn from*.
 - Who **facilitates** and who **takes notes** (rotate monthly).
+- The **two or three craft-bar entries** the session commits to adding — per chapter 03, the ritual's output artefact is new rows in the craft-bar doc, not a vibes-high feeling. If the session ends and nothing lands in the doc, the session effectively did not happen.
 
 ### Part 5 — the async critique channel conventions (~15 min)
 
 **3–5 rules on an index card** for the Slack / Discord / Linear channel where async critique happens. Index-card literal: fits in roughly 100 words.
 
-- Posting rules — what counts as a post (memo + frames? just frames? Loom?). What does not (one-line "thoughts?").
-- Response norms — expected response window, format of replies ("one concrete observation per reply" is a common rule), who the author responds to and how.
+- Posting rules — what counts as a post (memo + frames? just frames? Loom?). What does not (one-line "thoughts?"). Per chapter 03, the minimum is **frame + question + tag**: every post includes a screenshot or Figma frame link, states a specific question, and tags who the author wants eyes from.
+- Response norms — expected response window, format of replies ("one concrete observation per reply" is a common rule), who the author responds to and how. Per chapter 03: a single emoji (eyes, thumbs-up) = *seen*; a written comment = *engaging*; the author resolves the thread with an *updated — see new frame* or *decided to keep it because X, thanks for the eye* comment and closes the loop.
 - Thread discipline — when a thread moves to a sync, when it closes.
+
+Flag the auto-fail: the channel that is **announcements-dressed-as-critique**. A final design posted with *"thoughts?"* and no real question, reactions roll in, designer ships unchanged — that is applause, not critique. The posting rules above are the structural defence against it; name the failure mode on the card itself, not just the positive rules.
+
+Example index-card shape:
+
+- ✅ *"Post: frame + specific question + @design or @name. Reply: one observation per thread, author resolves within 48h. No 'thoughts?' posts — they're applause, not critique. Move to sync if the thread passes three back-and-forths."*
 
 ### Part 6 — the "critique with non-designers" one-pager (~15 min)
 
 A one-pager for inviting engineers, the CEO, PMs, or founders into design critique **without devolving into button-colour feedback**:
 
-- The **what-to-critique** list for non-designers (positioning, framing, comprehension, task flow, edge cases they would hit as users or implementers).
-- The **what-not-to-critique** list (colour, type, spacing, micro-interaction timing — unless they are being explicitly asked).
-- **Specific prompts** to hand non-designers before critique — three to five questions tailored to the surface ("Does the first screen make clear what this product is for?" is useful; "What do you think?" is not).
-- A norm on **how designers respond** to off-scope feedback without shutting it down (log it, thank it, move on).
+- The **what-to-critique** list for non-designers, organised by chapter 03's altitudes:
+  - **Engineers** critique handoff and feasibility ("the way this is specified is going to be a two-day build; is it worth it?"; "the spec doesn't say what happens when the API returns 429").
+  - **PMs** critique framing ("the user problem is sharper than the headline on this screen suggests"; "this assumes the user has already set up X; our data says 40% haven't").
+  - **Founders** critique positioning and taste ("this doesn't feel like us; we are supposed to feel calm, this feels frantic"; "a customer would open this and think we are more enterprise than we are").
+  - **Strangers in the office** critique first-impression comprehension ("what is this?", "what am I supposed to do here?").
+- The **what-not-to-critique** list (colour, type scale, exact component spacing, micro-interaction timing — the craft-team-only altitudes rooted in the brand tokens from [mod-106](../../mod-106-founding-stage-brand-identity/) and the system from [mod-107](../../mod-107-design-system-and-tokens-at-small-team-scale/)).
+- **Specific prompts** to hand non-designers before critique — three to five questions tailored to the surface. Example shapes:
+  - ✅ *"When you first open this screen, what do you think it is for?"* / *"If an evaluator from a customer company lands here, what would they try first?"* / *"What on this screen does not feel like us?"*
+  - ❌ *"Do you like it?"* / *"What do you think?"* / *"Thoughts?"* — elicit preferences, which the chapter names as the weakest signal in design feedback.
+- A norm on **how designers respond** to off-scope feedback without shutting it down (log it, thank it, move on). Include the chapter 03 redirect move verbatim as a worked example: when a founder says *"I think this should be blue,"* respond with *"that's a signal I want to understand — what is it about the current version that is reading wrong to you?"* Converts the low-altitude prescription back into the high-altitude observation, which is the actual expertise the non-designer brought to the room.
 
 ## Starter guidance
 
@@ -105,6 +138,7 @@ A one-pager for inviting engineers, the CEO, PMs, or founders into design critiq
 - **The non-designer one-pager has to make the distinction crisp.** Positioning, framing, and comprehension feedback from a non-designer is gold. Colour and spacing feedback from a non-designer is almost always noise in founding-stage. Say so, politely, in writing, up front — not in the moment.
 - **The three kinds of review map to different artefacts.** Direction review wants a memo and a rough sketch, not a high-fidelity Figma file. Craft review wants a Figma file and a prototype. Ship review wants a staging URL and a checklist. If your cadence doc blurs them, you will get polished Figma files at direction review and rough sketches at ship — the worst of both worlds.
 - **Name the facilitator and the note-taker every time.** Critique sessions without a named facilitator drift. Critique sessions without a note-taker generate no artefact and effectively did not happen. Both roles rotate; both are on the cadence doc.
+- **The lead models the critique language, visibly.** Per chapter 03, the designer-lead's job is to use *"I am confused about X"* over *"this is wrong,"* *"what if you tried Y"* over *"do Y,"* *"I notice Z; what is the thinking"* over *"you forgot Z"* — in writing, in channel comments, in review — until the team starts to mimic. Culture in a five-person team is built by whoever models it most visibly most frequently. If the kit's critique-language patterns are hiding in a line of the async-channel one-pager, pull them up — they belong on their own card, or at the top of the cadence doc.
 - **The kit is a shippable `/design-review` README.** Imagine committing it to a shared repo after the exercise. If any one of the six artefacts is too vague to drop in today, it is not done.
 
 ## Acceptance criteria
