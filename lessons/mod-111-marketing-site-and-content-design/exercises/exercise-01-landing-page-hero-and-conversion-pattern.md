@@ -27,17 +27,19 @@ The specific question: **does the homepage in its first-shipped form honestly an
 
 Document these choices in writing *before* opening the design tool.
 
-- **Hero shape.** Demo-first, docs-first, or video-first — per chapter 02. Write two to three sentences arguing the pick against your product's shape (one legible interaction? developer-facing with an API? multi-step workflow?). Note any constraints you're accepting (a demo endpoint will need rate-limiting; a video needs re-shooting cadence; a code snippet needs to stay current).
-- **Audience split.** Single-audience (one path), dual-audience (two CTAs, one page), or developer-first-with-enterprise-pivot. Argue the pick in one paragraph.
-- **CTA pair.** Primary (self-serve or request-access) and secondary (read the docs, book a demo, see how it works, view on GitHub, watch a demo). One sentence per choice.
+- **Hero shape.** Demo-first, docs-first, or video-first — per chapter 02. Write two to three sentences arguing the pick against your product's shape (one legible interaction? developer-facing with an API? multi-step workflow?). Note any constraints you're accepting (a demo endpoint will need rate-limiting; a video needs re-shooting cadence; a code snippet needs to stay current). Example shapes:
+  - ✅ *"Docs-first. Groundline's primary surface is the SDK, and the three-line `score_run()` call is the most-persuasive artifact for the target evaluator. Accepting the cost of keeping the snippet in sync with the published Python version each release."*
+  - ❌ *"We'll do a demo because demos are more engaging."* (no argument against product shape, no cost acknowledged)
+- **Audience split.** Single-audience (one path), dual-audience (two CTAs, one page), or developer-first-with-enterprise-pivot. Argue the pick in one paragraph. If you include an `Enterprise` nav link or CTA, name the real enterprise conversations that justify it (per chapter 02's Shape 3 rule — a desired audience is not a current audience).
+- **CTA pair.** Primary (self-serve or request-access) and secondary (read the docs, book a demo, see how it works, view on GitHub, watch a demo). One sentence per choice. Flag the auto-fail: a *"Join the waitlist"* primary on a product that is already self-serve is wrong per chapter 02; if that is what you picked, re-pick.
 
 ### Part 2 — design the hero (~30 min)
 
 Design the top 600 vertical pixels of the homepage at desktop (1440 px wide) and mobile (375 px wide), in both light and dark themes. At minimum:
 
 - **Category pre-headline** (if used): one phrase naming the category.
-- **Headline:** six to twelve words, verb-forward, names the transformation.
-- **Subhead:** one to two sentences, 15–30 words.
+- **Headline:** six to twelve words, verb-forward, names the transformation. Run your draft against chapter 02's test: *can a cold visitor tell, from the headline alone, roughly what the product does?* If the answer is "only if they already know the category," the headline is a slogan — rewrite it.
+- **Subhead:** one to two sentences, 15–30 words. Must *not* paraphrase the headline, lead with three adjectives, or hedge with *"the easiest way to..."* — the three failures called out in chapter 02.
 - **Hero visual:** the chosen shape — a live demo embed sketch (what surface, what input, what output), a code snippet (six to twelve lines, in the primary language, syntax-highlighted), or a product-recording placeholder with duration noted.
 - **Primary CTA** with the chosen verb; secondary CTA with the chosen verb.
 - **Top nav:** logo, 3–5 links (likely `Docs`, `Pricing`, `Changelog`, and one of `Blog` / `Customers` / `Enterprise` if applicable), one sign-in / sign-up control. Verify the nav shape is sustainable per [chapter 01](../01-marketing-site-surface.md)'s pitfalls (no empty `Enterprise` link on a product without enterprise, etc.).
@@ -60,7 +62,7 @@ Four columns per chapter 01. Each column has 3–5 links. Columns empty of real 
 
 A 400–600 word memo arguing the homepage decisions against the three visitor jobs. Structure:
 
-- **The three visitor jobs** (curious reader, evaluator, forwarder) — one paragraph each on what each visitor lands on, what above the fold answers them, what below the fold reassures, which URL they go to next.
+- **The three visitor jobs** (curious reader, evaluator, forwarder) — one paragraph each on what each visitor lands on, what above the fold answers them, what below the fold reassures, which URL they go to next. Example shape for one visitor: *"The evaluator — an infra engineer sent a link in Slack — lands on the hero and reads the code snippet in two seconds; the subhead confirms this is an eval harness, not an observability tool; the FAQ anchor `#training-data` reassures legal-adjacent concerns; they leave to `/docs/quickstart` to run the snippet on their own key."*
 - **Hero shape rationale.** Why demo / docs / video, and the specific trade-offs accepted.
 - **CTA pair rationale.** Why self-serve or request-access as primary; why the specific secondary.
 - **Audience split rationale.** How the page handles the developer and enterprise audiences; where they diverge in the IA; whether an `/enterprise` landing page exists in month-three plans.
@@ -75,13 +77,14 @@ A 400–600 word memo arguing the homepage decisions against the three visitor j
 - **Check the fold.** The visible part on a 1440 × 900 laptop monitor must include the headline, subhead, primary CTA, and enough of the hero visual to be recognizable. If anything load-bearing slips below, resize.
 - **The mobile hero is a distinct design, not a resize.** The hero visual usually stacks below the headline; the CTA is usually full-width; the nav is a hamburger. Design this explicitly.
 - **Do not ship empty sections.** If social proof is absent, omit. If no case studies exist, omit. "Trusted by" with four unknown logos is worse than no logos.
+- **Dry-run the forwarder test.** Pick one FAQ answer (e.g. the training-data one) and imagine Slacking its anchor URL into a conversation where someone just asked that exact question. If the anchor-linked answer is not self-contained — if it starts with *"As we mentioned above..."* or requires the reader to scroll for context — rewrite the answer so it stands alone. The forwarder visitor job depends on this.
 
 ## Acceptance criteria
 
 The exercise is complete when:
 
 - A Figma file (or equivalent) contains the full homepage at desktop (1440 px) and mobile (375 px) widths, in light and dark themes.
-- Hero includes category pre-headline (if chosen), headline, subhead, chosen hero visual with the correct shape (demo / docs / video), primary + secondary CTAs with verbs that match visitor intent, and top nav.
+- Hero includes category pre-headline (if chosen), headline, subhead, chosen hero visual with the correct shape (demo / docs / video), primary + secondary CTAs with verbs that match visitor intent, and top nav. The hero visual actually delivered matches the shape argued for in Part 1 — a Part-1 defense of "docs-first" that ships a product-recording in the final file is an incomplete exercise, not a pivot.
 - Feature band with 3–5 features, each with icon / illustration + verb-forward heading + two-sentence description.
 - Social proof present *with honest content* or deliberately omitted (and the omission noted in the memo).
 - FAQ with 4–8 questions covering the six founding-stage topics plus product-specific ones; accordion pattern; deep-linkable.
