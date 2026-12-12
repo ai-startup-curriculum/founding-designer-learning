@@ -27,7 +27,7 @@ The Founding Designer owns the **surface shape and the first-shipped version** o
 - **The `/security` or `/trust` page and the three legal pages' shells** — not the legal text (counsel), but the layout and the enterprise-champion-facing framing.
 - **The stack decision** — see [chapter 04](04-stack-decision.md). This is one of the load-bearing founding decisions because changing it later is expensive.
 - **The SEO baseline** — URL shape, headings, OG and schema markup, sitemap, robots. See [chapter 05](05-seo-and-og-baseline.md).
-- **The brand carrier for the marketing-and-docs surface** — tokens, voice, OG image template, type stack. Builds on [mod-106](../mod-106-founding-stage-brand-identity/) <!-- needs-research: confirm mod-106 slug --> and [mod-107](../mod-107-design-system-and-tokens-at-small-team-scale/) <!-- needs-research: confirm mod-107 slug -->.
+- **The brand carrier for the marketing-and-docs surface** — tokens, voice, OG image template, type stack. Builds on [mod-106](../mod-106-founding-stage-brand-identity/) and [mod-107](../mod-107-design-system-and-tokens-at-small-team-scale/).
 - **The accessibility floor** — WCAG 2.2 AA from [mod-109](../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 slug --> applies to every surface in this module.
 - **The forwardability discipline** — deep-linking, anchor IDs, OG images per page, so every URL is independently useful.
 

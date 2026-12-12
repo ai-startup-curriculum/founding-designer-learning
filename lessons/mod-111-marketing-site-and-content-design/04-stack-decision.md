@@ -146,9 +146,9 @@ The common combinations at founding stage.
 
 The two-stack pattern needs a small discipline layer so the site does not read as two sites.
 
-- **Shared brand tokens.** The marketing stack and the docs stack both ship the same color palette, type scale, and spacing scale from [mod-106](../mod-106-founding-stage-brand-identity/) and [mod-107](../mod-107-design-system-and-tokens-at-small-team-scale/) <!-- needs-research: confirm mod-107 slug -->. In practice this is a `tokens.css` or `tokens.json` file copied between both projects, or a small `@brand/tokens` NPM package the team maintains.
+- **Shared brand tokens.** The marketing stack and the docs stack both ship the same color palette, type scale, and spacing scale from [mod-106](../mod-106-founding-stage-brand-identity/) and [mod-107](../mod-107-design-system-and-tokens-at-small-team-scale/). In practice this is a `tokens.css` or `tokens.json` file copied between both projects, or a small `@brand/tokens` NPM package the team maintains.
 - **Shared nav and footer.** The top nav on `/docs` matches the top nav on `/`. Same links, same style, same auth state (if any). Docs-tool themes usually have a slot for custom nav — use it.
-- **Consistent URLs.** `product.com/docs/...` and `product.com/pricing`, not `docs.product.com` and `pricing.product.com`. Cookie-handling, analytics, and SEO all prefer the same origin. Modern hosted-docs tools support subpath routing via a reverse proxy (`/docs/*` → docs tool; everything else → marketing site); [Vercel's docs rewrites](https://vercel.com/docs/edge-network/rewrites) <!-- needs-research: confirm Vercel rewrites URL --> are the common tool.
+- **Consistent URLs.** `product.com/docs/...` and `product.com/pricing`, not `docs.product.com` and `pricing.product.com`. Cookie-handling, analytics, and SEO all prefer the same origin. Modern hosted-docs tools support subpath routing via a reverse proxy (`/docs/*` → docs tool; everything else → marketing site); [Vercel's docs rewrites](https://vercel.com/docs/routing/rewrites) are the common tool.
 - **Shared OG image template.** [Chapter 05](05-seo-and-og-baseline.md) covers the OG template; apply the same template to both stacks. Different OG images per surface is fine; different styles is not.
 
 ## The founding-call decision framework

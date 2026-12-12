@@ -13,7 +13,7 @@ This chapter walks four sections.
 - **OpenGraph, Twitter, and schema markup.** The social-and-search metadata baseline, applied per page.
 - **Sitemaps, robots, and crawl discipline.** The small-but-load-bearing operational layer.
 
-Reference points: [Google Search Central](https://developers.google.com/search) <!-- needs-research: confirm Google Search Central URL -->, [Google's SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) <!-- needs-research: confirm URL -->, [Schema.org](https://schema.org/) <!-- needs-research: confirm URL -->, [The Open Graph protocol](https://ogp.me/) <!-- needs-research: confirm ogp.me URL -->, [Twitter Cards documentation](https://developer.x.com/en/docs/x-for-websites/cards/overview/abouts-cards) <!-- needs-research: confirm X / Twitter cards docs URL given Twitter → X rebrand -->, [Mozilla's HTML head reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/head) <!-- needs-research: confirm MDN URL -->, [WebAIM on heading structure](https://webaim.org/techniques/semanticstructure/) <!-- needs-research: confirm URL -->.
+Reference points: [Google Search Central](https://developers.google.com/search), [Google's SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), [Schema.org](https://schema.org/), [The Open Graph protocol](https://ogp.me/), [X Cards markup reference](https://developer.x.com/en/docs/x-for-websites/cards/overview/markup), [Mozilla's HTML head reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/head), [WebAIM on heading structure](https://webaim.org/techniques/semanticstructure/).
 
 ## What the founding-stage team owes SEO, and what it doesn't
 
@@ -70,7 +70,7 @@ Additional rules that pay back later.
 
 ### Heading hierarchy
 
-The heading hierarchy is the **document outline a screen-reader user hears and a search-engine crawler reads**. It is also part of the accessibility baseline from [mod-109](../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 slug -->.
+The heading hierarchy is the **document outline a screen-reader user hears and a search-engine crawler reads**. It is also part of the accessibility baseline from [mod-109](../mod-109-accessibility-and-inclusive-design/).
 
 Four rules.
 
@@ -79,7 +79,7 @@ Four rules.
 - **Heading text is *human*, not a keyword stuffed phrase.** "Design the pricing page" beats "pricing page design for SaaS startups in 2026".
 - **Visible font size is independent of heading level.** A section that *reads* like an `<h3>` in the design can still be an `<h2>` in the outline. Styling is CSS; outline is semantics.
 
-A quick audit tool: in Chrome DevTools open the accessibility tree, or use the `Webhint` / `Lighthouse` audits, or use [the W3C HTML Validator](https://validator.w3.org/) <!-- needs-research: confirm URL --> with document-outline checking. The outline should read like a table of contents.
+A quick audit tool: in Chrome DevTools open the accessibility tree, or use the `Webhint` / `Lighthouse` audits, or use [the W3C HTML Validator](https://validator.w3.org/) with document-outline checking. The outline should read like a table of contents.
 
 ### Title and meta description
 
@@ -97,7 +97,7 @@ Every page has its own title and description. The two most-common anti-patterns.
 
 ### OpenGraph — the social preview surface
 
-Open Graph is the protocol every social platform and Slack-style product uses to render URL previews. The [OpenGraph protocol spec](https://ogp.me/) <!-- needs-research: confirm URL --> defines the tags; four are load-bearing.
+Open Graph is the protocol every social platform and Slack-style product uses to render URL previews. The [OpenGraph protocol spec](https://ogp.me/) defines the tags; four are load-bearing.
 
 - `og:title` — the social preview title. Usually matches `<title>` minus the brand suffix.
 - `og:description` — the social preview description. Usually matches the `<meta>` description, or is one sentence shorter.
@@ -123,9 +123,9 @@ Design an **OG image template** once and apply it per-page. Shape:
 Two approaches to generate.
 
 - **Hand-designed PNGs per important page** (homepage, pricing, launch post). Highest-quality output. Only works for a small site.
-- **Dynamic OG image generation.** [Vercel's `@vercel/og`](https://vercel.com/docs/functions/og-image-generation) <!-- needs-research: confirm Vercel OG docs URL --> renders OG images from React components at the edge. Pair with a template component (title + description + brand mark) and every page ships a tailored OG image automatically. This is the founding-stage default for Next.js stacks.
+- **Dynamic OG image generation.** [Vercel's `@vercel/og`](https://vercel.com/docs/og-image-generation) renders OG images from React components at the edge. Pair with a template component (title + description + brand mark) and every page ships a tailored OG image automatically. This is the founding-stage default for Next.js stacks.
 
-Verify the OG image renders correctly with the three testing tools: [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) <!-- needs-research: confirm Facebook Sharing Debugger URL -->, [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) <!-- needs-research: confirm URL -->, [Twitter / X Card Validator](https://cards-dev.twitter.com/validator) <!-- needs-research: confirm Twitter Card Validator URL given X rebrand -->, and open Slack / iMessage against the URL to test the render.
+Verify the OG image renders correctly with [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) and [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) (X retired its dedicated card validator in 2022; preview an X card by pasting the URL into the post composer), and open Slack / iMessage against the URL to test the render.
 
 ### Twitter / X cards
 
@@ -184,8 +184,8 @@ For a blog post, add an `Article` entry with `headline`, `datePublished`, `autho
 
 ### Testing the structured data
 
-- [Google Rich Results Test](https://search.google.com/test/rich-results) <!-- needs-research: confirm URL --> — the authoritative tool.
-- [Schema.org Validator](https://validator.schema.org/) <!-- needs-research: confirm URL -->.
+- [Google Rich Results Test](https://search.google.com/test/rich-results) — the authoritative tool.
+- [Schema.org Validator](https://validator.schema.org/).
 - Run against the homepage, pricing, docs root, and one blog post — the four surfaces the markup is on.
 
 ## Sitemaps, robots, and crawl discipline
@@ -194,9 +194,9 @@ Three small files that pay back out of proportion to the time they take.
 
 ### `/sitemap.xml`
 
-A list of every canonical URL on the site. Submitted to [Google Search Console](https://search.google.com/search-console) <!-- needs-research: confirm Google Search Console URL -->.
+A list of every canonical URL on the site. Submitted to [Google Search Console](https://search.google.com/search-console).
 
-Most stacks generate this automatically. In Next.js, [the sitemap route convention](https://nextjs.org/docs/app/api-reference/file-conventions/metadata/sitemap) <!-- needs-research: confirm Next.js sitemap docs URL --> produces `/sitemap.xml` from a single config file. In Framer, sitemap generation is automatic once pages are published. In hosted docs tools (Mintlify, Fern), the tool generates and serves the sitemap.
+Most stacks generate this automatically. In Next.js, [the sitemap route convention](https://nextjs.org/docs/app/api-reference/file-conventions/metadata/sitemap) produces `/sitemap.xml` from a single config file. In Framer, sitemap generation is automatic once pages are published. In hosted docs tools (Mintlify, Fern), the tool generates and serves the sitemap.
 
 Minimum content per URL:
 
@@ -229,14 +229,14 @@ Canonical tags matter when the same content is reachable at multiple URLs (query
 
 ### Google Search Console (and Bing Webmaster Tools)
 
-Register the site with [Google Search Console](https://search.google.com/search-console) <!-- needs-research: confirm URL --> on launch day. Benefits:
+Register the site with [Google Search Console](https://search.google.com/search-console) on launch day. Benefits:
 
 - Sitemap submission.
 - Crawl error reporting.
 - Mobile usability flags.
 - A view of which queries are driving clicks.
 
-Zero direct cost, ten minutes of setup. [Bing Webmaster Tools](https://www.bing.com/webmasters/) <!-- needs-research: confirm Bing Webmaster URL --> is the Bing equivalent; smaller volume but worth setting up once.
+Zero direct cost, ten minutes of setup. [Bing Webmaster Tools](https://www.bing.com/webmasters/) is the Bing equivalent; smaller volume but worth setting up once.
 
 ### Verification files
 
@@ -256,7 +256,7 @@ Before the site launches, walk this checklist once per page. Twenty minutes tota
 - Sitemap includes this URL.
 - `robots.txt` does not accidentally disallow this URL.
 - Schema.org JSON-LD present on the homepage and (for blog posts) per post.
-- Images have `alt` text per [mod-109](../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 slug -->.
+- Images have `alt` text per [mod-109](../mod-109-accessibility-and-inclusive-design/).
 - Page loads under 2 seconds on a throttled 3G connection (Lighthouse audit passes the default metrics).
 
 Ship.
