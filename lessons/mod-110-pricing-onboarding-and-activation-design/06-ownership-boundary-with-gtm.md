@@ -20,7 +20,7 @@ This chapter walks:
 - **Lifecycle email and the long tail of surfaces.** The next edge of ownership the designer will be pulled into.
 - **The Series A readiness bump.** How this chapter's boundaries shift when the GTM hire lands and the design team grows.
 
-Reference work: [Founder Mode](https://paulgraham.com/foundermode.html) for the Founding-Designer-to-founder operating model this depends on; the operating cadence from [mod-101](../mod-101-founding-designer-position-and-ai-startup-operating-cadence/); the handoff-contract pattern from [mod-108](../mod-108-prototyping-with-ai-and-code-handoff/) <!-- needs-research: confirm mod-108 slug --> this chapter reapplies to GTM; [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) <!-- needs-research: confirm --> as the peer owner of the strategy side.
+Reference work: [Founder Mode](https://paulgraham.com/foundermode.html) for the Founding-Designer-to-founder operating model this depends on; the operating cadence from [mod-101](../mod-101-founding-designer-position-and-ai-startup-operating-cadence/); the handoff-contract pattern from [mod-108](../mod-108-prototyping-with-ai-and-code-handoff/) this chapter reapplies to GTM; [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) as the peer owner of the strategy side.
 
 ## The three responsibility zones
 
@@ -36,8 +36,8 @@ The Founding Designer decides and ships.
 - **The checkout surface.** Pre-checkout confirmation, post-checkout success, billing settings page, failed-payment banner, transactional-email templates ([chapter 04](04-stripe-checkout-and-elements.md)).
 - **The event taxonomy.** Event names, property shape, user and group identifiers, funnel definitions ([chapter 05](05-analytics-funnel-and-cohort-wire.md)).
 - **The surface-wire deliverable.** The doc that maps every surface to the events it emits, the funnels it participates in, the flags it's behind.
-- **The accessibility floor** across all of the above ([mod-109](../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 slug -->).
-- **The brand voice** across all of the above ([mod-106](../mod-106-founding-stage-brand-identity/) <!-- needs-research: confirm mod-106 slug -->).
+- **The accessibility floor** across all of the above ([mod-109](../mod-109-accessibility-and-inclusive-design/)).
+- **The brand voice** across all of the above ([mod-106](../mod-106-founding-stage-brand-identity/)).
 
 ### Shared — the Founding Designer × founder × GTM call
 
@@ -54,14 +54,14 @@ Decisions where the Founding Designer is one of three or four voices; the call i
 
 Decisions the Founding Designer informs but does not make.
 
-- **Price points.** The actual numbers on each tier card. Pricing strategy is a packaging and willingness-to-pay question; it is [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) <!-- needs-research: confirm --> and founder territory. The designer ships the surface with placeholder numbers and iterates after each pricing iteration.
+- **Price points.** The actual numbers on each tier card. Pricing strategy is a packaging and willingness-to-pay question; it is [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) and founder territory. The designer ships the surface with placeholder numbers and iterates after each pricing iteration.
 - **The pricing model.** Usage-based, seat-based, flat, hybrid ([chapter 01](01-pricing-page-surface.md#the-model-framing-decision)). Model choice is a business-model question. Designer surfaces the per-model design-work implications; founder and GTM pick the model.
 - **Packaging** — what goes in which tier. A product-management question; GTM at founding stage, the first PM at Series A.
 - **Trial length and shape.** 7 days vs. 14 vs. 30; card-required vs. not. GTM call based on target conversion rate; designer executes.
 - **Discount programs.** Startup / non-profit / education / open source discount programs. GTM call.
 - **The growth-loop strategy.** Which loop the business is running; which channels feed which loop; the referral mechanics ([chapter 05](05-analytics-funnel-and-cohort-wire.md#the-growth-loop-measurement-collaboration)). GTM and founder territory.
 - **Lifecycle email strategy.** Which emails go out when, to what cohort, with what call-to-action ([lifecycle email section below](#lifecycle-email-and-the-long-tail-of-surfaces)). GTM owns the strategy; designer owns the template.
-- **Sales motion.** Self-serve vs. sales-led vs. hybrid at scale, outbound targets, enterprise-contract pricing. [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) <!-- needs-research: confirm --> territory.
+- **Sales motion.** Self-serve vs. sales-led vs. hybrid at scale, outbound targets, enterprise-contract pricing. [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) territory.
 - **Numbers accountability.** Being on the hook for "signups-to-paid conversion rate this week". The designer surfaces the numbers; the business accountability lives with founder and GTM.
 
 ## The GTM collaboration contract
@@ -105,11 +105,11 @@ Any of these is a recoverable signal; two of them at the same time is a sign the
 
 ## The pre-PM / pre-GTM-hire exception
 
-At the earliest founding stage, there is no PM, no GTM person, no growth operator — and sometimes no CEO-of-revenue. The founder is doing all three plus engineering plus sales. The Founding Designer can get pulled in; the peer [`ai-augmented-product-manager-learning`](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning) <!-- needs-research: confirm peer repo URL --> curriculum covers the PM-shaped work explicitly; the GTM-shaped work doesn't have the same cover.
+At the earliest founding stage, there is no PM, no GTM person, no growth operator — and sometimes no CEO-of-revenue. The founder is doing all three plus engineering plus sales. The Founding Designer can get pulled in; the peer [`ai-augmented-product-manager-learning`](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning) curriculum covers the PM-shaped work explicitly; the GTM-shaped work doesn't have the same cover.
 
 The pattern for saying yes without the three failures at the top of this chapter:
 
-- **Name the arrangement explicitly.** "I'm covering the GTM analytics layer until \<hire date\>; this is a temporary extension of my ownership and the design mandate still comes first." Document in the founder-designer operating contract from [mod-101](../mod-101-founding-designer-position-and-ai-startup-operating-cadence/) <!-- needs-research: confirm mod-101 slug -->.
+- **Name the arrangement explicitly.** "I'm covering the GTM analytics layer until \<hire date\>; this is a temporary extension of my ownership and the design mandate still comes first." Document in the founder-designer operating contract from [mod-101](../mod-101-founding-designer-position-and-ai-startup-operating-cadence/).
 - **Budget it explicitly.** "I can spend 20% of my time on the funnel operations work; that comes out of the brand-system / product-UX budget for the quarter." The founder needs to know the trade.
 - **Build for handoff from day one.** Every doc the designer produces in this window must be readable and inheritable by the first GTM hire — surface-wire, funnel weekly, experiment log all follow the same template a new GTM hire would recognise.
 - **Set a review date.** Three months in, review: is the hire on the horizon? If not, re-scope. If yes, start the handoff.
@@ -126,20 +126,20 @@ Lifecycle email is the first place the ownership line gets blurry. Every foundin
 - **A/B tests of subject lines and copy** — **GTM once a hire lands; pre-hire, the team skips most of them for traffic reasons.**
 - **Compliance** — CAN-SPAM, GDPR unsubscribe, preference center — **shared with legal / counsel.**
 
-The designer-owned template is a reusable design-system surface ([mod-107](../mod-107-design-system-and-tokens-at-small-team-scale/) <!-- needs-research: confirm mod-107 slug -->). The GTM-owned triggers live in whatever lifecycle tool the team picks ([Customer.io](https://customer.io/) <!-- needs-research: confirm URL -->, [Resend](https://resend.com/) <!-- needs-research: confirm URL -->, [Loops](https://loops.so/) <!-- needs-research: confirm URL and whether still active -->, [Postmark](https://postmarkapp.com/) <!-- needs-research: confirm URL -->).
+The designer-owned template is a reusable design-system surface ([mod-107](../mod-107-design-system-and-tokens-at-small-team-scale/)). The GTM-owned triggers live in whatever lifecycle tool the team picks ([Customer.io](https://customer.io/), [Resend](https://resend.com/), [Loops](https://loops.so/), [Postmark](https://postmarkapp.com/)).
 
 ### Other long-tail surfaces
 
 Similarly split-ownership surfaces that come up in the founding-stage quarter:
 
-- **The help centre / docs** — [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) <!-- needs-research: confirm --> and the forthcoming [mod-111](../mod-111-marketing-site-and-content-design/) <!-- needs-research: confirm mod-111 slug --> on marketing-site and content; the designer owns the IA and the page template, GTM owns the content strategy.
+- **The help centre / docs** — [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) and the forthcoming [mod-111](../mod-111-marketing-site-and-content-design/) on marketing-site and content; the designer owns the IA and the page template, GTM owns the content strategy.
 - **The changelog / release notes** — design owns the page template, GTM / founder writes the entries.
 - **Referral mechanics** — GTM owns the program design; the designer owns the surface (invite modal, reward UI).
 - **The customer-success onboarding call** — GTM / founder territory; the designer may contribute a one-pager "what we ship / what we measure" to help calibrate expectations.
 
 ## The Series A readiness bump
 
-The ownership boundary shifts once the GTM hire lands and the design team grows (covered end-to-end in [mod-112](../mod-112-design-program-leadership/) <!-- needs-research: confirm mod-112 slug -->). The founding-stage Founding Designer should be building toward that shift intentionally:
+The ownership boundary shifts once the GTM hire lands and the design team grows (covered end-to-end in [mod-112](../mod-112-design-program-leadership/)). The founding-stage Founding Designer should be building toward that shift intentionally:
 
 - **Everything owned becomes documented.** The surface-wire doc, the event taxonomy, the brand-system patterns the pricing / onboarding / upgrade surfaces live inside — each is a living artefact a new designer or a new GTM hire can read and extend.
 - **Shared decisions move to GTM.** Paywall location, trial shape, activation-metric definition — all become GTM-primary once the hire lands.
@@ -157,4 +157,4 @@ The Founding Designer's Series A deliverable here is a **working, instrumented, 
 - **The Series A readiness bump pulls shared decisions toward GTM and keeps deferred decisions deferred**, freeing the designer to invest back in brand, design system, and product UX.
 - **The Founding Designer's Series A deliverable is the instrumented revenue surface**, not the revenue numbers.
 
-This chapter closes the module. The exercises in `exercises/` apply the five surface chapters to a real product end-to-end; the project track in the curriculum ([projects/project-103-founding-designer-series-a-package](../../projects/project-103-founding-designer-series-a-package/) <!-- needs-research: confirm project-103 slug and directory --> ) sits above the module and integrates this module's surfaces into the Series-A package. [mod-111](../mod-111-marketing-site-and-content-design/) <!-- needs-research: confirm mod-111 slug --> picks up next, taking the marketing-site content and DX surface the pricing page lives inside into its own module-length treatment; [mod-112](../mod-112-design-program-leadership/) <!-- needs-research: confirm mod-112 slug --> extends to the hiring and program-leadership shift this chapter's Series-A readiness anticipates.
+This chapter closes the module. The exercises in `exercises/` apply the five surface chapters to a real product end-to-end; the project track in the curriculum ([projects/project-103-founding-designer-series-a-package](../../projects/project-103-founding-designer-series-a-package/)) sits above the module and integrates this module's surfaces into the Series-A package. [mod-111](../mod-111-marketing-site-and-content-design/) picks up next, taking the marketing-site content and DX surface the pricing page lives inside into its own module-length treatment; [mod-112](../mod-112-design-program-leadership/) extends to the hiring and program-leadership shift this chapter's Series-A readiness anticipates.
