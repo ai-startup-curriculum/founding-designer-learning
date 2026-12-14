@@ -12,8 +12,8 @@ The exercise is scoped to one homepage. Pricing design is scoped out (see [mod-1
 
 - Read [chapter 01 — The Marketing Site as a Founding-Stage Surface](../01-marketing-site-surface.md) and [chapter 02 — Landing Page Hero and Conversion Pattern](../02-landing-page-hero-and-conversion.md).
 - Pick one of: (a) your actual founding-stage product, (b) a chosen reference AI product you want to redesign, or (c) the fictional product **Groundline** — an agent-evaluation harness for teams shipping LLM features, with a Python and TypeScript SDK and a hosted dashboard.
-- A design tool (Figma recommended) with the design-system tokens from [mod-107](../../mod-107-design-system-and-tokens-at-small-team-scale/) <!-- needs-research: confirm mod-107 slug --> available, or a project-scoped stand-in.
-- Access to competitor homepages at [Linear](https://linear.app/) <!-- needs-research: confirm URL -->, [Vercel](https://vercel.com/) <!-- needs-research: confirm URL -->, [Stripe](https://stripe.com/) <!-- needs-research: confirm URL -->, [Resend](https://resend.com/) <!-- needs-research: confirm URL -->, [Anthropic](https://www.anthropic.com/) <!-- needs-research: confirm URL -->, [v0](https://v0.dev/) <!-- needs-research: confirm URL -->, open in separate tabs for scan reference.
+- A design tool (Figma recommended) with the design-system tokens from [mod-107](../../mod-107-design-system-and-tokens-at-small-team-scale/) available, or a project-scoped stand-in.
+- Access to competitor homepages at [Linear](https://linear.app/), [Vercel](https://vercel.com/), [Stripe](https://stripe.com/), [Resend](https://resend.com/), [Anthropic](https://www.anthropic.com/), [v0](https://v0.dev/), open in separate tabs for scan reference.
 
 ## Problem statement
 
@@ -48,7 +48,7 @@ Design the top 600 vertical pixels of the homepage at desktop (1440 px wide) and
 
 - **Feature band.** Three to five features. Each has: icon or small illustration, verb-forward heading, two-sentence description. No icon-strip-only layout; no six-feature grid.
 - **Social proof.** Pick one shape: logo strip, named testimonials (1–2), or metric callout. If no honest social proof exists yet, *omit the section* and note the omission in the critique memo.
-- **FAQ.** Four to eight questions. At minimum cover: what is it, who is it for, how does it compare to the nearest adjacent tool, do you use my data to train models, pricing (one-line + link to `/pricing`), how to contact you. Each answer deep-linkable (anchor ID on each question) and 2–4 sentences. Accordion pattern (Radix `Collapsible` or [APG `Disclosure`](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/) <!-- needs-research: confirm APG Disclosure URL -->).
+- **FAQ.** Four to eight questions. At minimum cover: what is it, who is it for, how does it compare to the nearest adjacent tool, do you use my data to train models, pricing (one-line + link to `/pricing`), how to contact you. Each answer deep-linkable (anchor ID on each question) and 2–4 sentences. Accordion pattern (Radix `Collapsible` or [APG `Disclosure`](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/)).
 
 ### Part 4 — design the footer (~15 min)
 
@@ -90,7 +90,7 @@ The exercise is complete when:
 - FAQ with 4–8 questions covering the six founding-stage topics plus product-specific ones; accordion pattern; deep-linkable.
 - Footer with four columns (or fewer if columns are honest about being empty), real social icons, copyright line.
 - Critique memo (400–600 words) covers three visitor jobs, hero-shape rationale, CTA-pair rationale, audience-split rationale, what you cut.
-- All text / non-text pairings in both themes meet WCAG 2.2 AA contrast per [mod-109](../../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 slug -->.
+- All text / non-text pairings in both themes meet WCAG 2.2 AA contrast per [mod-109](../../mod-109-accessibility-and-inclusive-design/).
 - No `TBD`, `lorem ipsum`, or placeholder-only sections — every section either ships or is honestly omitted with a note.
 
 ## Stretch goals

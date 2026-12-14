@@ -28,7 +28,7 @@ The Founding Designer owns the **surface shape and the first-shipped version** o
 - **The stack decision** — see [chapter 04](04-stack-decision.md). This is one of the load-bearing founding decisions because changing it later is expensive.
 - **The SEO baseline** — URL shape, headings, OG and schema markup, sitemap, robots. See [chapter 05](05-seo-and-og-baseline.md).
 - **The brand carrier for the marketing-and-docs surface** — tokens, voice, OG image template, type stack. Builds on [mod-106](../mod-106-founding-stage-brand-identity/) and [mod-107](../mod-107-design-system-and-tokens-at-small-team-scale/).
-- **The accessibility floor** — WCAG 2.2 AA from [mod-109](../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 slug --> applies to every surface in this module.
+- **The accessibility floor** — WCAG 2.2 AA from [mod-109](../mod-109-accessibility-and-inclusive-design/) applies to every surface in this module.
 - **The forwardability discipline** — deep-linking, anchor IDs, OG images per page, so every URL is independently useful.
 
 ### Shared with founders / engineering / product
@@ -86,7 +86,7 @@ A design hire focused purely on the marketing site, brand campaigns, and growth 
 
 **What they take.** The ongoing marketing-site design, campaign pages, brand surfaces, OG-image art direction.
 
-**What the Founding Designer keeps.** The design system, the broader product design, the bridge between marketing design and product design. Often shifts into a design-leadership role at this point. See [mod-112](../mod-112-design-program-leadership/) <!-- needs-research: confirm mod-112 slug -->.
+**What the Founding Designer keeps.** The design system, the broader product design, the bridge between marketing design and product design. Often shifts into a design-leadership role at this point. See [mod-112](../mod-112-design-program-leadership/).
 
 ### 4. The SEO / content / growth specialist (often ~Series B)
 
@@ -142,7 +142,7 @@ For the next SEO / growth hire.
 
 A `decisions.md` or equivalent, listing the load-bearing choices and the reasoning. Hero shape pick; stack pick; which CTAs; which audiences split; which schema types; which docs tool. Not a long document — ten to fifteen entries, two to four sentences each. Prevents the next hire from re-litigating decisions that have context the design already encoded.
 
-Shape (per [the Lightweight Architecture Decision Record format](https://adr.github.io/) <!-- needs-research: confirm ADR URL --> is a workable template):
+Shape (per [the Lightweight Architecture Decision Record format](https://adr.github.io/) is a workable template):
 
 ```markdown
 ## Decision: use Framer for marketing, Mintlify for docs
@@ -156,7 +156,7 @@ Shape (per [the Lightweight Architecture Decision Record format](https://adr.git
 
 ### The style-guide-in-a-file
 
-A short brand-voice-and-UI-copy guide for the site and docs. Pulls forward from [mod-106](../mod-106-founding-stage-brand-identity/) <!-- needs-research: confirm mod-106 slug -->. Example rules:
+A short brand-voice-and-UI-copy guide for the site and docs. Pulls forward from [mod-106](../mod-106-founding-stage-brand-identity/). Example rules:
 
 - Use second person ("you can…") in docs; third person ("Groundline helps teams…") in marketing.
 - Capitalize product names and model names (`Claude`, `Groundline`), lowercase our verbs (`ship`, `replay`).
@@ -190,7 +190,7 @@ The Founding Designer's role in the marketing-and-DX surface does not disappear 
 
 - Hires the next designers (marketing designer, content designer).
 - Sets the design-program-level conventions across marketing, product, docs.
-- Covered in [mod-112](../mod-112-design-program-leadership/) <!-- needs-research: confirm mod-112 slug -->.
+- Covered in [mod-112](../mod-112-design-program-leadership/).
 
 ### The two anti-patterns of the transition
 
@@ -219,7 +219,7 @@ The healthy response to each: *the baseline exists; the deeper work needs a spec
 - **The hiring triggers come in rough order**: content / DevRel hire first, DX engineer next, dedicated marketing designer, then SEO / content specialist.
 - **Four handoff artefacts** — marketing-site shape doc, docs shape doc, SEO baseline doc, and a decisions archive — make the inheritance cheap and should be built *during* the founding-stage work, not retrofitted.
 - **A short style-guide-in-a-file** keeps new writers on-voice without re-interviewing the founders.
-- **After the first specialist hire, the Founding Designer shifts from primary author to reviewer and system owner**, and (toward Series B) into program leadership per [mod-112](../mod-112-design-program-leadership/) <!-- needs-research: confirm mod-112 slug -->.
+- **After the first specialist hire, the Founding Designer shifts from primary author to reviewer and system owner**, and (toward Series B) into program leadership per [mod-112](../mod-112-design-program-leadership/).
 - **Boundary signals matter** — spending more than a quarter of the week here, being asked for keyword strategy, being asked for a playground — are all cues to push for the hire rather than quietly absorb the work.
 
-With this, the module closes. The marketing-site, content, and DX surfaces exist at the founding-stage shape they need to; the next module ([mod-112](../mod-112-design-program-leadership/) <!-- needs-research: confirm mod-112 slug -->) picks up design-program leadership and the hiring and cross-functional shift that this module's depth-cap anticipates.
+With this, the module closes. The marketing-site, content, and DX surfaces exist at the founding-stage shape they need to; the next module ([mod-112](../mod-112-design-program-leadership/)) picks up design-program leadership and the hiring and cross-functional shift that this module's depth-cap anticipates.

@@ -12,7 +12,7 @@ The exercise focuses on *shape*, not full content coverage. You will not write f
 
 - Read [chapter 03 — The Documentation and DX Surface](../03-docs-and-dx-surface.md).
 - Pick one of: (a) your actual founding-stage product with a working SDK, (b) a chosen reference AI product (e.g. a vector DB, an inference API, an eval harness), or (c) the fictional product **Groundline** from [exercise 01](exercise-01-landing-page-hero-and-conversion-pattern.md) — an agent-evaluation harness with Python and TypeScript SDKs, one endpoint that scores an agent run, one that replays a run, one that returns a trace.
-- Access to reference docs sites: [Stripe docs](https://docs.stripe.com/) <!-- needs-research: confirm URL -->, [Linear API docs](https://linear.app/developers) <!-- needs-research: confirm URL -->, [Anthropic docs](https://docs.anthropic.com/) <!-- needs-research: confirm URL -->, [Vercel docs](https://vercel.com/docs) <!-- needs-research: confirm URL -->, [Resend docs](https://resend.com/docs/introduction) <!-- needs-research: confirm Resend docs URL -->, [the OpenAI Cookbook](https://cookbook.openai.com/) <!-- needs-research: confirm URL -->.
+- Access to reference docs sites: [Stripe docs](https://docs.stripe.com/), [Linear API docs](https://linear.app/developers), [Anthropic docs](https://docs.anthropic.com/), [Vercel docs](https://vercel.com/docs), [Resend docs](https://resend.com/docs/introduction), [the OpenAI Cookbook](https://cookbook.openai.com/).
 - Familiarity with the [Diátaxis documentation framework](https://diataxis.fr/) <!-- needs-research: confirm Diátaxis URL -->.
 
 ## Problem statement
