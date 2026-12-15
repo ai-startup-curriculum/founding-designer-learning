@@ -36,7 +36,18 @@ The deliverable is a single file (Markdown or FigJam / Miro export + Markdown). 
   - ✅ *"I don't trust the summary enough to forward it to my director."*
   - ❌ *"Add a confidence indicator to the summary surface."*
 - Under each opportunity, name **one** candidate solution currently under test. If you do not have a candidate solution, explicitly write `candidate solution: none yet — under discovery`.
-- One assumption test described in full: which opportunity, which solution, which assumption, which of the five categories (desirability, viability, feasibility, usability, ethics), which method ([chapter 05](../05-research-tool-stack.md) tool table), success / failure condition pre-stated.
+- The tree renders as nested Markdown lists or as an exported FigJam / Miro image embedded in the Markdown. A text-only tree is acceptable for the exercise; a shared-workspace version is the stretch goal below.
+
+### The assumption test
+
+For **one** of the candidate solutions above, specify the single riskiest load-bearing assumption and the test you would run this week. The specification has six fields:
+
+- **Opportunity.** Which level-2 node.
+- **Solution.** Which level-3 node.
+- **Assumption.** One sentence naming the load-bearing claim ("users will click a low-confidence sentence through to source before pasting the summary"), not a vague statement ("users want more confidence"). The assumption should be falsifiable in one week with the method you name next.
+- **Category.** One of the five from [chapter 01](../01-continuous-discovery-at-founding-scale.md) (desirability, viability, feasibility, usability, ethics). Name only one; if the test spans two categories, it is probably two tests.
+- **Method.** The specific tool / technique from [chapter 05](../05-research-tool-stack.md)'s tool table (e.g., a Maze unmoderated prompt, a Lookback 30-minute moderated session, a fake-door landing page, a prompt-eval benchmark run). Reference the tool by name — "we'll run a user test" is not a method.
+- **Success / failure conditions.** Both stated in advance, as `N of M` counts per [chapter 04](../04-small-n-analytics-and-session-replay.md)'s small-N discipline. Example: *"Success: 3 of 5 users click through to source on a low-confidence sentence before pasting the summary. Failure: 3 of 5 users delete the low-confidence sentence without clicking through. If 2 of 5 do each, the result is inconclusive and we rerun with a sharper task next week."*
 
 ### The evidence stub
 
@@ -48,7 +59,12 @@ For each opportunity, note what evidence *would* justify it. Three sources per o
 
 ### The pruning commentary
 
-At the bottom of the deliverable, add a short section titled **"Pruned"** listing at least two opportunities or solutions you considered and *removed*, with a one-sentence reason each. This section is the discipline that distinguishes a usable OST from a wishlist.
+At the bottom of the deliverable, add a short section titled **"Pruned"** listing at least two opportunities or solutions you considered and *removed*, with a one-sentence reason each. This section is the discipline that distinguishes a usable OST from a wishlist. Each pruning note names the node, the reason, and — when the reason is evidence-driven — the evidence pointer:
+
+- ✅ *"Pruned opportunity: 'I can't tell which model the summary came from.' Two of five interviewees mentioned the model name unprompted; three did not care. Pruned as non-blocking for the root outcome. [Dovetail: jtbd-interview-007]"*
+- ❌ *"Pruned opportunity: didn't seem to matter."*
+
+A vague reason ("felt low-priority", "out of scope") is a signal the opportunity was never properly discovered in the first place — rewrite it as a specific tie to the root outcome, a specific competing opportunity you kept, or a specific piece of evidence that invalidated it.
 
 ## Starter guidance
 
@@ -57,6 +73,7 @@ At the bottom of the deliverable, add a short section titled **"Pruned"** listin
 - **Test the riskiest assumption**, not the easiest. For a new AI feature the easy test is usability; the risky test is almost always desirability or AI-feasibility. See [chapter 01](../01-continuous-discovery-at-founding-scale.md)'s five-category list.
 - Keep the tree pruned. If you have six opportunities, remove one before submitting. If you have four candidate solutions on one opportunity, pick the most defensible one. The point of the pruning is attention, not completeness.
 - Pre-state the **failure condition** of your assumption test explicitly, not just the success condition. "The confidence surface works if 3 of 5 users click through to source on a low-confidence sentence" is only half a test; the other half is "and it fails if 3 of 5 users delete the low-confidence sentence without clicking through." Writing both halves before the test prevents ex-post re-interpretation of ambiguous results.
+- Resist adding a **sub-opportunity layer** on your first OST. Teresa Torres's canonical shape supports multi-level opportunity branching, but at founding scale a two-level opportunity tree is almost always over-structured — you will struggle to prune, and you will confuse "opportunity sub-type" with "candidate solution". If you believe a sub-opportunity level is earned, write the justification into the deliverable per the stretch goal below.
 - The *shape* of the tree matters more than the specific content for this exercise; a defensible tree about the wrong product beats a confused tree about the right one.
 
 ## Acceptance criteria
