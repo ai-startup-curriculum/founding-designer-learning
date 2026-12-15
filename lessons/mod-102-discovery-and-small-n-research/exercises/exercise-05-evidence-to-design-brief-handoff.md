@@ -33,11 +33,16 @@ One-page, roughly 400–700 words, following the seven-section structure from ch
 
 1. **Opportunity** (1 sentence, linked to the OST node).
 2. **Evidence** (3–5 bullets, each linked to a Dovetail-style reference — real or placeholder like `[Dovetail: jtbd-interview-004]`).
-3. **Success criteria** (1–3, using the minimise / maximise / reach pattern from [chapter 02](../02-jtbd-for-ai-products.md)).
-4. **Load-bearing assumptions** (list, riskiest first, each tagged by the five-category list from [chapter 01](../01-continuous-discovery-at-founding-scale.md)). State whether each is tested or untested.
-5. **Design direction** (short — one paragraph and one or two embedded Figma frames or sketches). Include at least one AI-specific state (empty, confident output, low-confidence output, refusal, error) from [`mod-104`](../../mod-104-ai-specific-ux-patterns/)'s state catalogue.
-6. **Out of scope** (list — at least three items the engineers should explicitly not add).
-7. **Measurement plan** (events to instrument from [chapter 04](../04-small-n-analytics-and-session-replay.md), session-replay triggers, and the usability follow-up scheduled for post-ship).
+3. **Success criteria** (1–3, using the minimise / maximise / reach pattern from [chapter 02](../02-jtbd-for-ai-products.md)). Each criterion is a measurable outcome with a pre-stated `N of M` threshold.
+   - ✅ *"Reduce time-to-first-shareable-summary below 120 seconds for 4 of 5 new solo-operator users on their first session."*
+   - ❌ *"Make summaries faster."*
+4. **Load-bearing assumptions** (list, riskiest first, each tagged by the five-category list from [chapter 01](../01-continuous-discovery-at-founding-scale.md)). State whether each is tested or untested, and — if tested — link to the result. Format: `[category] Assumption sentence — tested (link) / untested`.
+   - ✅ *"[desirability] Solo operators will prefer an inline confidence pill to a separate "sources" tab — tested, [Maze unmoderated run #14, 4 of 5 clicked the pill before opening sources]."*
+   - ✅ *"[AI-feasibility] The model will return a confidence score correlated with human-judged correctness within ±15% — untested, benchmark eval scheduled Wednesday."*
+   - ❌ *"Users want more confidence — untested."* (Too vague to falsify; rewrite as a one-sentence behaviour claim.)
+5. **Design direction** (short — one paragraph and one or two embedded Figma frames or sketches). Include at least one AI-specific state from [`mod-104`](../../mod-104-ai-specific-ux-patterns/)'s state catalogue — pick from empty, loading, confident output, low-confidence output, refusal, or error. The embedded frame should show the state, not just reference it in prose; a confidence state described in words but not sketched is not yet a design direction.
+6. **Out of scope** (list — at least three items the engineers should explicitly not add). The honest out-of-scope list names the items the engineers *or* the CEO *would* have added absent the list — not safe exclusions like "theming" that nobody was going to ship anyway.
+7. **Measurement plan** (events to instrument from [chapter 04](../04-small-n-analytics-and-session-replay.md), session-replay triggers, and the usability follow-up scheduled for post-ship). Name the events by their taxonomy entry (e.g., `summary_generated`, `confidence_pill_clicked`, `output_regenerated`), name the replay triggers by the tool's native label (e.g., PostHog session-replay trigger on `output_regenerated > 3 in session`), and name the follow-up as a specific calendar slot (e.g., "5-user moderated replay review, Thursday of the shipping week").
 
 ### Artifact 2 — The roadmap bet
 
@@ -46,11 +51,15 @@ Three to five sentences plus the six-section structure from chapter 06:
 1. **The bet** (1 sentence in the "we are betting X weeks that Y will improve Z for segment S" shape). Example shapes:
    - ✅ *"We are betting the next six weeks that adding inline confidence signals and a one-click regenerate will raise first-session summary-acceptance from 2/5 to 4/5 for new solo-operator users."*
    - ❌ *"We are going to make the summary surface better."*
-2. **Why now** (2–3 sentences, cite 3+ Dovetail-linked pieces of evidence).
+2. **Why now** (2–3 sentences, cite 3+ Dovetail-linked pieces of evidence). The "now" matters as much as the "why" — if you cannot say what has changed in the last 4–8 weeks that makes this the right bet to start *this week*, the bet is probably premature or probably stale.
 3. **What we will have shipped at the end** (bulleted — *capabilities*, not features). "A user can [verb] in [time / condition]" beats "we will have built the [page]."
-4. **Kill criteria** (bulleted — specific results that would end the bet mid-flight). At least two, each phrased as a pre-stated numeric or evidence condition.
-5. **What we are not betting on** (bulleted — the deliberately-deprioritised opportunities). At least two, each a real option the CEO or a customer has plausibly raised.
-6. **Review date** (one calendar date mid-bet, one end-of-bet).
+   - ✅ *"A new solo-operator user can produce a confidence-annotated meeting summary and paste it into Slack in under 90 seconds on their first session."*
+   - ❌ *"We will have built the confidence-pill component and the summary-review surface."*
+4. **Kill criteria** (bulleted — specific results that would end the bet mid-flight). At least two, each phrased as a pre-stated numeric or evidence condition. Each criterion includes the measurement window and the sample size, not just the threshold.
+   - ✅ *"If by end of week 3, fewer than 2 of 5 users in moderated usability sessions click a low-confidence sentence through to source before pasting, we stop the bet."*
+   - ❌ *"If adoption is low, we reassess."*
+5. **What we are not betting on** (bulleted — the deliberately-deprioritised opportunities). At least two, each a real option the CEO or a customer has plausibly raised. "Not multi-language support" is weak unless a customer has actually asked; "not the enterprise SSO integration that Acme requested on Nov 14" is the real shape.
+6. **Review date** (one calendar date mid-bet, one end-of-bet). Both dates land on the team calendar *before* the bet starts, with the owner (usually the CEO + the Founding Designer) named for each review.
 
 ### Artifact 3 — The kill note
 
@@ -58,13 +67,27 @@ A single paragraph plus the five-section structure from chapter 06:
 
 1. **What is being killed** (1 sentence; which candidate solution, linked to its original brief or sketch).
 2. **Why** (3–5 bullets, evidence-linked — the specific test result or quote that invalidated the load-bearing assumption). Each bullet names the assumption and its invalidating evidence, not just a vibe. ✅ *"Desirability assumption failed: 4 of 5 interviewees in \[Dovetail: jtbd-interview-004..008\] said they would rather paste into the existing tool than open ours."* ❌ *"Users didn't seem to want it."*
-3. **What we learned** — what we now know about the opportunity or the user that we did not before. One short paragraph.
-4. **What we are redirecting to** — the next bet or opportunity the resources flow into. Name the OST node or the next bet; "TBD" is not a redirect.
+3. **What we learned** — what we now know about the opportunity or the user that we did not before. One short paragraph. The learning is phrased as a sharper claim about the user or the job, not as a self-assessment of the team.
+   - ✅ *"Solo operators treat the summary as a draft to be pasted-and-edited, not a final artifact — so confidence belongs on the sentence level, not the summary level."*
+   - ❌ *"We moved too fast and didn't validate the assumption."*
+4. **What we are redirecting to** — the next bet or opportunity the resources flow into. Name the OST node or the next bet; "TBD" is not a redirect. If the resources are being redirected *out of* the team entirely (hiring delay, shifted to another workstream), name that explicitly.
 5. **The state of the surface** — did we rip it out, hide it behind a flag, or is it never going to ship? If the surface is already in users' hands, include the one-line sunset or migration message you will send.
+   - ✅ *"Shipped behind a feature flag to 3% of traffic; flag will be removed and surface deleted in next Thursday's release. Users on the surface will see a one-line in-app notice: 'The sidebar summary is being replaced by inline confidence this Thursday — here's a link to the new flow.'"*
+   - ❌ *"We'll figure out how to turn it off later."*
 
 ### The audit test
 
 At the end of the deliverable, include a **90-second audit**: a short bullet list that imagines the CEO opening the three artifacts cold and listing the five questions they would most plausibly ask. Each question gets a one-sentence answer with a pointer into one of the three artifacts. If you cannot answer all five from the artifacts without additional context, the artifacts are not yet complete.
+
+The five questions tend to cluster around the same shapes — use them as a starter if you are stuck, but write your own in the voice of your actual CEO:
+
+- *"Why this opportunity and not the one Acme asked for last week?"* → pointer into the bet's **What we are not betting on** section.
+- *"When would we stop this bet?"* → pointer into the bet's **Kill criteria**.
+- *"Where is the evidence that this matters?"* → pointer into the brief's **Evidence** bullets (and the Dovetail links behind them).
+- *"What exactly is the engineer building next week?"* → pointer into the brief's **Design direction** and **Out of scope**.
+- *"What happened to the thing we were working on last month?"* → pointer into the **kill note**'s *what we learned* and *redirect* sections.
+
+If any of your five answers is "I'd have to explain in person," the artifacts are not yet audit-proof — fix the artifact, not the answer.
 
 ## Starter guidance
 
@@ -74,6 +97,7 @@ At the end of the deliverable, include a **90-second audit**: a short bullet lis
 - The **Out of Scope** section is the hardest to write honestly. Draft it, then show it to someone who does not know the product; if they cannot imagine why someone would plausibly expect those items, you have not listed the real ones. The real out-of-scope items are the ones the engineers or the CEO *would* have added absent the list.
 - **Kill criteria belong on the bet, not in the brief.** If you find yourself writing "we'll stop if X" in the design brief, the condition belongs in the roadmap bet (section 4) — the brief is a one-week commitment and does not get its own kill switch. Budget-exceed and scope-drift exits live in the Monday brief review, not in the brief itself.
 - **Pick an opportunity where you have an awkward kill to write.** If the kill note is easy — "we never really started building it" — you are picking a soft case. The learning shows up in killing something you had emotional investment in. A kill note on an opportunity you were personally championing is the one that makes the discipline stick.
+- **Write the three artifacts to different readers.** The brief is written for the engineer who will build it (so specifics and out-of-scope matter most). The bet is written for the CEO (so the tradeoff with other opportunities matters most). The kill note is written for *future-you and the next PM* (so the learning and the redirect matter most). If all three sound the same, you are writing one audience's voice three times.
 - Use the real OST / interview / usability evidence from prior exercises wherever you have it. Invented evidence is fine for the exercise mechanics but weaker for the integration learning.
 
 ## Acceptance criteria
