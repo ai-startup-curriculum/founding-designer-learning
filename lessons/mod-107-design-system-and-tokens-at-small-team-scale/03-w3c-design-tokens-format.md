@@ -2,7 +2,7 @@
 
 ## Why this chapter
 
-Chapters 01 and 02 established the shape and the Figma side; this chapter is the token file itself. "Design tokens" is a term that has drifted — at various points it has meant "a JSON file of colours", "the output of Style Dictionary", "whatever Tokens Studio exports", or just "the CSS variables in the stylesheet". Since 2021 there has been a shared specification being drafted by the [W3C Design Tokens Community Group](https://www.w3.org/community/design-tokens/) <!-- needs-research: confirm current W3C Design Tokens CG home URL -->, and since 2023 enough of the industry has adopted it that a founding-stage system has one real answer to "what shape are our tokens?".
+Chapters 01 and 02 established the shape and the Figma side; this chapter is the token file itself. "Design tokens" is a term that has drifted — at various points it has meant "a JSON file of colours", "the output of Style Dictionary", "whatever Tokens Studio exports", or just "the CSS variables in the stylesheet". Since 2021 there has been a shared specification drafted by the [W3C Design Tokens Community Group](https://www.w3.org/community/design-tokens/), and since 2023 enough of the industry has adopted it that a founding-stage system has one real answer to "what shape are our tokens?".
 
 The answer is: **use the W3C Design Tokens Format Module shape**, because every tool that consumes tokens — Figma (via Tokens Studio), Style Dictionary, every design-system vendor — is converging on it, and authoring in the right shape now means no rewrite at Series A. The specification is still a Working Draft; that is not a reason to wait — the specification is stable enough and widely enough implemented that adopting it today is a small risk and a large return.
 
@@ -19,7 +19,7 @@ The chapter is deliberately code-heavy — token JSON is small and benefits from
 
 The W3C Design Tokens Format Module (DTCG format) describes tokens as JSON documents. A **token** is any object with a `$value` property. A **group** is any object that contains tokens or other groups. Tokens and groups both support `$description` and `$extensions`; tokens additionally support `$type` (or inherit it from the group). References between tokens use curly-brace path notation: `"$value": "{color.brand.500}"`. That is the entire shape. Everything in this chapter is consequence.
 
-The authoritative reference is the [Design Tokens Format Module Working Draft](https://tr.designtokens.org/format/) <!-- needs-research: confirm current DTCG Format Module Working Draft URL -->. The format is still versioned — check the version your tooling supports — but the core shape above has been stable across drafts.
+The authoritative reference is the [Design Tokens Format Module 2025.10](https://www.designtokens.org/TR/2025.10/format/), the first stable version published by the DTCG in October 2025. The format is versioned — check the version your tooling supports — but the core shape above has been stable across drafts.
 
 ## The token file — the smallest useful example
 

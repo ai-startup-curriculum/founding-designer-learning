@@ -4,8 +4,8 @@
 
 Chapter 03 authored the token file in the W3C Design Tokens Format Module shape. This chapter is the pipeline that turns that file into the artefacts the product actually consumes: a CSS custom-properties stylesheet, the Tailwind theme, and (if the product has one) an iOS Swift palette and an Android XML resource set. The pipeline has two sides.
 
-- **Figma side — [Tokens Studio](https://tokens.studio/) <!-- needs-research: confirm current Tokens Studio URL --> (the Figma plugin)** is where designers edit tokens in a UI that is friendlier than raw JSON, and where the same tokens drive the Figma library's variables. Tokens Studio reads and writes `.tokens.json` files in a format that is a close dialect of the DTCG spec.
-- **Code side — [Style Dictionary](https://amzn.github.io/style-dictionary/) <!-- needs-research: confirm current Style Dictionary docs URL and current major version --> (Amazon's open-source token-build tool)** reads the `.tokens.json` files and transforms them into the target outputs — CSS, Tailwind config, Swift, XML, anything else via a custom format.
+- **Figma side — [Tokens Studio](https://tokens.studio/) (the Figma plugin)** is where designers edit tokens in a UI that is friendlier than raw JSON, and where the same tokens drive the Figma library's variables. Tokens Studio reads and writes `.tokens.json` files in a format that is a close dialect of the DTCG spec.
+- **Code side — [Style Dictionary](https://styledictionary.com/) (originally Amazon's open-source token-build tool, now co-maintained with Tokens Studio)** reads the `.tokens.json` files and transforms them into the target outputs — CSS, Tailwind config, Swift, XML, anything else via a custom format.
 
 This chapter covers four things.
 
@@ -44,11 +44,11 @@ The architecture a founding-stage system should default to:
 
 The single source of truth is the `.tokens.json` files in the engineering repo. Tokens Studio pushes and pulls them via its GitHub (or GitLab, or Bitbucket) sync; Style Dictionary reads them directly. This makes designer and engineer edits commutative: either side can edit, commit, and the other picks up the change on the next sync / pull.
 
-The *alternative* — Tokens Studio stores the canonical file in a cloud storage of its own (Supernova, or the plugin's own sync) and the engineering repo pulls from that — is also workable but adds an external dependency without benefit. Prefer repo-as-source. The exception is a team using [Supernova](https://supernova.io/) <!-- needs-research: confirm current Supernova URL --> or a similar DS-platform product as their canonical store; at founding stage that is usually overkill.
+The *alternative* — Tokens Studio stores the canonical file in a cloud storage of its own (Supernova, or the plugin's own sync) and the engineering repo pulls from that — is also workable but adds an external dependency without benefit. Prefer repo-as-source. The exception is a team using [Supernova](https://supernova.io/) or a similar DS-platform product as their canonical store; at founding stage that is usually overkill.
 
 ### Tokens Studio — the Figma plugin
 
-[Tokens Studio for Figma](https://docs.tokens.studio/) <!-- needs-research: confirm current Tokens Studio docs URL --> is the editor on the Figma side. Three things to know for a founding-stage setup:
+[Tokens Studio for Figma](https://docs.tokens.studio/) is the editor on the Figma side. Three things to know for a founding-stage setup:
 
 - **Tokens Studio reads and writes a dialect of DTCG.** It has some non-standard extensions (notably its own type names in some versions, and `$extensions.studio.tokens.*` metadata) but is close enough that files round-trip with Style Dictionary with no transformation.
 - **The plugin applies tokens as Figma variables.** On "Apply", every token in the active sets is pushed to the matching Figma variable. If the variable doesn't exist, it is created. This is the mechanism by which the Figma library's variables stay in sync with the JSON.
@@ -66,9 +66,9 @@ From here, designer edits happen in the plugin; engineer edits happen in the JSO
 
 ## Style Dictionary — the build side
 
-[Style Dictionary](https://amzn.github.io/style-dictionary/) is Amazon's open-source build tool for design tokens. It reads source files (any format, usually JSON), applies **transforms** (e.g., convert `#RRGGBB` to iOS's `UIColor(red:, green:, blue:)` initializer), and emits **outputs** (any target format, usually CSS / JS / Swift / XML).
+[Style Dictionary](https://styledictionary.com/) is an open-source build tool for design tokens (originally from Amazon, co-maintained with Tokens Studio since 2023). It reads source files (any format, usually JSON), applies **transforms** (e.g., convert `#RRGGBB` to iOS's `UIColor(red:, green:, blue:)` initializer), and emits **outputs** (any target format, usually CSS / JS / Swift / XML).
 
-At time of writing, the stable major version is v4; the API has changed across major versions, so confirm against current docs when setting up. <!-- needs-research: confirm Style Dictionary current major version and API shape; v4 introduced ESM support -->
+The current major version is v4, which rewrote the project in ES Modules (browser-compatible out of the box) and added DTCG-spec support; the API changed across major versions, so confirm against current docs when setting up.
 
 ### The minimal configuration
 
@@ -286,7 +286,7 @@ export const theme = {
 - **Pro:** Tailwind sees concrete values; JIT and plugins work fully.
 - **Con:** dark mode requires a `darkMode: 'class'` setup and separate colour entries, which effectively doubles the theme definition.
 
-**Tailwind v4 (released 2025)** changes some of this — the config is now authored in CSS using `@theme { ... }` blocks, which reference CSS variables directly and sidestep the pattern-A/pattern-B choice. <!-- needs-research: confirm Tailwind v4 release and @theme block behaviour --> Confirm against current docs when setting up.
+**[Tailwind v4](https://tailwindcss.com/blog/tailwindcss-v4) (released January 2025)** changes some of this — configuration is now CSS-first, authored inside `@theme { ... }` blocks that declare CSS custom properties from which Tailwind auto-generates utility classes, sidestepping the pattern-A/pattern-B choice. Confirm against current docs when setting up.
 
 **Founding-stage recommendation:** Pattern A for a quick start; Pattern B if the product leans heavily on Tailwind-specific tooling (CSS Modules introspection, plugin chains). Either way, the Style Dictionary build is the generator; the Tailwind config is downstream.
 

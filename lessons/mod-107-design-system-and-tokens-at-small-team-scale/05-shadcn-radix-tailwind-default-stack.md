@@ -30,11 +30,11 @@ The common options, scored against those axes:
 
 | Library | Behaviour / styling | Code ownership |
 | --- | --- | --- |
-| **[Material UI (MUI)](https://mui.com/)** <!-- needs-research: confirm current MUI URL --> | Behaviour and styling fused; theming overlay is deep but hard to escape. | npm dependency. |
-| **[Chakra UI](https://chakra-ui.com/)** <!-- needs-research: confirm current Chakra URL --> | Opinionated styling; good primitives but theme system is its own abstraction. | npm dependency. |
-| **[Ant Design](https://ant.design/)** <!-- needs-research: confirm current Ant Design URL --> | Highly opinionated enterprise styling. | npm dependency. |
-| **[Mantine](https://mantine.dev/)** <!-- needs-research: confirm current Mantine URL --> | Behaviour + CSS-in-JS styling; theming is reasonable. | npm dependency. |
-| **[Headless UI](https://headlessui.com/)** <!-- needs-research: confirm current Headless UI URL --> | Unstyled behaviour; pairs with Tailwind. | npm dependency. |
+| **[Material UI (MUI)](https://mui.com/)** | Behaviour and styling fused; theming overlay is deep but hard to escape. | npm dependency. |
+| **[Chakra UI](https://chakra-ui.com/)** | Opinionated styling; good primitives but theme system is its own abstraction. | npm dependency. |
+| **[Ant Design](https://ant.design/)** | Highly opinionated enterprise styling. | npm dependency. |
+| **[Mantine](https://mantine.dev/)** | Behaviour + CSS-in-JS styling; theming is reasonable. | npm dependency. |
+| **[Headless UI](https://headlessui.com/)** | Unstyled behaviour; pairs with Tailwind. | npm dependency. |
 | **[Radix Primitives](https://www.radix-ui.com/primitives)** | Unstyled behaviour; style with anything. | npm dependency. |
 | **shadcn/ui** | Opinionated Tailwind styles on Radix behaviour. | **Copy-paste; code lives in your repo.** |
 | **Hand-built** | Full control. | Full ownership; full cost. |
@@ -52,8 +52,8 @@ The headline reason: **a component library at founding stage is a liability the 
 
 Two founding-stage scenarios where this stack is not the right pick.
 
-- **Deeply enterprise-shaped product.** If the product's aesthetic is intentionally a vertical-SaaS enterprise look (Jira-shaped, Salesforce-shaped), [Ant Design](https://ant.design/) or [Blueprint](https://blueprintjs.com/) <!-- needs-research: confirm current Blueprint URL --> may actually save you time by giving you the look you want in a single library. The cost is lock-in; the win is time.
-- **React Native or native-first.** If the primary surface is iOS or Android native, shadcn is irrelevant. [React Native Paper](https://callstack.github.io/react-native-paper/) <!-- needs-research: confirm current RN Paper URL -->, [Tamagui](https://tamagui.dev/), or platform-native components (SwiftUI for iOS, Jetpack Compose for Android) are the right picks, and the token system from chapter 04 is consumed via the Swift / XML outputs instead of CSS.
+- **Deeply enterprise-shaped product.** If the product's aesthetic is intentionally a vertical-SaaS enterprise look (Jira-shaped, Salesforce-shaped), [Ant Design](https://ant.design/) or [Blueprint](https://blueprintjs.com/) may actually save you time by giving you the look you want in a single library. The cost is lock-in; the win is time.
+- **React Native or native-first.** If the primary surface is iOS or Android native, shadcn is irrelevant. [React Native Paper](https://oss.callstack.com/react-native-paper/), [Tamagui](https://tamagui.dev/), or platform-native components (SwiftUI for iOS, Jetpack Compose for Android) are the right picks, and the token system from chapter 04 is consumed via the Swift / XML outputs instead of CSS.
 
 Everything in this chapter below assumes the web / React / TypeScript default.
 
@@ -96,7 +96,7 @@ Two things Tailwind buys at founding stage:
 
 Three Tailwind-specific conventions worth adopting at founding stage:
 
-- **Use [`clsx`](https://www.npmjs.com/package/clsx) or [`cn`](https://ui.shadcn.com/docs/installation) (shadcn's helper that combines `clsx` with [`tailwind-merge`](https://www.npmjs.com/package/tailwind-merge))** <!-- needs-research: confirm clsx / tailwind-merge current package URLs --> for conditional class composition. `cn('base classes', isActive && 'active classes', className)` handles the merge-last-wins semantics tailwind-merge enforces.
+- **Use [`clsx`](https://www.npmjs.com/package/clsx) or [`cn`](https://ui.shadcn.com/docs/installation) (shadcn's helper that combines `clsx` with [`tailwind-merge`](https://www.npmjs.com/package/tailwind-merge))** for conditional class composition. `cn('base classes', isActive && 'active classes', className)` handles the merge-last-wins semantics tailwind-merge enforces.
 - **Set `darkMode: 'class'`** (or `'selector'` in newer versions) in `tailwind.config.ts` so dark mode is controlled by a `[data-theme="dark"]` attribute, matching the token output from chapter 04.
 - **Discourage arbitrary values (`[16.5px]`)** in code review. An arbitrary value is a token the product does not have; the right move is to add it to the token file or pick an existing token, not to inline the magic number.
 
@@ -236,8 +236,8 @@ Four categories of surface where shadcn / Radix / Tailwind is not the right pick
 
 Textareas and simple inputs are fine with shadcn. The moment the product needs **formatted editing** — bold, italic, headings, links, slash commands, mentions, image embeds — Radix has no answer and shadcn has no equivalent. Reach for:
 
-- **[Tiptap](https://tiptap.dev/)** <!-- needs-research: confirm current Tiptap URL --> — the modal choice for structured editing on top of ProseMirror. Headless, extensible, Tailwind-styleable.
-- **[Lexical](https://lexical.dev/)** <!-- needs-research: confirm current Lexical URL --> (Meta) — a performance-focused alternative; good for very large documents or heavy custom extension needs.
+- **[Tiptap](https://tiptap.dev/)** — the modal choice for structured editing on top of ProseMirror. Headless, extensible, Tailwind-styleable.
+- **[Lexical](https://lexical.dev/)** (Meta) — a performance-focused alternative; good for very large documents or heavy custom extension needs.
 - **[Plate](https://platejs.org/)** <!-- needs-research: confirm current Plate URL --> — a Slate-based React toolkit with many pre-built plugins; good for a shortcut when you need a lot of editor features fast.
 
 The editor is its own component world; it does not fit the Radix primitive shape. Treat it as a planned exception: one dedicated `components/editor/` folder, one of the three libraries above, Tailwind for styling the chrome around it.

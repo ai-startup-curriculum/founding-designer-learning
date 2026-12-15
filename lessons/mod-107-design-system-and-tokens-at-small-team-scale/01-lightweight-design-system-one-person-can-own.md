@@ -15,7 +15,7 @@ This is the version of a design system that **a single person authors, maintains
 
 ## What a founding-stage design system is — and is not
 
-A mature design system — Polaris at Shopify, Pajamas at GitLab, Lightning at Salesforce — is a cross-team product with its own team, its own backlog, its own release cadence, its own docs site, its own linter, and often its own accessibility, research, and content practices. [Shopify Polaris](https://polaris.shopify.com/) <!-- needs-research: confirm current Shopify Polaris URL --> has all of these; so does [Atlassian Design System](https://atlassian.design/). That is the right shape of a system for a 200-designer organisation.
+A mature design system — Polaris at Shopify, Pajamas at GitLab, Lightning at Salesforce — is a cross-team product with its own team, its own backlog, its own release cadence, its own docs site, its own linter, and often its own accessibility, research, and content practices. [Shopify Polaris](https://shopify.dev/docs/api/polaris) has all of these; so does [Atlassian Design System](https://atlassian.design/). That is the right shape of a system for a 200-designer organisation.
 
 A founding-stage system is a different artefact. The useful mental model: it is **the smallest visual-and-interaction contract** that lets a single designer and one or two engineers ship a product consistently, with an audit trail of what was decided and a clear way to change decisions later. Nothing more.
 
@@ -57,7 +57,7 @@ The inventory is a flat list, usually in `DESIGN_SYSTEM.md` or at the top of the
 
 A **good** founding-stage inventory has somewhere between 15 and 40 components. Below 15 is usually a sign that the product's surface is underspecified and components are being invented ad hoc per screen. Above 40 is almost always a sign of inventory bloat — the designer has created a `BlueButton` and a `GreenButton` and a `SubscriptionCTAButton` instead of a `Button` with variants, or has shipped three nearly-identical `Dialog` variants that should have been one.
 
-The [Brad Frost atomic-design decomposition](https://atomicdesign.bradfrost.com/chapter-2/) <!-- needs-research: confirm current Atomic Design chapter-2 URL for the atomic/molecular decomposition --> (atoms → molecules → organisms → templates → pages) is the classical frame for inventory structure. At founding stage the frame is useful as *conceptual* scaffolding — primitives, then compositions, then layouts — but a rigid atoms/molecules/organisms hierarchy in the file tree is usually overkill. A flatter structure is fine:
+The [Brad Frost atomic-design decomposition](https://atomicdesign.bradfrost.com/chapter-2/) (atoms → molecules → organisms → templates → pages) is the classical frame for inventory structure. At founding stage the frame is useful as *conceptual* scaffolding — primitives, then compositions, then layouts — but a rigid atoms/molecules/organisms hierarchy in the file tree is usually overkill. A flatter structure is fine:
 
 ```
 components/

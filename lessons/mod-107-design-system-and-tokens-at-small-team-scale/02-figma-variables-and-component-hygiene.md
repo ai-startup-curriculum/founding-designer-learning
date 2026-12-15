@@ -4,7 +4,7 @@
 
 Chapter 01 established that the founding-stage design system is one Figma library, one token file, one build, one component inventory, and one `DESIGN_SYSTEM.md`. This chapter is about the Figma library — specifically, the handful of authoring choices that determine whether the library is a durable artefact the second designer can inherit or a tangle of detached frames with inconsistent variants that has to be rebuilt.
 
-The craft in Figma has shifted a lot in the past three years. The old shape — many detached components, lots of styles, duplicate variant combinations exploded into separate components — has been replaced by **variables**, **variants with mode-aware token references**, and **component properties** (text, boolean, instance swap). [Figma's Best Practices docs](https://help.figma.com/hc/en-us/sections/4403273388055-Best-practices) <!-- needs-research: confirm current Figma best-practices section URL and that it covers components and variables --> are the baseline reference; this chapter is the pragmatic subset a Founding Designer actually ships against.
+The craft in Figma has shifted a lot in the past three years. The old shape — many detached components, lots of styles, duplicate variant combinations exploded into separate components — has been replaced by **variables**, **variants with mode-aware token references**, and **component properties** (text, boolean, instance swap). Figma's own Help Center articles on components, variants, and variables are the baseline reference; this chapter is the pragmatic subset a Founding Designer actually ships against.
 
 Four things to decide:
 
@@ -21,7 +21,7 @@ Before any of the Figma authoring: **decide, once, where the canonical design de
 
 - **Figma is the source of truth, code mirrors it.** Common for brand-forward consumer products. Designer owns the library; engineers consume via Figma dev-mode, generated exports, or hand-translation. Risk: if the Figma library drifts from what the product actually ships, a mismatch problem builds silently.
 - **Code is the source of truth, Figma mirrors it.** Common for developer-tool / infrastructure products with a designer embedded in the engineering repo. Engineer and designer edit components side-by-side; the designer's Figma library is a *representation* of what's in the repo, not the authority. Risk: Figma diverges because no one updates it after a code refactor.
-- **Tokens are the source of truth, both Figma and code consume them.** The pattern this module pushes. The token file in the engineering repo is authored collaboratively (designer in [Tokens Studio](https://tokens.studio/) <!-- needs-research: confirm current Tokens Studio URL --> — covered in chapter 04, engineer in the raw JSON), and both Figma variables and the code's CSS variables are generated from the same source. Risk: slightly more pipeline complexity; much less drift.
+- **Tokens are the source of truth, both Figma and code consume them.** The pattern this module pushes. The token file in the engineering repo is authored collaboratively (designer in [Tokens Studio](https://tokens.studio/) — covered in chapter 04, engineer in the raw JSON), and both Figma variables and the code's CSS variables are generated from the same source. Risk: slightly more pipeline complexity; much less drift.
 
 The third option — **tokens as source of truth** — is the recommended founding-stage default and the one the rest of the module is built around. Components can still live primarily in Figma (where designers edit them) or primarily in code (where engineers edit them); the tokens are the shared contract. The chapter-03 and chapter-04 chapters cover how to wire that up. For now: **choose, write the choice down in `DESIGN_SYSTEM.md`, and defend it.** The worst state is an unarticulated split where the designer believes Figma is authoritative and the engineer believes code is.
 
@@ -50,7 +50,7 @@ Variables and spacing tokens live on the parent, not on the slot contents — se
 
 Variants in Figma are a combinatorial device: a `Button` with `variant ∈ {default, destructive, outline, ghost, link}` and `size ∈ {sm, md, lg, icon}` and `state ∈ {default, hover, active, focus, disabled}` produces 5 × 4 × 5 = **100 variant combinations**. If every one is hand-authored, every token change cascades through 100 places.
 
-The industry-converging practice — explicitly recommended in [Figma's component-properties documentation](https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties) <!-- needs-research: confirm current Figma component-properties article URL --> — is to keep the variant matrix small by using **boolean properties** and **text properties** for everything that is not a true variant.
+The industry-converging practice — explicitly recommended in [Figma's component-properties documentation](https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties) — is to keep the variant matrix small by using **boolean properties** and **text properties** for everything that is not a true variant.
 
 ### What belongs as a variant
 
@@ -97,7 +97,7 @@ Two minor exceptions where state-as-variant is still worth authoring:
 
 ## Variables — the token layer in Figma
 
-Figma variables (introduced in 2023, matured since) are how the modern Figma library handles design tokens. [Figma's variables documentation](https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma) <!-- needs-research: confirm current Figma variables guide URL --> is the baseline reference. A variable is a named value (colour, number, string, boolean) that can be referenced from any component property that accepts that type. Variables support **modes**, which is how light / dark (and multi-brand, if ever needed) are expressed.
+Figma variables (introduced in 2023, matured since) are how the modern Figma library handles design tokens. [Figma's variables documentation](https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma) is the baseline reference. A variable is a named value (colour, number, string, boolean) that can be referenced from any component property that accepts that type. Variables support **modes**, which is how light / dark (and multi-brand, if ever needed) are expressed.
 
 The two things that matter at founding stage:
 
@@ -173,7 +173,7 @@ Figma's publish flow surfaces every change since last publish. Publish in **smal
 
 ### Dev Mode — the Figma-engineering contract
 
-[Figma's Dev Mode](https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode) <!-- needs-research: confirm current Figma Dev Mode guide URL --> is where engineers consume the library. Three things worth doing to make Dev Mode useful at founding stage:
+[Figma's Dev Mode](https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode) is where engineers consume the library. Three things worth doing to make Dev Mode useful at founding stage:
 
 - **Set the Dev-Mode code snippet to the real component name** when it differs from the Figma name. Figma lets you override the code preview; make the preview show `<Button variant="destructive" />` not `<Instance of Button/destructive />`.
 - **Expose role variables, not primitives, in the Inspect panel.** This is handled correctly if components reference role variables, as above. If engineers are inspecting and seeing `#6E7CFF` instead of `color/accent/default`, the component is not using the token layer.
