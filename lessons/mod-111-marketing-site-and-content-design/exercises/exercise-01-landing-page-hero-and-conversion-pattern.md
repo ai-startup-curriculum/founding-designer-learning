@@ -46,17 +46,28 @@ Design the top 600 vertical pixels of the homepage at desktop (1440 px wide) and
 
 ### Part 3 — design the three sections below the hero (~45 min)
 
-- **Feature band.** Three to five features. Each has: icon or small illustration, verb-forward heading, two-sentence description. No icon-strip-only layout; no six-feature grid.
-- **Social proof.** Pick one shape: logo strip, named testimonials (1–2), or metric callout. If no honest social proof exists yet, *omit the section* and note the omission in the critique memo.
-- **FAQ.** Four to eight questions. At minimum cover: what is it, who is it for, how does it compare to the nearest adjacent tool, do you use my data to train models, pricing (one-line + link to `/pricing`), how to contact you. Each answer deep-linkable (anchor ID on each question) and 2–4 sentences. Accordion pattern (Radix `Collapsible` or [APG `Disclosure`](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/)).
+- **Feature band.** Three to five features. Each has: icon or small illustration, verb-forward heading, two-sentence description. No icon-strip-only layout; no six-feature grid. The heading names an outcome or an action, not a noun.
+  - ✅ *"Replay any agent run — Step through a stored run frame-by-frame with inputs, intermediate tool calls, and model outputs on a single timeline. No instrumentation beyond the one-line SDK import."*
+  - ❌ *"Replay — Our replay feature lets you see what happened."* (noun-only heading; description restates the heading)
+- **Social proof.** Pick one shape: logo strip, named testimonials (1–2), or metric callout. If no honest social proof exists yet, *omit the section* and note the omission in the critique memo. A testimonial without a named person and a named company reads as fabricated per chapter 02; a logo strip of four unknown startups is worse than no strip.
+  - ✅ *"Groundline's replay took my debugging loop from an hour to five minutes." — Priya Shah, Staff Engineer, Hearth AI.*
+  - ❌ *"This tool changed how our team works." — A happy customer.*
+- **FAQ.** Four to eight questions. At minimum cover: what is it, who is it for, how does it compare to the nearest adjacent tool, do you use my data to train models, pricing (one-line + link to `/pricing`), how to contact you. Each answer deep-linkable (anchor ID on each question) and 2–4 sentences. Accordion pattern (Radix `Collapsible` or [APG `Disclosure`](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/)). Each answer must be *self-contained* — the forwarder visitor will Slack `/#training-data` into a conversation and the reader will land on just that answer with no preceding context.
+  - ✅ *"Do you use my data to train models? — No. Prompts, completions, and traces sent to Groundline are stored only to render your run history and are never used to train Groundline's models or any third party's. See our [data-handling policy](/legal/data) for the full retention and deletion schedule."*
+  - ❌ *"As mentioned above, we take privacy seriously and follow industry best practices."* (references prior context; no concrete answer)
 
 ### Part 4 — design the footer (~15 min)
 
 Four columns per chapter 01. Each column has 3–5 links. Columns empty of real surfaces are *omitted*, not padded with placeholders. Plus:
 
 - Logomark + one-line tagline on the left.
-- Social icons on the right — only the ones that have real activity.
+- Social icons on the right — only the ones that have real activity. A dead X account with four posts from 2024 is a trust leak, not a social proof.
 - Copyright line, small, bottom row.
+
+The four columns usually resolve to **Product** (Pricing, Docs, Changelog, Security if real), **Company** (About, Careers, Contact — only the ones that resolve to a real page), **Resources** (Blog, Case studies, Community — omit the column if none are real), and **Legal** (Terms, Privacy, DPA). At founding-stage, three honest columns beats four padded ones.
+
+- ✅ A Resources column omitted entirely because there is no blog yet.
+- ❌ A Resources column with "Blog (coming soon)", "Case studies (coming soon)", and a dead Community link.
 
 ### Part 5 — write the critique memo (~15 min)
 
@@ -66,13 +77,20 @@ A 400–600 word memo arguing the homepage decisions against the three visitor j
 - **Hero shape rationale.** Why demo / docs / video, and the specific trade-offs accepted.
 - **CTA pair rationale.** Why self-serve or request-access as primary; why the specific secondary.
 - **Audience split rationale.** How the page handles the developer and enterprise audiences; where they diverge in the IA; whether an `/enterprise` landing page exists in month-three plans.
-- **What you cut.** At least two sections considered and rejected (hero re-pitch, customer-case-studies archive carousel, testimonials wall, feature comparison matrix, newsletter signup) with a sentence each on why.
+- **What you cut.** At least two sections considered and rejected (hero re-pitch, customer-case-studies archive carousel, testimonials wall, feature comparison matrix, newsletter signup) with a sentence each on why. A good cut names the *section a plausible reader would have expected* and the specific reason it was wrong at this stage — not just what the page is missing.
+  - ✅ *"Cut the comparison matrix (Groundline vs. LangSmith vs. Arize). Rejected because at ten paying customers we do not have the operational data to defend a feature-by-feature matrix honestly, and a half-honest matrix invites the competitor to publish a rebuttal we cannot win. Revisit at month six when the feature surface has stabilized."*
+  - ❌ *"Didn't add testimonials because we don't have any yet."* (true, but not a decision — this is the omitted-social-proof rule from chapter 02, not a considered cut)
 
 ## Starter guidance
 
 - **Sketch first, colour later.** Figma rectangles with placeholder text. Argue the structure before committing to typography.
 - **Open 3 competitor homepages side by side.** Scan each: what's the hero shape, what does the headline say, what's the primary CTA. Note the strongest homepages' similarities. Your homepage should be a sensible middle of the ones you compared, not a copy of any one.
-- **Write the headline eight different ways.** Keep the one that names the *transformation* in the fewest words. A good headline is usually the fifth draft, not the first.
+- **Write the headline eight different ways.** Keep the one that names the *transformation* in the fewest words. A good headline is usually the fifth draft, not the first. A worked iteration for Groundline:
+  1. *"The agent-evaluation harness."* (category, no verb — this is the pre-headline, not the headline)
+  2. *"Groundline: agent evaluation built for shipping teams."* (two nouns, no verb)
+  3. *"Stop grepping prod logs to debug your agent."* (verb-forward, names the old pain, but the "new thing" is implicit)
+  4. *"Score, replay, and regression-test your agent runs."* (three verbs — closer, but "runs" is category-internal jargon)
+  5. *"Ship your LLM feature with the same confidence as your API."* (verb-forward, names the transformation, reads to a cold evaluator) — keeper.
 - **Verify the hero in both themes together.** Light-only hero designs often hide dark-mode contrast fails behind brand-color-on-dark gradients. Test contrast on the headline, the CTA, and the feature-band icons.
 - **Check the fold.** The visible part on a 1440 × 900 laptop monitor must include the headline, subhead, primary CTA, and enough of the hero visual to be recognizable. If anything load-bearing slips below, resize.
 - **The mobile hero is a distinct design, not a resize.** The hero visual usually stacks below the headline; the CTA is usually full-width; the nav is a hamburger. Design this explicitly.
