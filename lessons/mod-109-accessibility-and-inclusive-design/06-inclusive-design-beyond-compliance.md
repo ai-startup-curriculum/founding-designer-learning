@@ -15,7 +15,7 @@ It can still be hostile.
 
 None of these are WCAG failures. All of them are design failures.
 
-Inclusive design is **the discipline of designing for the full range of human variability — permanent, temporary, and situational — beyond the legally-defined accessibility floor**. The frame is grounded in work by [Heydon Pickering](https://inclusive-components.design/) <!-- needs-research: confirm current Inclusive Components URL -->, [Kat Holmes (Mismatch, 2018)](https://mitpress.mit.edu/9780262038881/mismatch/) <!-- needs-research: confirm current MIT Press Mismatch URL -->, [Microsoft's Inclusive Design Toolkit](https://inclusive.microsoft.design/) <!-- needs-research: confirm current Microsoft Inclusive Design URL -->, and decades of practice around universal design (Mace, Mueller, et al.).
+Inclusive design is **the discipline of designing for the full range of human variability — permanent, temporary, and situational — beyond the legally-defined accessibility floor**. The frame is grounded in work by [Heydon Pickering](https://inclusive-components.design/), [Kat Holmes (Mismatch, 2018)](https://mitpress.mit.edu/9780262038881/mismatch/), [Microsoft's Inclusive Design practice](https://inclusive.microsoft.design/), and decades of practice around universal design (Mace, Mueller, et al.).
 
 This chapter covers:
 
@@ -30,7 +30,7 @@ Chapter 05 is the legal floor this sits above; chapter 07 is the handoff checkli
 
 ## The persistent / temporary / situational frame
 
-[Microsoft's Inclusive Design Toolkit](https://inclusive.microsoft.design/) <!-- needs-research: confirm current Microsoft Inclusive Design toolkit URL --> frames disability as a **mismatch between a person and their environment**, not an attribute of the person. The framing gives three axes:
+[Microsoft's Inclusive Design practice](https://inclusive.microsoft.design/) frames disability as a **mismatch between a person and their environment**, not an attribute of the person. The framing gives three axes:
 
 - **Persistent disability.** A permanent condition — blindness, deafness, one-arm amputee, non-verbal.
 - **Temporary disability.** A transient state — a broken arm in a cast, a sprained wrist, recovery from eye surgery, a serious infection that reduces cognition.
@@ -40,14 +40,14 @@ Microsoft's canonical example: **one arm**. A persistent one-arm user is someone
 
 The implication for a founding team: **designing for the WCAG-defined permanent disability categories produces solutions that serve the much larger population of temporary and situational cases**. A product that is operable one-handed is a better product for everyone; a product with excellent keyboard-only operability is a better product for a user with a wrist injury; a product with high contrast is a better product in bright sunlight.
 
-This is the reframing that makes inclusive design a business argument, not a charity argument. The user base you reach by designing inclusively is **much larger than the permanent-disability population alone** <!-- needs-research: confirm Microsoft's Inclusive Design "one arm / 26,000 / 20 million / 8 million" population-breakdown figure or current cite -->.
+This is the reframing that makes inclusive design a business argument, not a charity argument. The user base you reach by designing inclusively is **much larger than the permanent-disability population alone** — Microsoft's one-arm example illustrates the point, with a small permanent population, a much larger temporary population from injury, and a larger still situational population.
 
 ## Heydon Pickering's Inclusive Components
 
-[Heydon Pickering](https://heydonworks.com/) <!-- needs-research: confirm current Heydon Pickering site URL --> has authored two canonical books on inclusive-design practice:
+[Heydon Pickering](https://heydonworks.com/) has authored two canonical books on inclusive-design practice:
 
-- **[Inclusive Design Patterns](https://www.smashingmagazine.com/printed-books/inclusive-design-patterns/)** <!-- needs-research: confirm current Smashing Magazine Inclusive Design Patterns URL --> (Smashing Magazine, 2016). Patterns for page-level accessibility.
-- **[Inclusive Components](https://inclusive-components.design/)** <!-- needs-research: confirm current Inclusive Components URL --> (2017; also available as a blog). Component-by-component walkthrough: toggle buttons, collapsible sections, menu buttons, tooltips, data tables, notifications, tab interfaces, cards, data visualisations, image grids, content sliders, autocomplete.
+- **[Inclusive Design Patterns](https://www.smashingmagazine.com/printed-books/inclusive-front-end-design-patterns/)** (Smashing Magazine, 2016). Patterns for page-level accessibility.
+- **[Inclusive Components](https://inclusive-components.design/)** (2017; also available as a blog). Component-by-component walkthrough: toggle buttons, collapsible sections, menu buttons, tooltips, data tables, notifications, tab interfaces, cards, data visualisations, image grids, content sliders, autocomplete.
 
 Each component chapter follows a consistent shape:
 
@@ -87,7 +87,7 @@ Cognitive accessibility touches:
 
 The practices overlap substantially between populations. A product that is cognitively accessible for a user with ADHD is a product that is also more accessible for a tired user.
 
-- **Plain language.** Short sentences. Common words. No jargon unless the audience knows it. Not "utilise" when "use" is right. Not "leverage" when "use" is right. The [Hemingway editor](https://hemingwayapp.com/) <!-- needs-research: confirm current Hemingway editor URL --> or [Readability.io](https://readable.io/) <!-- needs-research: confirm current Readable.io URL --> can score reading level; aim for grade 8 or below for consumer copy, grade 10–12 for technical copy.
+- **Plain language.** Short sentences. Common words. No jargon unless the audience knows it. Not "utilise" when "use" is right. Not "leverage" when "use" is right. The [Hemingway editor](https://hemingwayapp.com/) or [Readable](https://readable.com/) can score reading level; aim for grade 8 or below for consumer copy, grade 10–12 for technical copy.
 - **One primary action per surface.** A screen with four CTAs of equal weight produces decision paralysis. Pick one. Everything else is secondary.
 - **Visible process state.** "Step 2 of 4". "Processing — this takes about 10 seconds". "Saved — last change 2 minutes ago". The user who loses track of state is the user who gives up.
 - **Confirm before destructive actions.** A destructive action (delete, archive, cancel subscription) should require a second interaction — not for rate-limiting, but for cognitive load. The confirm step is also where you provide the undo window.
@@ -144,16 +144,16 @@ What a founding designer does before that investment: **do not introduce surface
 
 The founding team is probably on a 1 Gbps Wi-Fi connection using M-series MacBooks and the latest iPhone. The median global web user is on a much slower connection and a cheaper device.
 
-- **The HTTP Archive reports** <!-- needs-research: confirm current HTTP Archive Web Almanac URL and specific statistics on median page weight, median device --> show the median mobile page is substantially heavier than it needs to be, and median mobile network conditions are substantially slower than the founding team's test environment.
+- **The [HTTP Archive Web Almanac](https://almanac.httparchive.org/)** shows the median mobile page is substantially heavier than it needs to be, and median mobile network conditions are substantially slower than the founding team's test environment.
 - **A product that takes 8 seconds to load on a mid-tier Android on 3G** is a product most users in India, Indonesia, Nigeria, Brazil, and much of Latin America will not use.
 
 ### The practices
 
 - **Measure on a throttled device.** Chrome DevTools has "Slow 4G" and "Low-end mobile" simulation; Lighthouse / PageSpeed Insights include a "Mobile" score computed under those conditions. The founding team's test matrix should include "slow 4G, low-end mobile" as a standard pre-ship check.
-- **Keep bundle size honest.** [Next.js analyzer](https://www.npmjs.com/package/@next/bundle-analyzer) <!-- needs-research: confirm current Next.js bundle analyzer URL --> or similar on every major change. The target: no route exceeds the budget you set (common founding-stage number: < 200 KB JavaScript per route, < 50 KB CSS).
+- **Keep bundle size honest.** [Next.js analyzer](https://www.npmjs.com/package/@next/bundle-analyzer) or similar on every major change. The target: no route exceeds the budget you set (common founding-stage number: < 200 KB JavaScript per route, < 50 KB CSS).
 - **Server-render what can be.** The marketing site, the auth pages, the default dashboard view — all candidates for server rendering / static generation. A client-rendered SPA with 400 KB of JS before the user sees anything is a product the slow user leaves.
 - **Progressive enhancement.** The signup form submits via a standard HTML POST if JavaScript fails. The dashboard shows at least a text-level fallback. The marketing hero has a static image fallback behind the auto-playing video. This is table stakes in 2026 and still routinely skipped.
-- **Images sized to the viewport.** A 2000×1500 hero image rendered at 800 × 600 wastes 60% of the download. Modern `<picture>` and `<img srcset>` handle this; [Next.js Image](https://nextjs.org/docs/app/building-your-application/optimizing/images) <!-- needs-research: confirm current Next.js Image docs URL --> handles it automatically.
+- **Images sized to the viewport.** A 2000×1500 hero image rendered at 800 × 600 wastes 60% of the download. Modern `<picture>` and `<img srcset>` handle this; [Next.js Image](https://nextjs.org/docs/app/getting-started/images) handles it automatically.
 - **Avoid blocking auth / onboarding on heavy bundles.** The signup flow should be served from a lean route; the full-fat dashboard bundle loads after sign-in, not before.
 
 ### The device axis

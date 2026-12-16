@@ -12,7 +12,7 @@ The exercise is scoped to one journey to fit two hours. The pattern then scales 
 
 - Read [chapter 01 — The WCAG 2.2 AA Baseline](../01-wcag-22-aa-baseline.md).
 - A built, running product (local dev or staging) with at least one journey you can drive from unauthenticated entry to a value-delivering state (signup → first action, or marketing-site → form submit).
-- A WCAG 2.2 Level AA reference open in a tab — the W3C's [Understanding WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/) <!-- needs-research: confirm current Understanding WCAG 2.2 URL --> or the shorter [WebAIM WCAG 2 Checklist](https://webaim.org/standards/wcag/checklist) <!-- needs-research: confirm current WebAIM WCAG checklist URL -->.
+- A WCAG 2.2 Level AA reference open in a tab — the W3C's [Understanding WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/) or the shorter [WebAIM WCAG 2 Checklist](https://webaim.org/standards/wcag/checklist).
 - The [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) <!-- needs-research: confirm URL --> bookmarked.
 - A spreadsheet or markdown file for the findings log.
 
