@@ -13,7 +13,7 @@ This exercise is weighted toward *writing the ritual down* and *using it once* r
 - Read [chapter 03 — Design Review and Critique](../03-design-review-and-critique.md) in full.
 - At least one real, in-flight design problem you are working on — ambiguous enough that a teammate's input would actually help. (If you are between projects, pull a recent problem from the last 30 days.)
 - A workspace to host the living documents — [Notion](https://www.notion.so/) <!-- needs-research: confirm URL -->, [Linear docs](https://linear.app/) <!-- needs-research: confirm URL -->, a GitHub markdown repo, or equivalent. Pick one and stay in it.
-- Three Figma frames (or hand sketches) from the real design problem to attach to the written-first template.
+- Three Figma frames (or hand sketches) from the real design problem — one for the current primary direction, one for an alternate you tried and moved away from, and one for the specific state or edge case you are stuck on. The three frames have distinct roles in chapter 03's memo template; sourcing three interchangeable "attempts" will make Part 3 misfire.
 - Optional but useful: access to [Loom](https://www.loom.com/) <!-- needs-research: confirm URL --> for the calibration-session recording stretch.
 
 ## Problem statement
@@ -79,15 +79,19 @@ The ~400-word "what I am trying to do and what I am unsure about" memo template.
 
 - **Context (80–100 words).** What is this surface, who uses it, what problem does it solve?
 - **What I am trying to do (100–120 words).** The specific design intent; the user story in one or two sentences, then the interaction shape.
-- **What I have tried (80–100 words).** Attempts, dead-ends, discarded directions. Named, not vague.
+- **What's in the frames (3 bullets, ~30 words total).** Per chapter 03's memo template the three frames have specific roles — not three interchangeable attempts. Name the role of each frame explicitly in the memo so the reviewer knows which direction is live and which is retired:
+  - **Frame 1 — the current primary direction.** The strongest version you have so far; the one you would ship if critique returned no changes.
+  - **Frame 2 — the alternate you tried and why you moved away from it.** Named direction, named reason. "Tried a full-screen modal; abandoned because the comparison-across-runs use case failed at the required ~900px width" beats "tried something else, didn't work."
+  - **Frame 3 — the specific state or edge case you are stuck on.** The empty state, the error path, the long-list overflow — whatever the question in *What I am unsure about* actually hangs on.
+- **What I have tried (80–100 words).** Attempts, dead-ends, discarded directions *beyond* Frame 2. Named, not vague.
 - **What I am unsure about (80–100 words).** The specific question — framed tight enough that a reviewer can answer in a paragraph. Example shapes:
   - ✅ *"Help me decide between a full-screen modal and a right-side panel for the run-detail view. The panel lets users keep the list visible but caps content width at ~560px; the modal gives us ~900px but drops the user out of list context. I am leaning panel, but the comparison-across-runs use case (which three interviewees named) may fail at 560px."*
   - ❌ *"Is this good?"* / *"Thoughts on the design?"* — unfalsifiable; the chapter calls out *is this good* as the single non-answerable critique question.
 - **What I am *not* asking about (20–40 words).** Explicit out-of-scope ("not asking about colour, type, spacing yet" or "not asking about the empty state in this pass"). This section is what keeps critique at the altitude you want; non-designers in particular will drift to colour and spacing if you leave the door open.
 
-Optional sections from the chapter's memo template — include if useful: **What I'm confident in** (2–3 bullets the team should *not* spend critique time on) and **What would be most useful from this critique** (one sentence: *"help me decide between X and Y"*).
+Optional sections from the chapter's memo template — include if useful: **What I'm confident in** (2–3 bullets the team should *not* spend critique time on); **References I'm pulling from** (1–3 links or screenshots of the specific patterns you are drawing on — the "stealing from Linear's cycle header" move gets credited in writing, lets the reviewer check the reference before responding, and quietly doubles as an entry for the craft-bar doc in Part 2); and **What would be most useful from this critique** (one sentence: *"help me decide between X and Y"*).
 
-Then **fill the template in with a real design problem from your current work.** Not a hypothetical. Attach three Figma frames (or sketches) that correspond to "what I have tried." The real-problem constraint is the whole point of Part 3; if you skip it, the template never hits the friction that makes it useful.
+Then **fill the template in with a real design problem from your current work.** Not a hypothetical. Attach the three Figma frames (or sketches) in their chapter 03 roles — current primary direction, alternate retired with reason, and specific state you are stuck on. The real-problem constraint is the whole point of Part 3; if you skip it, the template never hits the friction that makes it useful.
 
 ### Part 4 — the monthly calibration plan (~15 min)
 
@@ -139,6 +143,7 @@ A one-pager for inviting engineers, the CEO, PMs, or founders into design critiq
 - **The three kinds of review map to different artefacts.** Direction review wants a memo and a rough sketch, not a high-fidelity Figma file. Craft review wants a Figma file and a prototype. Ship review wants a staging URL and a checklist. If your cadence doc blurs them, you will get polished Figma files at direction review and rough sketches at ship — the worst of both worlds.
 - **Name the facilitator and the note-taker every time.** Critique sessions without a named facilitator drift. Critique sessions without a note-taker generate no artefact and effectively did not happen. Both roles rotate; both are on the cadence doc.
 - **The lead models the critique language, visibly.** Per chapter 03, the designer-lead's job is to use *"I am confused about X"* over *"this is wrong,"* *"what if you tried Y"* over *"do Y,"* *"I notice Z; what is the thinking"* over *"you forgot Z"* — in writing, in channel comments, in review — until the team starts to mimic. Culture in a five-person team is built by whoever models it most visibly most frequently. If the kit's critique-language patterns are hiding in a line of the async-channel one-pager, pull them up — they belong on their own card, or at the top of the cadence doc.
+- **Name the brutal-honest / too-nice failure modes in the kit.** Per chapter 03, critique at founding stage collapses two ways and both are everywhere: *brutal-honest* critique is accurate, direct, withering — the craft bar stays high for a few months, then falls off a cliff when designers stop bringing WIP to the room because the price of exposure is too high; *too-nice* critique is generous, warm, and non-actionable — the team feels great after every session and the product ships at a lower bar each quarter. The middle voice the kit has to teach is *specific, direct, and about the work, not the person.* Do not assume the reader will navigate between the two without being told they exist — name both failure modes explicitly in the cadence doc (or the non-designer one-pager, whichever your team will read first), and attach the language patterns from the chapter as the structural defence. A kit that reads *"everyone shares candid feedback"* with no voice scaffolding will drift to one of the two failure modes within a quarter.
 - **The kit is a shippable `/design-review` README.** Imagine committing it to a shared repo after the exercise. If any one of the six artefacts is too vague to drop in today, it is not done.
 
 ## Acceptance criteria
