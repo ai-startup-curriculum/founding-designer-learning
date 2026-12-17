@@ -21,7 +21,7 @@ This chapter covers:
 
 ### What it is
 
-[Lovable](https://lovable.dev/) <!-- needs-research: confirm current Lovable URL and that it is still the canonical name post-rebrand from GPT Engineer --> is a prompt-to-full-app platform. Prompt in natural language; out comes:
+[Lovable](https://lovable.dev/) is a prompt-to-full-app platform. Prompt in natural language; out comes:
 
 - **A deployed web app** at a Lovable URL (`your-app.lovable.app` or similar) that you can click immediately.
 - **A GitHub repo** of the generated React + TypeScript + Tailwind code (or similar stack; Lovable's stack choices have evolved and may change again).
@@ -98,7 +98,7 @@ The healthier pattern: **Lovable produces a visual and interaction spec**; engin
 
 ### What it is
 
-[Framer AI](https://www.framer.com/ai) <!-- needs-research: confirm current Framer AI URL and that it is still a distinct feature within Framer rather than a wholly separate product --> is a layer on top of [Framer](https://www.framer.com/) <!-- needs-research: confirm current Framer URL -->, the site-building platform. Prompt in a product idea; out comes a complete Framer project — hero, feature bands, pricing page, blog, docs landing — that lives at a Framer-hosted URL and can be connected to a real domain.
+[Framer AI](https://www.framer.com/ai) is a layer on top of [Framer](https://www.framer.com/), the site-building platform. Prompt in a product idea; out comes a complete Framer project — hero, feature bands, pricing page, blog, docs landing — that lives at a Framer-hosted URL and can be connected to a real domain.
 
 Three properties:
 
@@ -146,7 +146,7 @@ There is no universal right answer. [mod-111](../mod-111-marketing-site-and-cont
 
 ### What it is
 
-[Anthropic Artifacts](https://support.anthropic.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them) <!-- needs-research: confirm current Anthropic Artifacts support URL --> is the feature inside [Claude](https://claude.ai/) <!-- needs-research: confirm Claude URL --> that renders model output as an interactive panel next to the chat: HTML pages, React components, SVG graphics, Mermaid diagrams, or Markdown documents.
+[Anthropic Artifacts](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them) is the feature inside [Claude](https://claude.ai/) that renders model output as an interactive panel next to the chat: HTML pages, React components, SVG graphics, Mermaid diagrams, or Markdown documents.
 
 The properties that matter for prototyping:
 

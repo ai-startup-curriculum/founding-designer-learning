@@ -17,7 +17,7 @@ This chapter covers four things.
 
 ### What it is
 
-[Figma Make](https://help.figma.com/hc/en-us/articles/23955406528279-Guide-to-Figma-Make) <!-- needs-research: confirm current Figma Make guide URL and that this is still the canonical Help Center article --> is Figma's generative-UI feature. Prompt-in, Figma-frames-out — the output is a real Figma frame with autolayout, variables, and often component instances already wired in. It sits in the Figma menu alongside the plugins you already use, and the output lands as an editable frame in the current file.
+[Figma Make](https://help.figma.com/hc/en-us/articles/31304412302231-Explore-Figma-Make) is Figma's generative-UI feature. Prompt-in, Figma-frames-out — the output is a real Figma frame with autolayout, variables, and often component instances already wired in. It sits in the Figma menu alongside the plugins you already use, and the output lands as an editable frame in the current file.
 
 Three properties make it different from the AI-plugin generation of Figma assistance (Diagram, AutoFlow, Magician, which are useful in their own ways but produce outputs that read as "AI frames" instead of hand-authored ones):
 
@@ -70,7 +70,7 @@ The single biggest Figma Make failure mode is treating the first frame as the an
 
 ### What it is
 
-[Vercel v0](https://v0.dev/) <!-- needs-research: confirm current v0 URL and current product scope --> is a prompt-to-React-component tool hosted at a URL. You prompt in natural language; v0 outputs:
+[Vercel v0](https://v0.app/) is a prompt-to-React-component tool hosted at a URL. You prompt in natural language; v0 outputs:
 
 - **JSX** that uses [shadcn/ui](https://ui.shadcn.com/) components, [Radix Primitives](https://www.radix-ui.com/primitives), and [Tailwind CSS](https://tailwindcss.com/) utility classes. The same stack mod-107 landed on as the founding-stage default.
 - **A hosted preview** that renders the component in the browser so you can click it, poke at it, and screenshot it.

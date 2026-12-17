@@ -6,7 +6,7 @@ Chapter 04 was about the lane where the designer ships the code directly. This c
 
 The specific question this chapter answers: **what does a founding-stage handoff from design to engineering look like, such that the component engineering ships is the component the designer designed, with no second-guessing, no silent drift, and no post-merge rework?**
 
-The pre-2020 version of this question had a mature answer: a Figma file plus a Zeplin / InVision spec plus a lot of Slack. The 2026 version is different because [Figma Dev Mode](https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode) <!-- needs-research: confirm current Figma Dev Mode guide URL --> absorbed Zeplin, because tokens flow from Figma to the repo through the pipeline from [mod-107 chapter 04](../mod-107-design-system-and-tokens-at-small-team-scale/04-tokens-studio-and-style-dictionary-pipeline.md), and because the design-engineer-hybrid overlap from chapter 04 means parts of the spec are now authored in code.
+The pre-2020 version of this question had a mature answer: a Figma file plus a Zeplin / InVision spec plus a lot of Slack. The 2026 version is different because [Figma Dev Mode](https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode) absorbed Zeplin, because tokens flow from Figma to the repo through the pipeline from [mod-107 chapter 04](../mod-107-design-system-and-tokens-at-small-team-scale/04-tokens-studio-and-style-dictionary-pipeline.md), and because the design-engineer-hybrid overlap from chapter 04 means parts of the spec are now authored in code.
 
 The handoff contract this chapter describes has four pieces.
 
@@ -30,7 +30,7 @@ The handoff is the shape through which **design decisions become durable product
 
 ### What Dev Mode is
 
-[Figma Dev Mode](https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode) <!-- needs-research: confirm current Figma Dev Mode guide URL --> is a view mode inside Figma — toggle from the toolbar, or open a file in Dev Mode by default. Properties:
+[Figma Dev Mode](https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode) is a view mode inside Figma — toggle from the toolbar, or open a file in Dev Mode by default. Properties:
 
 - **Inspect any element** — see its dimensions, spacing (as autolayout values), colour (as a token if one is bound), typography (as a type-style token), shadow, radius.
 - **Code preview.** Dev Mode generates a code snippet in your language of choice. Out of the box this is a generic CSS or React snippet; **this is one of the two settings worth customising** (see below).

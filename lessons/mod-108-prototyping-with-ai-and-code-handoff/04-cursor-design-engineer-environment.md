@@ -4,7 +4,7 @@
 
 Chapters 02 and 03 covered the five prompt-to-prototype tools. This chapter is about the move past prototype — the moment the designer opens the real repo, writes a real component, and lands it on `main`.
 
-The tool that enables that move in 2026 is [Cursor](https://cursor.com/) <!-- needs-research: confirm current Cursor URL --> (and the generation of AI-native IDEs behind it, including [Zed](https://zed.dev/) <!-- needs-research: confirm Zed URL -->, [Windsurf](https://codeium.com/windsurf) <!-- needs-research: confirm current Windsurf / Codeium URL -->, and the AI features in VS Code itself). Cursor is a code editor with a model inside it — Claude, GPT, or the user's choice — that understands the whole repo, can edit multiple files at once, and that lets a Founding Designer author real production code at a velocity that was not possible before.
+The tool that enables that move in 2026 is [Cursor](https://cursor.com/) (and the generation of AI-native IDEs behind it, including [Zed](https://zed.dev/), [Windsurf — now Devin Desktop under Cognition](https://devin.ai/desktop), and the AI features in VS Code itself). Cursor is a code editor with a model inside it — Claude, GPT, or the user's choice — that understands the whole repo, can edit multiple files at once, and that lets a Founding Designer author real production code at a velocity that was not possible before.
 
 The chapter is about **when** that is the right move, **how** to do it without becoming a mediocre engineer, and **how** to decide — per task — whether the designer ships the code or engineering owns it. The design-engineer-hybrid boundary is a *contract*, not a title; this chapter gives the contract's shape.
 
@@ -34,9 +34,9 @@ Cursor is **not**:
 ### The alternatives worth knowing
 
 - **[Zed](https://zed.dev/)** — a fast, collaborative editor with AI features. Lighter than Cursor; good if the repo is small.
-- **[Windsurf](https://codeium.com/windsurf)** <!-- needs-research: confirm current Windsurf URL --> — a direct Cursor competitor, backed by Codeium, with similar whole-repo features.
-- **[Claude Code](https://www.anthropic.com/claude-code)** <!-- needs-research: confirm Claude Code URL --> — Anthropic's terminal-shaped coding agent that runs against a repo.
-- **[GitHub Copilot in VS Code](https://github.com/features/copilot)** <!-- needs-research: confirm current Copilot URL --> — the incumbent; gaining agent-style features but historically more completion-focused.
+- **[Windsurf, now Devin Desktop](https://devin.ai/desktop)** — originally a direct Cursor competitor from Codeium; acquired by Cognition in 2025 and rebranded to Devin Desktop in 2026, with similar whole-repo features.
+- **[Claude Code](https://claude.com/product/claude-code)** — Anthropic's terminal-shaped coding agent that runs against a repo.
+- **[GitHub Copilot in VS Code](https://github.com/features/copilot)** — the incumbent; gaining agent-style features but historically more completion-focused.
 
 The specific product changes; the shape of the work does not. A Founding Designer who learns Cursor deeply can switch to Windsurf or Zed in a weekend.
 

@@ -6,11 +6,11 @@ The Founding Designer in 2026 does not pick a prototyping tool. They run **a por
 
 Five tools dominate the current market and show up across founding-designer job postings and published case studies:
 
-- **[Figma Make](https://help.figma.com/hc/en-us/articles/23955406528279-Guide-to-Figma-Make)** <!-- needs-research: confirm current Figma Make guide URL; Figma Make was announced at Config 2024 and GA'd in 2025 --> — generative-UI inside Figma. Prompt into a Figma file and get back component-shaped frames, autolayout, and variables. The AI-native successor to AutoFlow / Magician / Diagram plugins.
-- **[Vercel v0](https://v0.dev/)** <!-- needs-research: confirm current v0 URL --> — prompt-to-React-component in a hosted sandbox, output is shadcn/Radix/Tailwind JSX you can paste into a repo.
-- **[Lovable](https://lovable.dev/)** <!-- needs-research: confirm current Lovable URL --> (formerly GPT Engineer) — prompt-to-full-app, deploys to Vercel / Netlify, writes database-wired React with Supabase or similar.
-- **[Framer AI](https://www.framer.com/ai)** <!-- needs-research: confirm current Framer AI URL --> — prompt-to-marketing-site inside Framer, with CMS, publishing, SEO, and interactions baked in.
-- **[Anthropic Artifacts](https://support.anthropic.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them)** <!-- needs-research: confirm current Anthropic Artifacts support URL --> — the Claude-inside-chat sandbox that renders HTML, React, SVG, and Mermaid instantly. The throwaway-mockup tool with the shortest latency.
+- **[Figma Make](https://help.figma.com/hc/en-us/articles/31304412302231-Explore-Figma-Make)** — generative-UI inside Figma. Prompt into a Figma file and get back component-shaped frames, autolayout, and variables. The AI-native successor to AutoFlow / Magician / Diagram plugins.
+- **[Vercel v0](https://v0.app/)** — prompt-to-React-component in a hosted sandbox, output is shadcn/Radix/Tailwind JSX you can paste into a repo.
+- **[Lovable](https://lovable.dev/)** (formerly GPT Engineer) — prompt-to-full-app, deploys to Vercel / Netlify, writes database-wired React with Supabase or similar.
+- **[Framer AI](https://www.framer.com/ai)** — prompt-to-marketing-site inside Framer, with CMS, publishing, SEO, and interactions baked in.
+- **[Anthropic Artifacts](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them)** — the Claude-inside-chat sandbox that renders HTML, React, SVG, and Mermaid instantly. The throwaway-mockup tool with the shortest latency.
 
 Each tool has a sweet spot and a point past which it becomes a liability. The chapter is about the **portfolio map** — the matrix a Founding Designer uses to pick the right tool for the current task, instead of forcing one tool to do everything and shipping something worse than the tools that exist.
 
@@ -116,8 +116,8 @@ What it is not for: anything that leaves the conversation. Artifacts are not mea
 
 Two tools missing from the table that are worth flagging:
 
-- **[Uizard](https://uizard.io/)** <!-- needs-research: confirm current Uizard URL --> — prompt-to-wireframe. Positioned similarly to Figma Make but outside the Figma file. Usable, but the Figma-native workflow is almost always the better pick for a designer who already lives in Figma.
-- **[Galileo AI](https://www.usegalileo.ai/)** <!-- needs-research: confirm current Galileo AI URL and status; the market has consolidated rapidly --> — prompt-to-high-fidelity-screen. A direct competitor to Figma Make with a different fidelity target. Worth monitoring, not necessarily a core portfolio entry.
+- **[Uizard](https://uizard.io/)** — prompt-to-wireframe. Positioned similarly to Figma Make but outside the Figma file. Usable, but the Figma-native workflow is almost always the better pick for a designer who already lives in Figma.
+- **Galileo AI**, now [Google Stitch](https://stitch.google.com/) following Google's acquisition — prompt-to-high-fidelity-screen. A direct competitor to Figma Make with a different fidelity target. Worth monitoring, not necessarily a core portfolio entry.
 
 The market is still consolidating. Expect 2027 to look different; the portfolio idea persists even as individual tools come and go.
 
@@ -208,7 +208,7 @@ The healthy pattern: use Artifacts for throwaway exploration inside a conversati
 
 ## The portfolio over time — expect it to change
 
-The five tools named in this chapter will not be the same five tools in 2028. Figma has signalled aggressive AI investment ([Config 2024 and 2025 announcements](https://config.figma.com/)) <!-- needs-research: confirm current Config URL and that Figma Make / AI roadmap coverage is public --> and may absorb much of what Figma Make and Lovable do today. Vercel is pushing [v0](https://v0.dev/) <!-- needs-research: confirm current v0 URL --> deeper into full-app territory. Anthropic has been building more into [Claude Artifacts](https://support.anthropic.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them) <!-- needs-research: confirm current Claude Artifacts support URL --> including code execution. The exact portfolio will shift.
+The five tools named in this chapter will not be the same five tools in 2028. Figma has signalled aggressive AI investment (see the ongoing announcements at [Config](https://config.figma.com/)) and may absorb much of what Figma Make and Lovable do today. Vercel is pushing [v0](https://v0.app/) deeper into full-app territory. Anthropic has been building more into [Claude Artifacts](https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them) including code execution. The exact portfolio will shift.
 
 The portfolio *idea* — different audiences, different fidelities, different lifespans; pick the tool per task; do not force one tool to do everything — is the durable skill. Learn the current five tools deeply enough to use them well; be ready to replace one or two per year.
 
