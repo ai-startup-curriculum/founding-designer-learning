@@ -12,9 +12,9 @@ Scope: one critical first-session journey. The deliverable is the funnel surface
 
 - Read [chapter 02 — Onboarding and Activation](../02-activation-funnel-first-session.md).
 - The product or reference product from exercise 01. For consistency, use the same one.
-- A design tool with the design-system tokens from [mod-107](../../mod-107-design-system-and-tokens-at-small-team-scale/) <!-- needs-research: confirm mod-107 slug -->.
-- Session replay access if available ([PostHog](https://posthog.com/) <!-- needs-research: confirm URL -->, [FullStory](https://www.fullstory.com/) <!-- needs-research: confirm URL -->, [LogRocket](https://logrocket.com/) <!-- needs-research: confirm URL -->); if not, 2–3 live user calls lined up for the "watch the session" step is a close substitute.
-- The activation / retention references from [chapter 02](../02-activation-funnel-first-session.md#why-this-chapter) bookmarked — [Reforge](https://www.reforge.com/) <!-- needs-research: confirm --> and [Amplitude North Star Playbook](https://amplitude.com/north-star) <!-- needs-research: confirm --> in particular.
+- A design tool with the design-system tokens from [mod-107](../../mod-107-design-system-and-tokens-at-small-team-scale/).
+- Session replay access if available ([PostHog](https://posthog.com/), [FullStory](https://www.fullstory.com/), [LogRocket](https://logrocket.com/)); if not, 2–3 live user calls lined up for the "watch the session" step is a close substitute.
+- The activation / retention references from [chapter 02](../02-activation-funnel-first-session.md#why-this-chapter) bookmarked — [Reforge](https://www.reforge.com/) and [Amplitude North Star Playbook](https://amplitude.com/north-star) in particular.
 
 ## Problem statement
 
@@ -47,7 +47,7 @@ Minimum surfaces:
 - **A sample-data vs. real-data decision** for the first-session flow. Pick one of (a) land in an empty workspace with a prompt to create, (b) land in a sample-populated workspace, (c) the hybrid "sample items + prompt for real" pattern. Design the matching screens and justify the choice.
 - **An onboarding-checklist widget (optional, ship only if justified).** If you ship one, it has 3–7 real activation steps, is dismissable, persists state, and has an honest completion state. If you don't ship one, write one sentence on why.
 
-For each surface the design meets the accessibility floor — Tab-reachable, Radix `:focus-visible` ring in both themes, `prefers-reduced-motion` respected, non-decorative images alt-texted, form fields labelled — per [mod-109](../../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 slug -->.
+For each surface the design meets the accessibility floor — Tab-reachable, Radix `:focus-visible` ring in both themes, `prefers-reduced-motion` respected, non-decorative images alt-texted, form fields labelled — per [mod-109](../../mod-109-accessibility-and-inclusive-design/).
 
 ### Part 3 — budget the time-to-value (~20 min)
 
@@ -72,7 +72,7 @@ Walk the funnel once more through the four AI-specific first-session failure mod
 
 - **Streaming latency.** For any LLM-generated response in the first session, design the streaming state — partial tokens appearing, the "thinking" indicator, what the user can do while they wait.
 - **First-prompt paralysis.** If the aha requires a prompt, design 3–4 one-click prompt suggestions on the empty state. The suggestions must point at low-risk, high-success tasks.
-- **Hallucination fences.** The first-session surface shows confidence / citation / source signals per [mod-104](../../mod-104-ai-specific-ux-patterns/) <!-- needs-research: confirm mod-104 slug -->. Call out at least one signal in the design.
+- **Hallucination fences.** The first-session surface shows confidence / citation / source signals per [mod-104](../../mod-104-ai-specific-ux-patterns/). Call out at least one signal in the design.
 - **Consent and data-use disclosure.** Short, in-context, defaults to the most-conservative option. Design the disclosure moment; link to the DPA.
 
 Each mitigation gets at least one Figma frame or annotation.
@@ -108,7 +108,7 @@ The exercise is complete when:
 - An instrumentation contract listing events, properties, and funnel membership for every surface.
 - The AI-specific design pass covers streaming, first-prompt paralysis, hallucination fences, and consent disclosure — each with a Figma annotation.
 - A critique memo (500–800 words) covering activation metric, likely leaks, pattern choices, candidate experiments, and remaining uncertainty.
-- Every surface meets the WCAG 2.2 AA floor from [mod-109](../../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 slug -->.
+- Every surface meets the WCAG 2.2 AA floor from [mod-109](../../mod-109-accessibility-and-inclusive-design/).
 - The deliverable is cross-referenced to exercise 01 — if the pricing page says "Pro has 2,000 messages", the activation surfaces show that limit honestly.
 
 ## Stretch goals
