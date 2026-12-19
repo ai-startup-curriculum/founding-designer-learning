@@ -12,8 +12,8 @@ Scope note: this exercise includes an explicit **go / no-go call on whether `/bl
 
 - Read [chapter 01 — The Marketing Site as a Founding-Stage Surface](../01-marketing-site-surface.md) (ghost-city blog pitfall, month-three expansion) and [chapter 03 — The Documentation and DX Surface](../03-docs-and-dx-surface.md) (changelog section).
 - Pick one of: (a) your actual product, (b) a chosen reference product, or (c) **Groundline** from [exercise 01](exercise-01-landing-page-hero-and-conversion-pattern.md).
-- Reference changelogs: [Stripe](https://stripe.com/docs/changelog) <!-- needs-research: confirm URL -->, [Linear](https://linear.app/changelog) <!-- needs-research: confirm URL -->, [Vercel](https://vercel.com/changelog) <!-- needs-research: confirm URL -->, [Resend](https://resend.com/changelog) <!-- needs-research: confirm Resend changelog URL -->, [Anthropic API changelog](https://docs.anthropic.com/en/release-notes/api) <!-- needs-research: confirm URL -->.
-- Reference blogs: [Linear blog](https://linear.app/blog) <!-- needs-research: confirm URL -->, [Stripe blog](https://stripe.com/blog) <!-- needs-research: confirm URL -->, [Vercel blog](https://vercel.com/blog) <!-- needs-research: confirm URL -->, [Anthropic newsroom / research pages](https://www.anthropic.com/news) <!-- needs-research: confirm URL -->.
+- Reference changelogs: [Stripe](https://docs.stripe.com/changelog), [Linear](https://linear.app/changelog), [Vercel](https://vercel.com/changelog), [Resend](https://resend.com/changelog), [Anthropic API changelog](https://platform.claude.com/docs/en/release-notes/api).
+- Reference blogs: [Linear blog](https://linear.app/blog), [Stripe blog](https://stripe.com/blog), [Vercel blog](https://vercel.com/blog), [Anthropic newsroom / research pages](https://www.anthropic.com/news).
 
 ## Problem statement
 
@@ -111,7 +111,7 @@ The exercise is complete when:
 
 - **Draft the launch changelog entry** for the product's own launch — the "v1.0 — public launch" entry. Write it in the voice from the operating rules.
 - **Design a `/changelog/subscribe` page** — email subscription form (Customer.io / Resend / Loops), RSS, X / LinkedIn follow links. A dedicated page that the changelog links to.
-- **Design an in-product changelog notification** — a small badge or dropdown in the product dashboard that surfaces unread changelog entries. Pulls forward to [mod-110](../../mod-110-pricing-onboarding-and-activation-design/) <!-- needs-research: confirm mod-110 slug --> on in-product surfaces.
+- **Design an in-product changelog notification** — a small badge or dropdown in the product dashboard that surfaces unread changelog entries. Pulls forward to [mod-110](../../mod-110-pricing-onboarding-and-activation-design/) on in-product surfaces.
 - **Design an OG image per changelog entry** — using a dynamic generator (per [chapter 05](../05-seo-and-og-baseline.md)) that takes the entry title and renders a 1200 × 630 card.
 - **A tag taxonomy** for the blog's categories (if blog ships) — 4–6 tags that span the realistic post types, with design for the tag archive pages.
 - **A migration guide template** — the `breaking` changelog entry links out to a longer `/docs/migrations/<slug>` page; design the template for those pages.

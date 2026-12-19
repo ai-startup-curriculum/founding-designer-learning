@@ -13,7 +13,7 @@ The exercise focuses on *shape*, not full content coverage. You will not write f
 - Read [chapter 03 — The Documentation and DX Surface](../03-docs-and-dx-surface.md).
 - Pick one of: (a) your actual founding-stage product with a working SDK, (b) a chosen reference AI product (e.g. a vector DB, an inference API, an eval harness), or (c) the fictional product **Groundline** from [exercise 01](exercise-01-landing-page-hero-and-conversion-pattern.md) — an agent-evaluation harness with Python and TypeScript SDKs, one endpoint that scores an agent run, one that replays a run, one that returns a trace.
 - Access to reference docs sites: [Stripe docs](https://docs.stripe.com/), [Linear API docs](https://linear.app/developers), [Anthropic docs](https://docs.anthropic.com/), [Vercel docs](https://vercel.com/docs), [Resend docs](https://resend.com/docs/introduction), [the OpenAI Cookbook](https://cookbook.openai.com/).
-- Familiarity with the [Diátaxis documentation framework](https://diataxis.fr/) <!-- needs-research: confirm Diátaxis URL -->.
+- Familiarity with the [Diátaxis documentation framework](https://diataxis.fr/).
 
 ## Problem statement
 
@@ -93,7 +93,7 @@ A one-page spec, 200–400 words, that a DX engineer could inherit. Structure:
 - **Pull three reference docs sites open side by side.** Notice the nav patterns: left rail, right rail, breadcrumb, language tabs. Pick a shape you can defend and apply it consistently.
 - **The quickstart code must be plausible.** Even if the SDK doesn't exist yet, the code should look like code a developer could reasonably write with a real version of the product. Invented SDK methods should sound like real SDK methods (`client.complete(prompt=...)`, not `client.doTheThing()`).
 - **Test the parameter table in mobile.** This is the single most-common docs-mobile failure. Horizontal scroll with a frozen first column is the usual answer.
-- **Verify code-block contrast in dark mode.** Syntax-highlighting themes often ship with near-contrast-failing palettes. Walk the colors through a WCAG 2.2 AA checker ([mod-109](../../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 slug -->).
+- **Verify code-block contrast in dark mode.** Syntax-highlighting themes often ship with near-contrast-failing palettes. Walk the colors through a WCAG 2.2 AA checker ([mod-109](../../mod-109-accessibility-and-inclusive-design/)).
 - **Pick one next-step from the quickstart's bottom.** Not three. The reader is being handed off, not shown a menu.
 - **The "Start here" badge is non-negotiable in the gallery.** Readers need an entry point; a flat grid without an anchor costs the first-minute click.
 
@@ -113,7 +113,7 @@ The exercise is complete when:
 ## Stretch goals
 
 - **Design the auto-generated SDK reference pages' template.** The Python and TypeScript method signatures as they'd look if rendered from source (TypeDoc, pdoc, Docusaurus's API generator). Argue where hand-authored content ends and auto-generated begins.
-- **Design a search-results overlay** for the docs site. Top 8 results, grouped by surface (Reference, Recipes, Concepts). Keyboard navigation per [mod-109 chapter 03](../../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 chapter slug -->.
+- **Design a search-results overlay** for the docs site. Top 8 results, grouped by surface (Reference, Recipes, Concepts). Keyboard navigation per [mod-109](../../mod-109-accessibility-and-inclusive-design/).
 - **Design the feedback widget per page** — "Was this page helpful?" thumbs up/down with a short optional comment. Where it lives, how it's styled, where the data goes.
 - **Design a `/docs/concepts/<topic>` page** for one of: rate limits, data retention and training policy, model-selection guidance.
 - **Design the docs footer** that is shared with the marketing site per [chapter 01](../01-marketing-site-surface.md).

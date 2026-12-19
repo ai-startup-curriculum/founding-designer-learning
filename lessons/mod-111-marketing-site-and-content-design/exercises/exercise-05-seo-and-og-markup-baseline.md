@@ -10,7 +10,7 @@ Apply the founding-stage SEO, OpenGraph, and schema-markup baseline from [chapte
 
 - Read [chapter 05 — SEO, OpenGraph, and Schema Markup](../05-seo-and-og-baseline.md) in full.
 - A site to audit — either the exercise 04 spike, your real founding-stage marketing site, or a scaffold you build in Framer / Vercel in this exercise.
-- Accounts on: [Google Search Console](https://search.google.com/search-console) <!-- needs-research: confirm URL -->, [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) <!-- needs-research: confirm URL -->, [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) <!-- needs-research: confirm URL -->, [X / Twitter Card Validator](https://cards-dev.twitter.com/validator) <!-- needs-research: confirm URL -->, [Google Rich Results Test](https://search.google.com/test/rich-results) <!-- needs-research: confirm URL -->.
+- Accounts on: [Google Search Console](https://search.google.com/search-console), [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/), [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/), an X / Twitter card preview (X's own card validator was deprecated in 2022; use the X compose-window preview or a third-party card checker), [Google Rich Results Test](https://search.google.com/test/rich-results).
 - Design tool for the OG image template; code editor for the markup.
 
 ## Problem statement
@@ -38,7 +38,7 @@ Fill in values for every week-one page per [chapter 01](../01-marketing-site-sur
 - Design the OG image template at 1200 × 630 px per [chapter 05](../05-seo-and-og-baseline.md). Include: brand logomark (consistent corner), background block or texture, slot for title (36–60 pt, 2 lines max), optional subtext or accent slot, optional per-page icon.
 - Light + dark theme variants of the template (dark is a common fallback for X / Twitter preview on dark client).
 - Produce three generated OG images from the template for three specific pages (e.g., homepage, pricing, one changelog entry or docs page). Export as PNG at 1200 × 630.
-- Verify each image renders correctly in [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) <!-- needs-research: confirm URL --> and [X / Twitter Card Validator](https://cards-dev.twitter.com/validator) <!-- needs-research: confirm URL -->.
+- Verify each image renders correctly in [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) and via the X compose-window card preview (X's standalone card validator was deprecated in 2022).
 - Paste the three debugger-rendered previews into the deliverable.
 
 ### Part 3 — the three schema.org JSON-LD blocks (~20 min)
@@ -51,7 +51,7 @@ Write the actual JSON-LD markup for the three load-bearing types from [chapter 0
 
 Plus, if the site has a blog: one **`Article`** block for a specific post with `headline`, `datePublished`, `author`, `image`, `mainEntityOfPage`.
 
-Deliver as copy-pasteable `<script type="application/ld+json">...</script>` blocks. Validate each in the [Google Rich Results Test](https://search.google.com/test/rich-results) <!-- needs-research: confirm URL --> and paste the result screenshot.
+Deliver as copy-pasteable `<script type="application/ld+json">...</script>` blocks. Validate each in the [Google Rich Results Test](https://search.google.com/test/rich-results) and paste the result screenshot.
 
 ### Part 4 — `sitemap.xml` and `robots.txt` (~15 min)
 

@@ -12,7 +12,7 @@ This exercise is intentionally weighted toward *thinking* and *writing*, with a 
 
 - Read [chapter 04 — The Stack Decision](../04-stack-decision.md) in full.
 - Have completed (or at minimum sketched) [exercise 01](exercise-01-landing-page-hero-and-conversion-pattern.md) — a hero design to reproduce in the spike.
-- Accounts (free tiers are enough) on at least two of: [Framer](https://www.framer.com/) <!-- needs-research: confirm URL -->, [v0](https://v0.dev/) <!-- needs-research: confirm URL -->, [Vercel](https://vercel.com/) <!-- needs-research: confirm URL -->, [Mintlify](https://mintlify.com/) <!-- needs-research: confirm URL -->.
+- Accounts (free tiers are enough) on at least two of: [Framer](https://www.framer.com/), [v0](https://v0.app/), [Vercel](https://vercel.com/), [Mintlify](https://mintlify.com/).
 - Local dev environment with Node 18+ and `pnpm` or `npm` for the Next.js / v0 path.
 
 ## Problem statement
