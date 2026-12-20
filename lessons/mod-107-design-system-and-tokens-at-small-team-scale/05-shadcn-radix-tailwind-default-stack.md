@@ -238,7 +238,7 @@ Textareas and simple inputs are fine with shadcn. The moment the product needs *
 
 - **[Tiptap](https://tiptap.dev/)** — the modal choice for structured editing on top of ProseMirror. Headless, extensible, Tailwind-styleable.
 - **[Lexical](https://lexical.dev/)** (Meta) — a performance-focused alternative; good for very large documents or heavy custom extension needs.
-- **[Plate](https://platejs.org/)** <!-- needs-research: confirm current Plate URL --> — a Slate-based React toolkit with many pre-built plugins; good for a shortcut when you need a lot of editor features fast.
+- **[Plate](https://platejs.org/)** — a Slate-based React toolkit with many pre-built plugins; good for a shortcut when you need a lot of editor features fast.
 
 The editor is its own component world; it does not fit the Radix primitive shape. Treat it as a planned exception: one dedicated `components/editor/` folder, one of the three libraries above, Tailwind for styling the chrome around it.
 
@@ -246,9 +246,9 @@ The editor is its own component world; it does not fit the Radix primitive shape
 
 Sortable, filterable, resizable, virtualised data tables are not in the Radix catalogue. A simple read-only table is fine with shadcn's `Table` wrapper around plain HTML `<table>`; anything beyond that reaches for:
 
-- **[TanStack Table](https://tanstack.com/table)** <!-- needs-research: confirm current TanStack Table URL --> — headless table logic (sorting, filtering, pagination, grouping). You own the markup and styling; pair with Tailwind. The right default at founding stage.
-- **[AG Grid](https://www.ag-grid.com/)** <!-- needs-research: confirm current AG Grid URL --> — a mature commercial data-grid library with virtualisation, pivoting, enterprise features. The right pick if the product's core UX is a spreadsheet-like grid.
-- **[Material React Table](https://www.material-react-table.com/)** <!-- needs-research: confirm current Material React Table URL --> — if the product has already committed to Material, this is the shortest path.
+- **[TanStack Table](https://tanstack.com/table)** — headless table logic (sorting, filtering, pagination, grouping). You own the markup and styling; pair with Tailwind. The right default at founding stage.
+- **[AG Grid](https://www.ag-grid.com/)** — a mature commercial data-grid library with virtualisation, pivoting, enterprise features. The right pick if the product's core UX is a spreadsheet-like grid.
+- **[Material React Table](https://www.material-react-table.com/)** — if the product has already committed to Material, this is the shortest path.
 
 For a founding-stage product that needs a sortable table but not a spreadsheet, TanStack Table + a shadcn-styled `Table` is the pragmatic default.
 
@@ -256,9 +256,9 @@ For a founding-stage product that needs a sortable table but not a spreadsheet, 
 
 Radix does not do charts. Four options, roughly in order of founding-stage fit:
 
-- **[Recharts](https://recharts.org/)** <!-- needs-research: confirm current Recharts URL --> — simple React charting with sensible defaults; styleable via the `theme` prop and your tokens.
-- **[Nivo](https://nivo.rocks/)** <!-- needs-research: confirm current Nivo URL --> — richer set of chart types on D3; more opinionated styling.
-- **[Visx](https://airbnb.io/visx/)** <!-- needs-research: confirm current Visx URL --> — Airbnb's set of low-level primitives on top of D3. Full control; more code to write.
+- **[Recharts](https://recharts.github.io/)** — simple React charting with sensible defaults; styleable via the `theme` prop and your tokens.
+- **[Nivo](https://nivo.rocks/)** — richer set of chart types on D3; more opinionated styling.
+- **[Visx](https://visx.airbnb.tech/)** — Airbnb's set of low-level primitives on top of D3. Full control; more code to write.
 - **[D3](https://d3js.org/)** directly — maximum control; also maximum cost. Reach for when the visualisation is central to the product's value.
 
 Recharts is the founding-stage default unless the product's charting needs are either trivial (use shadcn + a small SVG) or central (invest in Visx / D3).
@@ -276,9 +276,9 @@ Native is enough of a separate discipline that a founding-stage team with both w
 ### Everything else
 
 - **Form validation and state management** — Radix's form components handle presentation; validation is a separate concern. [React Hook Form](https://react-hook-form.com/) + [Zod](https://zod.dev/) is the modal pair for TypeScript React, and shadcn provides a `Form` wrapper that integrates them.
-- **Date and time inputs** — Radix has no date picker. [React Day Picker](https://daypicker.dev/) <!-- needs-research: confirm current React Day Picker URL --> is the lightweight founding-stage default; shadcn's own "Date Picker" is built on it.
-- **Drag and drop** — [dnd-kit](https://dndkit.com/) <!-- needs-research: confirm current dnd-kit URL --> is the modern founding-stage default. Radix has no primitive here.
-- **Command palette** — [cmdk](https://cmdk.paco.me/) <!-- needs-research: confirm current cmdk URL --> is paco's library; shadcn's `Command` component wraps it and is the right default for a `⌘K`-style launcher.
+- **Date and time inputs** — Radix has no date picker. [React Day Picker](https://daypicker.dev/) is the lightweight founding-stage default; shadcn's own "Date Picker" is built on it.
+- **Drag and drop** — [dnd-kit](https://dndkit.com/) is the modern founding-stage default. Radix has no primitive here.
+- **Command palette** — [cmdk](https://cmdk.paco.me/) is paco's library; shadcn's `Command` component wraps it and is the right default for a `⌘K`-style launcher.
 
 Each exception is its own small `components/<name>/` folder or a thin wrapper in `components/ui/`. The pattern stays the same — token-driven, Tailwind-styled, your code.
 

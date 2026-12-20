@@ -40,7 +40,7 @@ The founding-stage shortcut if a second consumer appears (e.g., a marketing site
 
 ### Governance and contribution model
 
-Polaris has [a contribution process](https://github.com/Shopify/polaris) <!-- needs-research: confirm Polaris GitHub repo URL and current contribution-guide location -->. Atlassian has a public governance model. Pajamas has an issue-and-MR workflow for external contributions. Governance is a Series B+ concern because it exists to distribute decision-making across a team; at founding stage the team is one or two people and the decision-making is already distributed (between the designer's brain and the engineer's).
+Polaris historically ran [a public contribution process on GitHub](https://github.com/Shopify/polaris). Atlassian has a public governance model. Pajamas has an issue-and-MR workflow for external contributions. Governance is a Series B+ concern because it exists to distribute decision-making across a team; at founding stage the team is one or two people and the decision-making is already distributed (between the designer's brain and the engineer's).
 
 **Why it is out of scope at founding stage.** Governance infrastructure without governance load is pure ceremony. A founding-stage system has no ceremony: the designer makes a decision, the engineer implements it or pushes back, one of them wins, the result is in the codebase by end-of-week. A formal RFC process for a component shape is almost always slower than just building the component and letting the result argue for itself.
 
@@ -52,7 +52,7 @@ Mature systems ship visual-regression tests (Chromatic, Percy, Loki, reg-viz) th
 
 **Why most of this is out of scope at founding stage.** Visual-regression testing produces hundreds of baselines a founding-stage team does not have the attention to triage. A single designer reviewing the Storybook once a week catches 90% of what Chromatic would catch, for 10% of the maintenance cost.
 
-**Narrow exception:** running [axe-core](https://github.com/dequelabs/axe-core) <!-- needs-research: confirm current axe-core GitHub URL --> in a handful of unit tests on the most-used components is cheap, high-signal, and catches accessibility regressions that are otherwise invisible. Enable it; defer the full visual-regression suite to the first time an uncaught regression shipped.
+**Narrow exception:** running [axe-core](https://github.com/dequelabs/axe-core) in a handful of unit tests on the most-used components is cheap, high-signal, and catches accessibility regressions that are otherwise invisible. Enable it; defer the full visual-regression suite to the first time an uncaught regression shipped.
 
 **Belongs to:** the design-system hire, typically early in their tenure.
 
@@ -66,7 +66,7 @@ Some mature systems support multiple brands on the same codebase (M3's dynamic c
 
 ### DS-platform products (Supernova, Zeroheight, Specify)
 
-[Supernova](https://supernova.io/), [Zeroheight](https://zeroheight.com/) <!-- needs-research: confirm current Zeroheight URL -->, [Specify](https://specifyapp.com/) <!-- needs-research: confirm current Specify URL --> and similar vendors offer design-system-as-a-platform products: hosted documentation sites, token-sync infrastructure, Figma-to-code pipelines. All are credible tools; all are also substantial commitments that lock a team into a vendor's data model.
+[Supernova](https://supernova.io/), [Zeroheight](https://zeroheight.com/), and similar vendors offer design-system-as-a-platform products: hosted documentation sites, token-sync infrastructure, Figma-to-code pipelines. All are credible tools; all are also substantial commitments that lock a team into a vendor's data model.
 
 **Why most of this is out of scope at founding stage.** The pipeline from chapter 04 (tokens in repo, Tokens Studio + Style Dictionary) is sufficient for 90% of founding-stage needs and uses only open-source + Figma. Adopting a DS-platform at founding stage ties the system to a vendor roadmap that does not need to be tied; the cost is paid now, the benefit is compounded later.
 

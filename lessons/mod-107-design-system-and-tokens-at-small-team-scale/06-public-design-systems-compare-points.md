@@ -20,12 +20,12 @@ The chapter looks at each in turn, calls out the one or two things worth taking 
 
 ## Shopify Polaris — documentation style
 
-[Shopify Polaris](https://polaris.shopify.com/) <!-- needs-research: confirm current Polaris URL --> is Shopify's design system for the Shopify admin. It is one of the oldest continually-maintained SaaS design systems and the one most often held up as the reference for **how a component page should read**.
+[Shopify Polaris](https://shopify.dev/docs/api/polaris) is Shopify's design system for the Shopify admin. It is one of the oldest continually-maintained SaaS design systems and the one most often held up as the reference for **how a component page should read**.
 
 ### What to borrow
 
 - **The component page structure.** Each Polaris component has a canonical structure: a one-sentence summary of what the component is for; a visual example; the `anatomy` of its parts; `when to use` and `when not to use` lists; accessibility notes; content guidelines (what to write *inside* the component); interactive examples with props. The consistency across hundreds of components is the Polaris signal. At founding stage, a single page in `DESIGN_SYSTEM.md` or a one-line component description does the job — but **the shape of thinking** ("when to use / when not to use / what to write inside") is worth adopting even for internal documentation.
-- **Content guidelines.** Polaris documents not just the component but the copy that goes inside it — error messages are specific and actionable, button labels are verbs, confirmation dialogs ask a specific question. [Polaris's content guidelines](https://polaris.shopify.com/content/) <!-- needs-research: confirm current Polaris content guidelines URL --> are one of the most useful public resources for product-writing craft.
+- **Content guidelines.** Polaris documents not just the component but the copy that goes inside it — error messages are specific and actionable, button labels are verbs, confirmation dialogs ask a specific question. Polaris's content guidelines are one of the most widely cited public resources for product-writing craft.
 - **The explicit "when not to use" sections.** A Button component's page explicitly says: "do not use for navigation; use a Link". A Toast's page says: "do not use for critical errors that need acknowledgement; use a Dialog." The negative examples are as important as the positive.
 
 ### What NOT to copy
@@ -41,7 +41,7 @@ Adopt the **shape of thinking** per component ("what is it for / when to use / w
 
 [Atlassian Design System](https://atlassian.design/) is Jira / Confluence / Trello's shared system. Its two most studyable surfaces are:
 
-- **[The token system](https://atlassian.design/tokens/design-tokens)** <!-- needs-research: confirm current Atlassian tokens URL -->. Atlassian was an early public adopter of role-based semantic tokens with explicit light / dark variants, and their public documentation describes the system in detail. The token names follow a `color.{type}.{context}` convention (`color.text.subtle`, `color.background.accent.blue.subtler`) that is sometimes verbose and sometimes revealing — reading it is a useful exercise even if you ultimately prefer a shorter naming scheme like Tailwind's or shadcn's.
+- **[The token system](https://atlassian.design/foundations/tokens/design-tokens)**. Atlassian was an early public adopter of role-based semantic tokens with explicit light / dark variants, and their public documentation describes the system in detail. The token names follow a `color.{type}.{context}` convention (`color.text.subtle`, `color.background.accent.blue.subtler`) that is sometimes verbose and sometimes revealing — reading it is a useful exercise even if you ultimately prefer a shorter naming scheme like Tailwind's or shadcn's.
 - **Migration documentation.** Atlassian has publicly documented the migration from an older legacy token structure to the current semantic layer. The [design-tokens migration guide](https://atlassian.design/tokens/design-tokens) — in particular the "how we migrated" narrative — is a rare public artefact describing the real cost of restructuring a mature token system.
 
 ### What to borrow
@@ -61,7 +61,7 @@ Study the token names. Consider stealing the **role-first** convention and the *
 
 ## GitLab Pajamas — the small-team shape
 
-[GitLab Pajamas](https://design.gitlab.com/) <!-- needs-research: confirm current Pajamas URL --> is unusually useful as a founding-stage reference because it is **open-source and radically transparent** about how it is built and maintained. Decisions are made on public issues; the roadmap is visible; the scope is argued in public. It is also, historically, built by a smaller team than Polaris or Atlassian.
+[GitLab Pajamas](https://design.gitlab.com/) is unusually useful as a founding-stage reference because it is **open-source and radically transparent** about how it is built and maintained. Decisions are made on public issues; the roadmap is visible; the scope is argued in public. It is also, historically, built by a smaller team than Polaris or Atlassian.
 
 ### What to borrow
 
@@ -81,7 +81,7 @@ Pajamas is the right **shape** reference for a founding-stage system — closer 
 
 ## Salesforce Lightning Design System — the inventory shape
 
-[Lightning Design System (SLDS)](https://www.lightningdesignsystem.com/) <!-- needs-research: confirm current SLDS URL --> is Salesforce's design system for the Salesforce Platform UI. It is the largest of the seven in sheer component-catalogue count — hundreds of components, dozens of patterns.
+[Lightning Design System (SLDS)](https://www.lightningdesignsystem.com/) is Salesforce's design system for the Salesforce Platform UI. It is the largest of the seven in sheer component-catalogue count — hundreds of components, dozens of patterns.
 
 ### What to borrow
 
@@ -100,11 +100,11 @@ Use SLDS as an inventory check-list, not a target. If your product has a surface
 
 ## GOV.UK Design System — accessibility and plain language
 
-[GOV.UK Design System](https://design-system.service.gov.uk/) <!-- needs-research: confirm current GOV.UK Design System URL --> is the design system for UK government digital services. It is unique in this list because it is built under a legal accessibility mandate (UK equality-of-service law and WCAG AA compliance) and serves a user population that includes every adult in the UK regardless of ability, language, or device.
+[GOV.UK Design System](https://design-system.service.gov.uk/) is the design system for UK government digital services. It is unique in this list because it is built under a legal accessibility mandate (UK equality-of-service law and WCAG AA compliance) and serves a user population that includes every adult in the UK regardless of ability, language, or device.
 
 ### What to borrow
 
-- **Accessibility as a first-class requirement, not a floor.** Every component is documented with its accessibility behaviour — keyboard interaction, screen-reader output, high-contrast rendering. The [GOV.UK component pages](https://design-system.service.gov.uk/components/) <!-- needs-research: confirm current GOV.UK components URL --> are the modal example of how to document accessibility alongside the visual and behavioural spec. Chapter 09 of this track picks up accessibility in depth; GOV.UK is the public artefact to compare against.
+- **Accessibility as a first-class requirement, not a floor.** Every component is documented with its accessibility behaviour — keyboard interaction, screen-reader output, high-contrast rendering. The [GOV.UK component pages](https://design-system.service.gov.uk/components/) are the modal example of how to document accessibility alongside the visual and behavioural spec. Chapter 09 of this track picks up accessibility in depth; GOV.UK is the public artefact to compare against.
 - **Plain-language content.** GOV.UK's components document the copy guidance explicitly — error messages in plain English, forms that avoid jargon, button labels that describe the action. The [GOV.UK content style guide](https://www.gov.uk/guidance/style-guide) and [design system content pages](https://design-system.service.gov.uk/get-started/) are useful references for in-product writing.
 - **Progressive enhancement.** GOV.UK components work without JavaScript (where possible) and progressively enhance. For an AI product that largely assumes JS, this is less relevant — but the discipline of "what is the server-rendered baseline?" is worth asking even once.
 - **Research-backed decisions.** GOV.UK publishes the research behind many component decisions. When you are deciding how to shape your Alert or your form-field error state, a 15-minute read of the GOV.UK equivalent will typically teach you something.
@@ -147,7 +147,7 @@ M3 is the **tokens-and-motion reference** — the most thorough public documenta
 
 - **The "what is a <component>?" baseline.** HIG's descriptions of what a Button is, what a Menu is, what a Tab Bar is, are the reference. When you are designing a component and uncertain whether an interaction is standard, the HIG page is the fastest answer. ("Does pressing-and-holding a button do anything?" — HIG will tell you what users expect on that platform.)
 - **Platform-adaptive thinking.** HIG forces the designer to think about Reduce Motion, Increase Contrast, Dynamic Type, Bold Text, and Differentiate Without Color as first-class settings. The web has analogues (`prefers-reduced-motion`, `prefers-contrast`, user font-size scaling) and most founding-stage systems under-serve them. HIG is the public reference for what respecting the user's system preferences actually looks like.
-- **SF Symbols.** Apple's [SF Symbols](https://developer.apple.com/sf-symbols/) <!-- needs-research: confirm current SF Symbols URL --> is a free icon library designed to match Apple's typography. For Apple-platform-first products, SF Symbols is the right default icon set. (For web products, [Lucide](https://lucide.dev/) <!-- needs-research: confirm current Lucide URL --> or [Phosphor](https://phosphoricons.com/) <!-- needs-research: confirm current Phosphor URL --> are equivalent defaults.)
+- **SF Symbols.** Apple's [SF Symbols](https://developer.apple.com/sf-symbols/) is a free icon library designed to match Apple's typography. For Apple-platform-first products, SF Symbols is the right default icon set. (For web products, [Lucide](https://lucide.dev/) or [Phosphor](https://phosphoricons.com/) are equivalent defaults.)
 
 ### What NOT to copy
 
