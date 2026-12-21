@@ -25,10 +25,10 @@ The specific question: **can you reach a state where accessibility regressions a
 
 ### Part 1 — install and orient (~15 min)
 
-- **Install the WAVE browser extension.** [WAVE Chrome / Firefox / Edge](https://wave.webaim.org/extension/) <!-- needs-research: confirm WAVE extension URL -->.
-- **Install the axe DevTools browser extension.** [axe DevTools Chrome / Firefox / Edge](https://www.deque.com/axe/devtools/browser-extension/) <!-- needs-research: confirm current axe DevTools extension URL -->.
+- **Install the WAVE browser extension.** [WAVE Chrome / Firefox / Edge](https://wave.webaim.org/extension/).
+- **Install the axe DevTools browser extension.** [axe DevTools Chrome / Firefox / Edge](https://www.deque.com/axe/devtools/).
 - **Confirm `eslint-plugin-jsx-a11y` is active** in your repo — grep for it in `package.json` and verify the config in `.eslintrc.*` or `eslint.config.*`. If not present, install and configure with the recommended ruleset.
-- **Open each on a known-clean page** (a public well-known accessible site — [webaim.org](https://webaim.org/) <!-- needs-research: confirm URL --> or [a11yproject.com](https://www.a11yproject.com/) <!-- needs-research: confirm URL --> are reasonable starters) to familiarise with the interfaces.
+- **Open each on a known-clean page** (a public well-known accessible site — [webaim.org](https://webaim.org/) or [a11yproject.com](https://www.a11yproject.com/) are reasonable starters) to familiarise with the interfaces.
 
 ### Part 2 — scan the critical-surface matrix (~45 min)
 
@@ -92,12 +92,12 @@ File tickets for every actionable item, with the WCAG citation and the fix hypot
 Pick one of two shapes (both is better; one is the minimum):
 
 **Component-level with jest-axe**
-- Install [`jest-axe`](https://github.com/nickcolley/jest-axe) <!-- needs-research: confirm URL --> or `vitest-axe` as appropriate.
+- Install [`jest-axe`](https://github.com/nickcolley/jest-axe) or `vitest-axe` as appropriate.
 - Write a test that renders each design-system primitive's catalog page and runs axe against the output. The test fails on any violation.
 - Wire the test into your CI job that already runs.
 
 **Page-level with @axe-core/playwright**
-- Install [`@axe-core/playwright`](https://playwright.dev/docs/accessibility-testing) <!-- needs-research: confirm URL -->.
+- Install [`@axe-core/playwright`](https://playwright.dev/docs/accessibility-testing).
 - Add an e2e test that navigates to each critical surface in a headless browser and runs axe. The test fails on Critical / Serious.
 - Wire into your CI e2e job.
 
@@ -133,7 +133,7 @@ Write `docs/accessibility/audit-cadence.md`:
 ## Starter guidance
 
 - **Drive the state before scanning.** A SPA renders many states per URL; scanning only the default state will miss edge-case findings. Fill the form, trigger the error, open the modal, navigate to the empty state.
-- **False positives exist in axe.** Rate is low but not zero. Check the [Deque rules documentation](https://dequeuniversity.com/rules/axe/) <!-- needs-research: confirm URL --> before accepting or dismissing.
+- **False positives exist in axe.** Rate is low but not zero. Check the [Deque rules documentation](https://dequeuniversity.com/rules/axe/) before accepting or dismissing.
 - **Token-level findings deduplicate aggressively.** A single `--color-text-muted` failing contrast shows up across every surface using it; fix the token once, re-scan, watch 20+ findings disappear.
 - **Set the CI bar once and don't move it.** Future-you is tempted to lower the bar when it starts failing. Resist; investigate the regression.
 - **Exclude with intent.** `axe.configure` and `data-no-axe` attributes exist for the rare case where a scan hits a known safe exception; use them sparingly and tag each with a ticket.
@@ -157,7 +157,7 @@ The exercise is complete when:
 
 - **Add a VPAT draft.** For each distinct WCAG criterion with a finding, draft the Partially Supports row. First-pass VPAT is usually in under an hour once the audit is done.
 - **Score the catalog / Storybook.** If your design system has a catalog page per primitive, running axe on each primitive page catches design-system issues that are the root cause of many surface findings.
-- **Add Lighthouse to the mix.** [Lighthouse](https://developer.chrome.com/docs/lighthouse) <!-- needs-research: confirm URL --> is less focused than axe but adds performance + SEO + best-practices signals that reinforce the [chapter 06](../06-inclusive-design-beyond-compliance.md) slow-network concerns.
+- **Add Lighthouse to the mix.** [Lighthouse](https://developer.chrome.com/docs/lighthouse) is less focused than axe but adds performance + SEO + best-practices signals that reinforce the [chapter 06](../06-inclusive-design-beyond-compliance.md) slow-network concerns.
 - **Add pa11y or axe-cli to pre-commit.** A pre-commit hook that runs axe-core against the component under change is a fast feedback loop that keeps "Critical / Serious" rare in CI.
 - **Create a public-facing accessibility dashboard.** Some companies publish a quarterly accessibility report (findings open, findings closed, time to fix); it is a trust signal and an internal accountability mechanism.
 - **Pair-run the audit with an engineer.** The second pair of eyes catches different things; the parallel run is also a mini-training session for the team.

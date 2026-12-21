@@ -34,7 +34,7 @@ The specific question: **what are the 5–10 concrete changes to one real surfac
 
 Walk the surface asking cognitive-load questions.
 
-- **Reading level**: run the copy through [Hemingway editor](https://hemingwayapp.com/) <!-- needs-research: confirm URL --> or equivalent. Consumer copy ≤ grade 8, technical ≤ grade 12. Where does it sit? Revise where above target.
+- **Reading level**: run the copy through [Hemingway editor](https://hemingwayapp.com/) or equivalent. Consumer copy ≤ grade 8, technical ≤ grade 12. Where does it sit? Revise where above target.
 - **Decision count**: how many primary + secondary actions are visible? One primary is ideal; two is tolerable; three or more is paralysis.
 - **Jargon and idiom**: list every term that would be opaque to a smart-but-not-domain-expert reader. Replace or define.
 - **Visible state**: is the user always told where they are in a multi-step process, how long the process will take, what was saved, what is loading? Add where missing.

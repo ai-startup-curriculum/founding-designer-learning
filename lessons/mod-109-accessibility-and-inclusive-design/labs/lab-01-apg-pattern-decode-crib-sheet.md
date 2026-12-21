@@ -17,8 +17,8 @@ Doing this lab before exercise 02 means the exercise's APG-reading step (Part 1)
 - Read [chapter 02 — WAI-ARIA Authoring Practices and Radix UI](../02-aria-authoring-practices-and-radix.md) in full.
 - A web browser.
 - A plaintext editor.
-- The [WAI-ARIA APG patterns index](https://www.w3.org/WAI/ARIA/apg/patterns/) <!-- needs-research: confirm current WAI-ARIA APG patterns index URL --> open in one tab.
-- The [Radix Primitives catalog](https://www.radix-ui.com/primitives) <!-- needs-research: confirm current Radix primitives URL --> open in a second tab.
+- The [WAI-ARIA APG patterns index](https://www.w3.org/WAI/ARIA/apg/patterns/) open in one tab.
+- The [Radix Primitives catalog](https://www.radix-ui.com/primitives) open in a second tab.
 - About 60 KB of disk for the deliverable. No `node_modules`.
 
 ## What you will produce

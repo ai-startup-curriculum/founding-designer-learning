@@ -13,7 +13,7 @@ The note is the artefact a founder, a counsel, or an enterprise-sales lead can r
 - Read [chapter 05 — The Legal Baseline](../05-ada-and-eaa-legal-baseline.md).
 - Completed [exercise 01](exercise-01-wcag-22-aa-journey-audit.md) and [exercise 03](exercise-03-wave-and-axe-scan-and-triage.md) — you need an inventory of current accessibility findings to be honest in the note.
 - Awareness of **where your product is sold** — US only, EU included, enterprise vs consumer, federal procurement in scope or not.
-- Access to the current [VPAT 2.5 template from ITI](https://www.itic.org/policy/accessibility/vpat) <!-- needs-research: confirm URL and version -->.
+- Access to the current [VPAT 2.5Rev template from ITI](https://www.itic.org/policy/accessibility/vpat).
 
 ## Problem statement
 
@@ -32,8 +32,8 @@ Determine which legal regimes apply:
 - **US — ADA Title III** (private sector public-accommodation web). Applies if any users are in the US.
 - **US — ADA Title II** (state / local government). Applies if you sell to or process data for US state / local government entities.
 - **US — Section 508** (federal procurement). Applies if you sell to US federal agencies or federal contractors.
-- **EU — European Accessibility Act (EAA)**. Applies to private-sector digital products / services sold into the EU in-scope sectors (e-commerce, banking, communications, media, transport, terminals) effective 28 June 2025 <!-- needs-research: confirm -->.
-- **UK — Equality Act 2010** <!-- needs-research: confirm applicability of UK Equality Act 2010 to web accessibility and whether statutory guidance exists --> and the [UK Public Sector Bodies (Websites and Mobile Applications) Accessibility Regulations 2018](https://www.legislation.gov.uk/uksi/2018/952/contents/made) <!-- needs-research: confirm --> for public-sector sales.
+- **EU — European Accessibility Act (EAA)**. Applies to private-sector digital products / services sold into the EU in-scope sectors (e-commerce, banking, communications, media, transport, terminals) effective 28 June 2025.
+- **UK — Equality Act 2010** (private-sector service providers, including websites, must make reasonable adjustments; WCAG 2.2 AA is the de facto benchmark though not named in statute) and the [UK Public Sector Bodies (Websites and Mobile Applications) Accessibility Regulations 2018](https://www.legislation.gov.uk/uksi/2018/952/contents/made) for public-sector sales.
 - **Other jurisdictions** — Canada (AODA in Ontario, ACA federally), Australia (DDA), etc. Add as go-to-market reaches.
 
 Write the scoping paragraph:
@@ -170,7 +170,7 @@ The exercise is complete when:
 ## Stretch goals
 
 - **Draft the first-pass VPAT 2.5 INT.** Using the ITI template, fill every WCAG success criterion row based on the audit findings. 1–2 hours for a founding-stage product. Routes to counsel for review.
-- **Draft the Accessibility Statement.** Use the [WAI statement generator](https://www.w3.org/WAI/planning/statements/) <!-- needs-research: confirm URL -->. Publish at `/accessibility`. 30 minutes.
+- **Draft the Accessibility Statement.** Use the [WAI statement generator](https://www.w3.org/WAI/planning/statements/). Publish at `/accessibility`. 30 minutes.
 - **Map your contracts.** If existing customer contracts have accessibility clauses or SLAs, catalogue them. If they conflict with the gap note's posture, flag to the founder immediately.
 - **Build the enterprise-security-questionnaire answer bank.** For each of the six questions in [chapter 05](../05-ada-and-eaa-legal-baseline.md), draft a crisp answer referencing the VPAT and the gap note. Sales-readiness in a week.
 - **Monitor the regulatory environment.** Set a monthly alert for ADA Title III rulemaking developments, EAA enforcement guidance, and EN 301 549 updates. The landscape is actively evolving in 2026–2027.

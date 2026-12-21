@@ -12,9 +12,9 @@ The exercise is the discipline this module's floor is not complete without. A pr
 
 - Read [chapter 04 — Manual Screen-Reader Test](../04-manual-screen-reader-test.md).
 - Access to either:
-  - A Windows machine (physical or VM) with [NVDA](https://www.nvaccess.org/download/) <!-- needs-research: confirm URL --> installed, or
+  - A Windows machine (physical or VM) with [NVDA](https://www.nvaccess.org/download/) installed, or
   - A macOS machine with VoiceOver (built-in; `Cmd + F5` to toggle).
-- Read [WebAIM's NVDA quick-start](https://webaim.org/articles/nvda/) <!-- needs-research: confirm URL --> or [VoiceOver quick-start](https://webaim.org/articles/voiceover/) <!-- needs-research: confirm URL --> — 30 minutes.
+- Read [WebAIM's NVDA quick-start](https://webaim.org/articles/nvda/) or [VoiceOver quick-start](https://webaim.org/articles/voiceover/) — 30 minutes.
 - A product you can drive from unauthenticated entry to a value-delivering state.
 - A findings-log file open in a second window.
 - Optional but recommended: an opaque monitor cover, or genuine commitment to eyes-closed.
@@ -168,5 +168,5 @@ The exercise is complete when:
 - **Record the walkthrough.** A screen + audio recording with the AT output is the strongest artefact you can bring to an engineer who wants to understand the fix. 30-minute watch; ~2 hours of pain saved in explanation.
 - **Walk a non-critical journey.** Settings, billing, or an admin surface. Lower-traffic, often higher-density of findings.
 - **Invite a teammate** to run it on their own, independently, and compare findings. Two walkthroughs almost never produce the same list.
-- **Schedule a session with an actual blind / low-vision user.** [Fable](https://makeitfable.com/) <!-- needs-research: confirm URL -->, [Access Works](https://www.accessworks.com/) <!-- needs-research: confirm URL -->, or local blind-user groups. This is the Series-A-readiness step; starting the recruiting pipeline now saves weeks later.
+- **Schedule a session with an actual blind / low-vision user.** [Fable](https://makeitfable.com/), [Access Works](https://access-works.com/), or local blind-user groups. This is the Series-A-readiness step; starting the recruiting pipeline now saves weeks later.
 - **Add AI-specific journeys to the rotation.** Streaming response, tool-call proposal, citation surface, refusal surface. Each tends to expose unique failure modes that the signup-to-first-action walk does not.

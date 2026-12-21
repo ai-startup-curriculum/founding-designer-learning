@@ -11,8 +11,8 @@ The exercise is the muscle-building for every case where a prototype arrives as 
 ## Prerequisites
 
 - Read [chapter 02 — WAI-ARIA Authoring Practices and Radix UI](../02-aria-authoring-practices-and-radix.md).
-- Read the specific [WAI-ARIA APG pattern](https://www.w3.org/WAI/ARIA/apg/patterns/) <!-- needs-research: confirm current WAI-ARIA APG patterns URL --> for the widget you will convert.
-- Browse the [Radix Primitives catalog](https://www.radix-ui.com/primitives) <!-- needs-research: confirm current Radix URL --> for the matching primitive.
+- Read the specific [WAI-ARIA APG pattern](https://www.w3.org/WAI/ARIA/apg/patterns/) for the widget you will convert.
+- Browse the [Radix Primitives catalog](https://www.radix-ui.com/primitives) for the matching primitive.
 - A product repo on a shadcn / Radix / Tailwind / Next.js stack (or equivalent — the pattern transfers).
 - Pick a candidate component to convert. Good candidates:
   - A hand-rolled modal or confirmation dialog.
@@ -115,7 +115,7 @@ Write a short conversion note in the design system docs (`docs/design-system/con
 - **The focus-visible ring may need adjustment.** Radix sets focus; your Tailwind `focus-visible:ring-*` classes attach to it. If the ring was missing before, it will now appear; verify contrast.
 - **The ARIA attributes are now Radix's responsibility.** Remove any hand-authored `aria-*` on sub-components unless it's one Radix does not set (rare).
 - **Test Portal behaviour.** If you use `Dialog.Portal`, the dialog mounts outside the current DOM subtree; verify your focus-trap, close-on-click-outside, and z-index all still work.
-- **If the APG pattern is not in Radix**, [React Aria Components](https://react-spectrum.adobe.com/react-aria/) <!-- needs-research: confirm current React Aria URL --> is the next stop; if that fails too, implement from APG spec directly and document extensively.
+- **If the APG pattern is not in Radix**, [React Aria Components](https://react-aria.adobe.com/) is the next stop; if that fails too, implement from APG spec directly and document extensively.
 
 ## Acceptance criteria
 
