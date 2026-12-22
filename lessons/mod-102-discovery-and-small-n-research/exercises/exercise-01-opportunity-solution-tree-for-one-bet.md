@@ -51,11 +51,17 @@ For **one** of the candidate solutions above, specify the single riskiest load-b
 
 ### The evidence stub
 
-For each opportunity, note what evidence *would* justify it. Three sources per opportunity is the target:
+For each opportunity, note what evidence *would* justify it. Three sources per opportunity is the target. An opportunity carried on *zero* sources is a hunch; an opportunity carried on *one* source is not yet triangulated per [chapter 04](../04-small-n-analytics-and-session-replay.md) — flag it in the deliverable rather than hide it.
 
 - An interview quote / Dovetail tag (real if you have one, placeholder like `[Dovetail: insight-023]` if hypothetical). Prefer verbatim language from the user over a paraphrase — paraphrases are evidence you *interpreted* something, not evidence of what the user said.
+  - ✅ *"'I literally retype the summary into Slack because I don't trust the one it gave me.' [Dovetail: jtbd-interview-004, 00:23:11]"*
+  - ❌ *"Users mentioned trust issues with summaries."*
 - A quantitative signal (funnel number, replay observation) if you have one, or the metric you would instrument to produce one. State the signal as `N of M at step X` per [chapter 04](../04-small-n-analytics-and-session-replay.md)'s small-N discipline, not as a percentage.
+  - ✅ *"4 of 7 PostHog replays in the week of Nov 11 show the user deleting the generated summary before pasting their own text at the `summary_shared` step."*
+  - ❌ *"~57% of users don't trust the summary."* (A percentage from an N of 7 is noise dressed up as signal; keep the N visible.)
 - A tie to the deterministic predecessor behaviour, per [chapter 02](../02-jtbd-for-ai-products.md) ("in the old world, the user did X; the new world's job shifts because ..."). Name the predecessor tool or workflow specifically — a vague "manual process" is not the same as "the account manager wrote the summary by hand in Google Docs after a 45-minute call".
+  - ✅ *"Predecessor: the account manager wrote the summary by hand in Google Docs after a 45-minute call, pasting direct quotes from their meeting notes; the AI summary removes the quote-anchoring step, which is exactly what the trust gap tracks to."*
+  - ❌ *"Predecessor: the user did it manually before."*
 
 ### The pruning commentary
 
