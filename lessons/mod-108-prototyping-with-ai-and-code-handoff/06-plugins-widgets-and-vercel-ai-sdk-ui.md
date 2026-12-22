@@ -32,14 +32,14 @@ The categories the Founding Designer should **not** spend time on at founding st
 
 Each of these is a real plugin at time of writing; the specific list will shift as the ecosystem evolves.
 
-- **[Iconify (Figma plugin)](https://www.figma.com/community/plugin/735098390272716381/iconify)** <!-- needs-research: confirm current Iconify Figma plugin URL --> — insert icons from every major open-source icon library (Lucide, Phosphor, Heroicons, Carbon, Material Symbols, etc.) directly into Figma. Replaces the "copy an SVG from a URL, paste it" dance.
-- **[Tokens Studio for Figma](https://tokens.studio/)** <!-- needs-research: confirm current Tokens Studio URL --> — the plugin covered in depth in [mod-107 chapter 04](../mod-107-design-system-and-tokens-at-small-team-scale/04-tokens-studio-and-style-dictionary-pipeline.md). The bridge from Figma variables to a token file in the repo.
-- **[Figma to Code (builder.io)](https://www.figma.com/community/plugin/747985167520967365/figma-to-code)** <!-- needs-research: confirm current Figma to Code / Builder.io URL --> — generate React / Vue / HTML + Tailwind from a Figma frame. Overlaps with Figma Make's code-export and with v0's Figma-import; useful when you want the code export without the regeneration step.
-- **[Unsplash](https://www.figma.com/community/plugin/738454987945972471/unsplash)** <!-- needs-research: confirm current Unsplash Figma plugin URL --> or **[Pexels](https://www.figma.com/community/plugin/829802086526281657/pexels)** <!-- needs-research: confirm current Pexels Figma plugin URL --> — real stock imagery for layouts that need real-looking content.
-- **[Content Reel (Microsoft)](https://www.figma.com/community/plugin/731627216655469013/content-reel)** <!-- needs-research: confirm current Content Reel URL --> — plausible names, avatars, text content for populating lists and cards. Beats the Lorem-ipsum-aesthetic.
-- **[Able (accessibility)](https://www.figma.com/community/plugin/734693888346260052/able-friction-free-accessibility)** <!-- needs-research: confirm current Able Figma plugin URL --> — in-Figma contrast ratio and simulation checks. One of the few plugins that pays for itself every week.
-- **[Stark](https://www.getstark.co/)** <!-- needs-research: confirm current Stark URL --> — a broader accessibility toolkit (contrast, vision-deficiency simulation, focus-order annotation, landmarks). Overlaps with Able; pick one.
-- **[Figma Dev Mode MCP server](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-server)** <!-- needs-research: confirm current Figma Dev Mode MCP server URL and that it is the correct Help Center article --> — expose a Figma file's components and variables to an AI IDE (Cursor, Claude Code) as an MCP server so the AI can read the source of truth when generating code. Non-trivial to set up; worth it once the token/component system is stable.
+- **[Iconify (Figma plugin)](https://www.figma.com/community/plugin/735098390272716381/iconify)** — insert icons from every major open-source icon library (Lucide, Phosphor, Heroicons, Carbon, Material Symbols, etc.) directly into Figma. Replaces the "copy an SVG from a URL, paste it" dance.
+- **[Tokens Studio for Figma](https://tokens.studio/)** — the plugin covered in depth in [mod-107 chapter 04](../mod-107-design-system-and-tokens-at-small-team-scale/04-tokens-studio-and-style-dictionary-pipeline.md). The bridge from Figma variables to a token file in the repo.
+- **[Figma to Code (builder.io)](https://www.figma.com/community/plugin/747985167520967365/figma-to-code)** — generate React / Vue / HTML + Tailwind from a Figma frame. Overlaps with Figma Make's code-export and with v0's Figma-import; useful when you want the code export without the regeneration step.
+- **[Unsplash](https://www.figma.com/community/plugin/738454987945972471/unsplash)** or **[Pexels](https://www.figma.com/community/plugin/829802086526281657/pexels)** — real stock imagery for layouts that need real-looking content.
+- **[Content Reel (Microsoft)](https://www.figma.com/community/plugin/731627216655469013/content-reel)** — plausible names, avatars, text content for populating lists and cards. Beats the Lorem-ipsum-aesthetic.
+- **[Able (accessibility)](https://www.figma.com/community/plugin/734693888346260052/able-friction-free-accessibility)** — in-Figma contrast ratio and simulation checks. One of the few plugins that pays for itself every week.
+- **[Stark](https://www.getstark.co/)** — a broader accessibility toolkit (contrast, vision-deficiency simulation, focus-order annotation, landmarks). Overlaps with Able; pick one.
+- **[Figma MCP server](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server)** — expose a Figma file's components and variables to an AI IDE (Cursor, Claude Code) as an MCP server so the AI can read the source of truth when generating code. Non-trivial to set up; worth it once the token/component system is stable.
 
 Plus the AI-generation plugins mentioned briefly in chapter 01 — Diagram, Magician, AutoFlow — which are mostly superseded by Figma Make but still occasionally useful for specific tasks (AutoFlow for wiring hotspot connections, specifically).
 
@@ -47,8 +47,8 @@ Plus the AI-generation plugins mentioned briefly in chapter 01 — Diagram, Magi
 
 Figma widgets are a less-used extension pattern — small interactive tiles that live *inside* the Figma file rather than popping up as a plugin modal. Three widgets are worth knowing:
 
-- **[FigJam-style voting / decision widgets](https://www.figma.com/widget-docs/)** <!-- needs-research: confirm current Figma widget docs URL --> — for design-critique sessions.
-- **[Component inventory widgets](https://www.figma.com/community/widgets)** <!-- needs-research: confirm current Figma widgets community URL --> — tiles that show the component library's status on the cover page of the file.
+- **[FigJam-style voting / decision widgets](https://www.figma.com/widget-docs/)** — for design-critique sessions.
+- **[Component inventory widgets](https://www.figma.com/community/widgets)** — tiles that show the component library's status on the cover page of the file.
 - **[Comment-and-decision log widgets](https://www.figma.com/community/widgets)** — tiles for pinning design decisions next to the frames they affect.
 
 Widgets are less essential than plugins for most teams. Install only if a specific use case warrants it; otherwise skip.
@@ -77,7 +77,7 @@ An icon used in the product is really three artefacts:
 
 The Founding Designer's job is making sure the three agree. The tooling:
 
-- **In Figma**, use [Iconify](https://iconify.design/) <!-- needs-research: confirm current Iconify URL --> plus the Iconify Figma plugin — insert icons from the same library engineering uses. If the product uses [Lucide](https://lucide.dev/) <!-- needs-research: confirm current Lucide URL --> (common with shadcn stacks), insert Lucide icons from Iconify in Figma and reference `<FolderPlus />` from `lucide-react` in code. The icons agree because they are the same SVG at the source.
+- **In Figma**, use [Iconify](https://iconify.design/) plus the Iconify Figma plugin — insert icons from the same library engineering uses. If the product uses [Lucide](https://lucide.dev/) (common with shadcn stacks), insert Lucide icons from Iconify in Figma and reference `<FolderPlus />` from `lucide-react` in code. The icons agree because they are the same SVG at the source.
 - **Document the icon library choice once** in `DESIGN_SYSTEM.md`: "We use Lucide icons via `lucide-react`. In Figma, insert via the Iconify plugin, Lucide set."
 - **Avoid custom icons at founding stage** unless the brand requires them. Each custom icon is a maintenance item — it has to be commissioned, redrawn when the style changes, re-exported when a new weight is needed. A Series A design-ops hire can own the custom icon library; a Founding Designer should mostly use Lucide.
 
@@ -85,9 +85,9 @@ The Founding Designer's job is making sure the three agree. The tooling:
 
 Empty states, 404 pages, onboarding steps, and marketing surfaces often want a small illustration. The 2026 options:
 
-- **AI image generators ([Midjourney](https://www.midjourney.com/), [Ideogram](https://ideogram.ai/), [Flux](https://blackforestlabs.ai/))** <!-- needs-research: confirm current Midjourney / Ideogram / Flux URLs --> for raster illustration — cheaper and faster than commissioning, usable as placeholder or shipped art depending on the brand.
-- **[Figma Make](https://help.figma.com/hc/en-us/articles/23955406528279-Guide-to-Figma-Make)** <!-- needs-research: confirm current Figma Make URL --> for simple SVG illustrations — generate directly into Figma, edit paths and colours by hand.
-- **[Blush](https://blush.design/)** <!-- needs-research: confirm current Blush URL -->, **[Open Doodles](https://www.opendoodles.com/)** <!-- needs-research: confirm current Open Doodles URL -->, or **[Humaaans](https://www.humaaans.com/)** <!-- needs-research: confirm current Humaaans URL --> — composable illustration libraries (people, scenes) with character customisation.
+- **AI image generators ([Midjourney](https://www.midjourney.com/), [Ideogram](https://ideogram.ai/), [Flux](https://bfl.ai/))** for raster illustration — cheaper and faster than commissioning, usable as placeholder or shipped art depending on the brand.
+- **[Figma Make](https://help.figma.com/hc/en-us/articles/31304412302231-Explore-Figma-Make)** for simple SVG illustrations — generate directly into Figma, edit paths and colours by hand.
+- **[Blush](https://blush.design/)**, **[Open Doodles](https://www.opendoodles.com/)**, or **[Humaaans](https://www.humaaans.com/)** — composable illustration libraries (people, scenes) with character customisation.
 
 Two disciplines:
 
@@ -113,7 +113,7 @@ A plugin / pipeline chain that short-circuits this flow is one of the highest-le
 
 ### Spec export — one-click handoff
 
-A nice-to-have utility is the "export this frame as a spec" flow: given a Figma frame with bound tokens, export a Markdown file to the repo with the structure of the spec doc from [chapter 05](05-handoff-contract-dev-mode-and-done-done.md). Not every team builds this, but for a Founding Designer with a growing library of specs, a 30-line Figma plugin script that exports the frame's components, variants, and tokens to a spec template saves 10–15 minutes per spec. [Figma's plugin API](https://www.figma.com/plugin-docs/) <!-- needs-research: confirm current Figma plugin docs URL --> makes this cheap to prototype; keep it internal and iterate.
+A nice-to-have utility is the "export this frame as a spec" flow: given a Figma frame with bound tokens, export a Markdown file to the repo with the structure of the spec doc from [chapter 05](05-handoff-contract-dev-mode-and-done-done.md). Not every team builds this, but for a Founding Designer with a growing library of specs, a 30-line Figma plugin script that exports the frame's components, variants, and tokens to a spec template saves 10–15 minutes per spec. [Figma's plugin API](https://www.figma.com/plugin-docs/) makes this cheap to prototype; keep it internal and iterate.
 
 ### Screenshot-to-component — v0 as handoff tool
 
@@ -123,9 +123,9 @@ A pattern worth having in the muscle memory: when engineering asks "what did you
 
 ### What it is
 
-The [Vercel AI SDK](https://ai-sdk.dev/) <!-- needs-research: confirm current Vercel AI SDK URL --> is a TypeScript toolkit for building AI-powered applications — model-agnostic streaming, tool calls, generative UI, chat state management, and so on. Within the SDK, **[AI SDK UI](https://ai-sdk.dev/docs/ai-sdk-ui/overview)** <!-- needs-research: confirm current AI SDK UI docs URL --> is the React-specific layer: hooks, components, and example patterns for the surfaces the Founding Designer is designing.
+The [Vercel AI SDK](https://ai-sdk.dev/) is a TypeScript toolkit for building AI-powered applications — model-agnostic streaming, tool calls, generative UI, chat state management, and so on. Within the SDK, **[AI SDK UI](https://ai-sdk.dev/docs/ai-sdk-ui/overview)** is the React-specific layer: hooks, components, and example patterns for the surfaces the Founding Designer is designing.
 
-For a designer, Vercel AI SDK UI is **not** a library you install (engineering does that). It is a **visual and interaction reference library**. The example gallery — [`useChat`](https://ai-sdk.dev/docs/ai-sdk-ui/chatbot) <!-- needs-research: confirm current useChat docs URL -->, [`useCompletion`](https://ai-sdk.dev/docs/ai-sdk-ui/completion) <!-- needs-research: confirm current useCompletion docs URL -->, generative UI with tool calls, streaming with cancel semantics, assistant messages with citations — is the most comprehensive working-code set of AI-UX patterns in 2026. [mod-104](../mod-104-ai-specific-ux-patterns/) covers the design side of these patterns; AI SDK UI shows what engineers are already shipping against.
+For a designer, Vercel AI SDK UI is **not** a library you install (engineering does that). It is a **visual and interaction reference library**. The example gallery — [`useChat`](https://ai-sdk.dev/docs/ai-sdk-ui/chatbot), [`useCompletion`](https://ai-sdk.dev/docs/ai-sdk-ui/completion), generative UI with tool calls, streaming with cancel semantics, assistant messages with citations — is the most comprehensive working-code set of AI-UX patterns in 2026. [mod-104](../mod-104-ai-specific-ux-patterns/) covers the design side of these patterns; AI SDK UI shows what engineers are already shipping against.
 
 ### Patterns worth studying
 

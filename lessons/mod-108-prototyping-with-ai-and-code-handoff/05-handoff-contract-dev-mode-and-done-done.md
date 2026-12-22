@@ -58,7 +58,7 @@ So when the engineer inspects the `Button` component in Figma, Dev Mode shows:
 
 instead of a wall of CSS declarations the engineer has to translate.
 
-Setting this up takes 10–20 minutes per primitive the first time ([Figma Code Connect documentation](https://www.figma.com/developers/code-connect) <!-- needs-research: confirm current Figma Code Connect docs URL -->); after that every handoff of a Figma frame built from those components shows the correct code at inspect time.
+Setting this up takes 10–20 minutes per primitive the first time ([Figma Code Connect documentation](https://www.figma.com/developers/code-connect)); after that every handoff of a Figma frame built from those components shows the correct code at inspect time.
 
 ### Discipline 3 — mark the ready section, link the ticket
 
@@ -240,7 +240,7 @@ The deferrals are not laziness; they are **scope discipline**. The 'done-done' l
 
 ## The accessibility floor — inside the handoff
 
-Every handoff carries an implicit accessibility floor. [WCAG 2.2](https://www.w3.org/TR/WCAG22/) <!-- needs-research: confirm current WCAG 2.2 URL --> Level AA is the operating standard ([mod-109](../mod-109-accessibility-and-inclusive-design/) covers this in full); a handful of items the designer verifies at acceptance:
+Every handoff carries an implicit accessibility floor. [WCAG 2.2](https://www.w3.org/TR/WCAG22/) Level AA is the operating standard ([mod-109](../mod-109-accessibility-and-inclusive-design/) covers this in full); a handful of items the designer verifies at acceptance:
 
 - **Colour contrast** — text against background ≥ 4.5:1 (normal) or 3:1 (large text, bold), tested with the real tokens in both themes.
 - **Keyboard** — every interactive element reachable by Tab, operable by Enter / Space; focus never gets trapped.
