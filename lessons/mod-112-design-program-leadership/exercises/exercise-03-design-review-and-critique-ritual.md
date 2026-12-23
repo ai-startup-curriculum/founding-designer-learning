@@ -43,14 +43,16 @@ A one-page written cadence covering the **three kinds of review** per [chapter 0
 For each, name:
 
 - When it happens (day of week / stage of work / trigger condition).
+- **Duration.** A specific block — not "~an hour." Chapter 03's defaults: direction review 20–30 min, craft review ~45 min (and no more than twice a week), ship review 10–15 min and sometimes async via Loom. If your cadence doc puts craft review at 90 minutes thrice a week, you are copying a Series-B ritual that will not survive a founding-stage shipping cycle.
 - Who attends (designers only? designer + engineer? designer + CEO? async or sync?).
 - The artefact going in (Figma link + written memo? prototype? PR preview?).
+- **For craft review specifically, the session mechanic.** Per chapter 03's written-first pattern: the designer pins a ~400-word memo and three frames; participants read in silence for ~10 min and comment directly on the document; the remaining ~20 min discuss *only unresolved threads* — comments that got replies, comments that disagreed, comments that opened a new question. Threads the written response already closed get skipped. A craft review that opens with the designer walking through their work for fifteen minutes has reverted to presentation, not critique; the mechanic above is the structural defence.
 - The artefact coming out (decision note? punch-list? sign-off checkbox in Linear?). Match the shape to the review per chapter 03: direction review outputs *"yes, design starts this week, with this scope"* or *"no, we need another conversation with two customers first"*; craft review outputs a shorter list of open questions than the designer came in with; ship review outputs *ship* or *block*. A cadence doc whose three "outputs" are all "notes in Notion" has not yet separated the reviews.
 
 Example row shapes:
 
-- ✅ *"Craft review — Tuesdays 10:00–10:45, designers only, async if London is out. In: 400-word memo + three Figma frames pinned in the file. Out: unresolved-threads list copied to the Figma file comments; author follows up by Thursday EOD."*
-- ❌ *"Design review — weekly, whoever can make it, bring what you have, we'll talk through it."* (no trigger, no attendee discipline, no input/output artefact — the review will collapse direction, craft, and ship into one meeting, which is the chapter's named failure mode.)
+- ✅ *"Craft review — Tuesdays 10:00–10:45 (45 min), designers only, async if London is out. In: 400-word memo + three Figma frames pinned in the file. Mechanic: 10 min silent read with inline comments; 20 min unresolved-threads discussion; 15 min for the author to update and summarise. Out: unresolved-threads list copied to the Figma file comments; author follows up by Thursday EOD."*
+- ❌ *"Design review — weekly, whoever can make it, bring what you have, we'll talk through it."* (no trigger, no attendee discipline, no duration, no input/output artefact, no session mechanic — the review will collapse direction, craft, and ship into one meeting, which is the chapter's named failure mode.)
 
 The whole thing fits on one page. If it does not fit on one page, you are describing process, not cadence.
 
@@ -150,7 +152,7 @@ A one-pager for inviting engineers, the CEO, PMs, or founders into design critiq
 
 The exercise is complete when:
 
-- The **cadence doc** fits on one page and names, for each of the three kinds of review, the trigger, attendees, input artefact, and output artefact.
+- The **cadence doc** fits on one page and names, for each of the three kinds of review, the trigger, duration, attendees, input artefact, and output artefact; the craft review entry additionally names the written-first session mechanic (silent-read + unresolved-threads discussion) from chapter 03.
 - The **craft-bar document** has at least five "good examples" and five "anti-patterns," each targeting a specific interaction (not a product) with a 60–120 word rationale and a screenshot or URL.
 - The **written-first template** is complete and filled in with a real design problem from the learner's current work, with three Figma frames or sketches attached.
 - The **calibration plan** names the product, three to five specific interactions, a 30-minute agenda with timings, and the facilitator and note-taker.
