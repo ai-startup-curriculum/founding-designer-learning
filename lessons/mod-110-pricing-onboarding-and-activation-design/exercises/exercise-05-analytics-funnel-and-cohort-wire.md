@@ -6,13 +6,13 @@
 
 Ship the analytics wire that makes exercises 01–04 measurable — the event taxonomy, the three primary funnels (signup / activation / upgrade), the retention cohorts, a feature-flag scaffold, and the surface-wire doc that bridges the Founding Designer and the GTM operator. Grounded in [chapter 05](../05-analytics-funnel-and-cohort-wire.md).
 
-This exercise is **the measurement contract, not a growth-strategy exercise.** The Founding Designer's job here is the wiring; the growth-loop decisions sit with [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) <!-- needs-research: confirm peer repo URL --> and the founders ([chapter 06](../06-ownership-boundary-with-gtm.md)).
+This exercise is **the measurement contract, not a growth-strategy exercise.** The Founding Designer's job here is the wiring; the growth-loop decisions sit with [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) and the founders ([chapter 06](../06-ownership-boundary-with-gtm.md)).
 
 ## Prerequisites
 
 - Read [chapter 05 — The Analytics Funnel and Cohort Wire](../05-analytics-funnel-and-cohort-wire.md).
 - Exercises 01–04 complete (the surfaces the wiring instruments).
-- An analytics tool account — [PostHog](https://posthog.com/) <!-- needs-research: confirm URL -->, [Amplitude](https://amplitude.com/) <!-- needs-research: confirm URL -->, or [Mixpanel](https://mixpanel.com/) <!-- needs-research: confirm URL --> — free tier is enough.
+- An analytics tool account — [PostHog](https://posthog.com/), [Amplitude](https://amplitude.com/), or [Mixpanel](https://mixpanel.com/) — free tier is enough.
 - Access to the product repo so the event-emission lines can be added. If the product does not yet exist, use [v0](https://v0.dev/) <!-- needs-research: confirm --> or [Figma Make](https://www.figma.com/make/) <!-- needs-research: confirm --> to generate a minimal next-14-app with the four pages (pricing, signup, dashboard, upgrade modal) and instrument that.
 - Sample traffic — a seed script, a Playwright flow, or 5 real friends-and-family signups to produce a few hundred events.
 

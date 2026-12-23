@@ -12,8 +12,8 @@ Produce the founding-stage **checkout integration decision memo** — hosted vs.
 
 - Read [chapter 04 — Checkout Integration with Stripe](../04-stripe-checkout-and-elements.md).
 - The product from exercises 01–03.
-- A design tool with the design-system tokens from [mod-107](../../mod-107-design-system-and-tokens-at-small-team-scale/) <!-- needs-research: confirm mod-107 slug -->.
-- [Stripe Checkout docs](https://stripe.com/docs/payments/checkout) <!-- needs-research: confirm URL -->, [Stripe Elements docs](https://stripe.com/docs/payments/elements) <!-- needs-research: confirm URL -->, and [Stripe Customer Portal docs](https://stripe.com/docs/customer-management) <!-- needs-research: confirm URL --> open for scan reference.
+- A design tool with the design-system tokens from [mod-107](../../mod-107-design-system-and-tokens-at-small-team-scale/).
+- [Stripe Checkout docs](https://docs.stripe.com/payments/checkout), [Stripe Elements docs](https://docs.stripe.com/payments/elements), and [Stripe Customer Portal docs](https://docs.stripe.com/customer-management) open for scan reference.
 - A Stripe test account (free; `stripe.com/sign-up`). You will not implement, but seeing the real test-mode Dashboard is useful for the branding-configuration task.
 
 ## Problem statement
@@ -48,7 +48,7 @@ Design the six surfaces that live around whichever integration you recommend. Mi
 - **Receipt email template.** HTML or React Email template; logo, primary colour, line items, total, VAT line, tax ID field, support contact.
 - **Trial-ending reminder email template.** 3 days before conversion. Subject, body, CTA. Specific date, specific amount.
 
-Each surface in light + dark themes. Accessibility floor from [mod-109](../../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 slug --> applies, with special attention to the receipt-email template (dark-mode handling, image fallback for logo, readable font stack).
+Each surface in light + dark themes. Accessibility floor from [mod-109](../../mod-109-accessibility-and-inclusive-design/) applies, with special attention to the receipt-email template (dark-mode handling, image fallback for logo, readable font stack).
 
 ### Part 3 — the Stripe Dashboard branding configuration (~10 min)
 
@@ -74,7 +74,7 @@ Note: *client-side analytics must not receive cost figures as unverified strings
 
 Write a short paragraph on:
 
-- **PCI scope** on the recommended integration (which SAQ). <!-- needs-research: confirm current PCI SAQ scoping per Stripe integration shape at authoring time -->
+- **PCI scope** on the recommended integration (which SAQ applies to the chosen integration shape — confirm against Stripe's current PCI guidance before writing).
 - **SCA / 3DS behaviour.** Who handles it; what the user sees mid-flow.
 - **Tax surface.** Whether Stripe Tax is enabled; what the pre-checkout confirmation shows.
 - **Trial-ending reminder regulatory posture.** Whether EU / UK consumer-protection rules apply, with a flag-to-counsel sentence if uncertain.
@@ -112,4 +112,4 @@ The exercise is complete when:
 - **An expired-card self-serve flow.** The user's card is expiring in 7 days; design the in-product banner, email reminder, and the "Update card" surface.
 - **A plan-change flow.** Upgrade from Pro to Team, or downgrade from Team to Pro. Pre-charge confirmation with proration math. Seat-count change for seat-based plans.
 - **A cross-sell moment on the success screen.** After a successful Pro upgrade, a small banner introducing team features — chapter 03's scale-reached pattern, reframed.
-- **A one-page comparison of Stripe vs. Paddle vs. Lemon Squeezy** <!-- needs-research: confirm vendor names current at authoring time --> on the merchant-of-record question. Chapter 04's note that alternatives exist; the stretch goal is the actual comparison.
+- **A one-page comparison of Stripe vs. Paddle vs. a merchant-of-record alternative of your choice** on the merchant-of-record question. (Note: Lemon Squeezy — acquired by Stripe — stopped new-seller onboarding on 16 November 2026 and is scheduled to wind down by 31 March 2027, so pick a currently-operating MoR when authoring.) Chapter 04's note that alternatives exist; the stretch goal is the actual comparison.

@@ -4,7 +4,7 @@
 
 ## Objective
 
-Design the in-product upgrade surface *and* its mirror cancellation surface for a founding-stage AI product — grounded in [chapter 03](../03-in-product-upgrade-moment.md). Ship the contextual upsell at three distinct trigger moments, the usage-approaching-limit affordances at 50 / 80 / 100 %, and the cancel-and-save flow. Audit the whole set against the [deceptive.design taxonomy](https://www.deceptive.design/) <!-- needs-research: confirm URL --> and name the legal baseline.
+Design the in-product upgrade surface *and* its mirror cancellation surface for a founding-stage AI product — grounded in [chapter 03](../03-in-product-upgrade-moment.md). Ship the contextual upsell at three distinct trigger moments, the usage-approaching-limit affordances at 50 / 80 / 100 %, and the cancel-and-save flow. Audit the whole set against the [deceptive.design taxonomy](https://www.deceptive.design/) and name the legal baseline.
 
 The deliverable is the moment designs + a short memo arguing they are retention-friendly rather than extractive. Real numbers (which features are paywalled, what the overage is) are placeholders; the surface is the subject.
 
@@ -12,9 +12,9 @@ The deliverable is the moment designs + a short memo arguing they are retention-
 
 - Read [chapter 03 — The In-Product Upgrade Moment](../03-in-product-upgrade-moment.md).
 - The product from exercises 01 and 02.
-- A design tool with the design-system tokens from [mod-107](../../mod-107-design-system-and-tokens-at-small-team-scale/) <!-- needs-research: confirm mod-107 slug -->.
-- The [FTC Click-to-Cancel final rule](https://www.ftc.gov/legal-library/browse/rules/negative-option-rule) <!-- needs-research: confirm FTC Click-to-Cancel URL and current status --> and the [EU Consumer Rights Directive (2011/83/EU)](https://eur-lex.europa.eu/eli/dir/2011/83/oj) <!-- needs-research: confirm URL --> open for reference.
-- [Harry Brignull's deceptive-pattern taxonomy](https://www.deceptive.design/) <!-- needs-research: confirm URL --> as the audit lens.
+- A design tool with the design-system tokens from [mod-107](../../mod-107-design-system-and-tokens-at-small-team-scale/).
+- The [FTC Negative Option / Click-to-Cancel rulemaking](https://www.ftc.gov/legal-library/browse/rules/negative-option-rule) (the 2024 final rule was vacated by the Eighth Circuit on 8 July 2025 on procedural grounds; the FTC has since moved to restart the rulemaking, and the posture may change — treat the FTC page as the current reference) and the [EU Consumer Rights Directive (2011/83/EU)](https://eur-lex.europa.eu/eli/dir/2011/83/oj) open for reference.
+- The [deceptive-pattern taxonomy](https://www.deceptive.design/) (originally coined "dark patterns" by Harry Brignull; site now maintained by Testimonium Ltd) as the audit lens.
 
 ## Problem statement
 
@@ -35,7 +35,7 @@ Design the upsell at three distinct triggers from chapter 03.
 For each trigger:
 
 - Light and dark theme.
-- Copy written in brand voice from [mod-106](../../mod-106-founding-stage-brand-identity/) <!-- needs-research: confirm mod-106 slug -->. No "Unlock!" / "Supercharge!" / "Still on Free?" anti-patterns.
+- Copy written in brand voice from [mod-106](../../mod-106-founding-stage-brand-identity/). No "Unlock!" / "Supercharge!" / "Still on Free?" anti-patterns.
 - CTA labels name the plan and price ("Upgrade to Pro — $20/mo") not just the verb.
 - Keyboard-reachable, Radix `:focus-visible` ring, Escape closes, focus returns to trigger. The accessibility floor applies.
 
@@ -48,7 +48,7 @@ Design the usage affordances at 50 %, 80 %, and 100 % per chapter 03.
 - **100 % — the hard moment.** Two variants:
   - Hard cap: the next action is blocked; upsell modal from part 1 trigger A appears.
   - Soft cap with overage: the action completes; a small "You've gone over" banner follows, with the overage rate ($0.02 / unit as a placeholder) and a "Manage limits" link.
-- The meter uses the native `<progress>` element or an accessible equivalent. `aria-valuetext` carries the human-readable value for SR users. [mod-109 chapter 02](../../mod-109-accessibility-and-inclusive-design/02-aria-authoring-practices-and-radix.md) <!-- needs-research: confirm mod-109 chapter 02 slug --> floor applies.
+- The meter uses the native `<progress>` element or an accessible equivalent. `aria-valuetext` carries the human-readable value for SR users. [mod-109 chapter 02](../../mod-109-accessibility-and-inclusive-design/02-aria-authoring-practices-and-radix.md) floor applies.
 - The alarm colour is reserved for broken states — not for "approaching limit".
 
 ### Part 3 — hard paywall vs. soft paywall inventory (~15 min)
@@ -61,7 +61,7 @@ Write a short table (~10 rows) listing features / capabilities in the product an
 
 Argue the choice in one line per row. Chapter 03 defaults: objective capabilities (SSO, invite, integrations) → hard; quality / quantity caps → soft. You can override the default — justify.
 
-Flag: this table is the designer's **recommendation**; the actual decision is a shared call with founder and [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) <!-- needs-research: confirm peer repo URL --> ([chapter 06](../06-ownership-boundary-with-gtm.md)).
+Flag: this table is the designer's **recommendation**; the actual decision is a shared call with founder and [`startup-product-gtm-curriculum`](https://github.com/ai-startup-curriculum/startup-product-gtm-curriculum) ([chapter 06](../06-ownership-boundary-with-gtm.md)).
 
 ### Part 4 — retention-friendly cancel flow (~30 min)
 
@@ -83,7 +83,7 @@ For each screen:
 
 ### Part 5 — deceptive-pattern audit (~15 min)
 
-Audit everything in parts 1–4 against the chapter 03 taxonomy (Roach Motel, confirmshaming, misdirection, hidden cost on return, forced continuity) and the full [deceptive.design taxonomy](https://www.deceptive.design/) <!-- needs-research: confirm URL -->. Produce a 6–10 row table:
+Audit everything in parts 1–4 against the chapter 03 taxonomy (Roach Motel, confirmshaming, misdirection, hidden cost on return, forced continuity) and the full [deceptive.design taxonomy](https://www.deceptive.design/). Produce a 6–10 row table:
 
 | # | Pattern | Where I checked | Verdict | Note |
 |---|---------|-----------------|---------|------|
@@ -124,7 +124,7 @@ The exercise is complete when:
 - Cancel flow with five surfaces (entry → reason → facts → pause-instead-if-relevant → confirmation) plus the confirmation email, in both themes, four-or-fewer clicks, no deceptive patterns.
 - Deceptive-pattern audit table (6–10 rows) with clean verdicts, plus the paragraph on FTC / EU-CRD posture.
 - Two AI-specific upgrade moments designed.
-- All surfaces meet WCAG 2.2 AA floor from [mod-109](../../mod-109-accessibility-and-inclusive-design/) <!-- needs-research: confirm mod-109 slug -->.
+- All surfaces meet WCAG 2.2 AA floor from [mod-109](../../mod-109-accessibility-and-inclusive-design/).
 - The deliverable is cross-referenced to exercise 01 (same pricing-page tiers) and exercise 02 (same activation metric).
 
 ## Stretch goals

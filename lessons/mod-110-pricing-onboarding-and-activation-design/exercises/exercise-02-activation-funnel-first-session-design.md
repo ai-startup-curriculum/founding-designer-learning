@@ -113,9 +113,9 @@ The exercise is complete when:
 
 ## Stretch goals
 
-- **A matching lifecycle-email draft** for the "welcome" email and the "you haven't been back in 3 days" email (chapter 06 flags both as shared surfaces). HTML template (or React Email); copy aligned with [mod-106](../../mod-106-founding-stage-brand-identity/) <!-- needs-research: confirm mod-106 slug --> voice.
+- **A matching lifecycle-email draft** for the "welcome" email and the "you haven't been back in 3 days" email (chapter 06 flags both as shared surfaces). HTML template (or React Email); copy aligned with [mod-106](../../mod-106-founding-stage-brand-identity/) voice.
 - **A founder co-design session memo.** Walk the funnel with the founder (or a stand-in); capture the three pushbacks and how you responded.
 - **A sample-data content set.** If you chose sample-data or hybrid, write the actual sample content the new user will see — a sample project, a sample conversation, a sample workspace. Content as design.
-- **A measurement-ready prototype** in [Figma Make](https://www.figma.com/make/) <!-- needs-research: confirm Figma Make URL --> or [v0](https://v0.dev/) <!-- needs-research: confirm v0 URL --> — a clickable first-session walkthrough. From [mod-108](../../mod-108-prototyping-with-ai-and-code-handoff/) <!-- needs-research: confirm mod-108 slug -->'s toolkit.
+- **A measurement-ready prototype** in [Figma Make](https://www.figma.com/make/) or [v0](https://v0.dev/) — a clickable first-session walkthrough. From [mod-108](../../mod-108-prototyping-with-ai-and-code-handoff/)'s toolkit.
 - **A re-onboarding design** for dormant users returning after 14 days. Chapter 03's reactivation pattern — not the same as a new-user onboarding; shows the user's own content.
 - **A cohort analysis plan.** Write down the 3 cohorts you would track once the funnel is instrumented (new-signup, returned-after-14-days, upgraded-in-first-week) and what question each one answers.
