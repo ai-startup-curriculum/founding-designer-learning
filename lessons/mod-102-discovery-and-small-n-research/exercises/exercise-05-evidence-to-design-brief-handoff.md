@@ -31,8 +31,11 @@ The deliverable is a single Markdown file with the three artifacts as separate t
 
 One-page, roughly 400–700 words, following the seven-section structure from chapter 06:
 
-1. **Opportunity** (1 sentence, linked to the OST node).
-2. **Evidence** (3–5 bullets, each linked to a Dovetail-style reference — real or placeholder like `[Dovetail: jtbd-interview-004]`).
+1. **Opportunity** (1 sentence, linked to the OST node). Verbatim from the tree, not a re-paraphrase — if the brief's opportunity sentence drifts from the OST node, the OST is now the stale document, and either the tree or the brief should be reconciled before the brief ships.
+2. **Evidence** (3–5 bullets, each linked to a Dovetail-style reference — real or placeholder like `[Dovetail: jtbd-interview-004]`). Each bullet names the specific observation or quote and points at a specific artifact, not a folder.
+   - ✅ *"4 of 5 solo-operator JTBD interviewees in the week of Nov 11 said they retype the summary into Slack rather than paste it verbatim. [Dovetail: jtbd-interview-004..008, tag: trust-retype]"*
+   - ✅ *"PostHog replays from the Nov 11 week show the user deleting the generated summary before pasting their own text in 4 of 7 sessions at the `summary_shared` step. [PostHog: replay-collection #trust-retype-nov11]"*
+   - ❌ *"Users don't trust the summary. [Dovetail: research folder]"* (Vague, and a folder is not an artifact — the reader cannot reach the specific quote or clip in one hop.)
 3. **Success criteria** (1–3, using the minimise / maximise / reach pattern from [chapter 02](../02-jtbd-for-ai-products.md)). Each criterion is a measurable outcome with a pre-stated `N of M` threshold.
    - ✅ *"Reduce time-to-first-shareable-summary below 120 seconds for 4 of 5 new solo-operator users on their first session."*
    - ❌ *"Make summaries faster."*
@@ -52,6 +55,8 @@ Three to five sentences plus the six-section structure from chapter 06:
    - ✅ *"We are betting the next six weeks that adding inline confidence signals and a one-click regenerate will raise first-session summary-acceptance from 2/5 to 4/5 for new solo-operator users."*
    - ❌ *"We are going to make the summary surface better."*
 2. **Why now** (2–3 sentences, cite 3+ Dovetail-linked pieces of evidence). The "now" matters as much as the "why" — if you cannot say what has changed in the last 4–8 weeks that makes this the right bet to start *this week*, the bet is probably premature or probably stale.
+   - ✅ *"Three solo-operator interviews in the last three weeks [Dovetail: jtbd-interview-004, 006, 008] surfaced the retype-into-Slack behaviour; PostHog replays from the Nov 11 week show 4 of 7 sessions ending with the user deleting the generated summary; competitor Y shipped a confidence-score pill on Nov 20, which raises the 'looks trustworthy on first contact' bar across the category."*
+   - ❌ *"Users keep saying the summary isn't trustworthy."* (True, but silent on why *this* six-week window and not last quarter or next — no "now".)
 3. **What we will have shipped at the end** (bulleted — *capabilities*, not features). "A user can [verb] in [time / condition]" beats "we will have built the [page]."
    - ✅ *"A new solo-operator user can produce a confidence-annotated meeting summary and paste it into Slack in under 90 seconds on their first session."*
    - ❌ *"We will have built the confidence-pill component and the summary-review surface."*
@@ -65,12 +70,16 @@ Three to five sentences plus the six-section structure from chapter 06:
 
 A single paragraph plus the five-section structure from chapter 06:
 
-1. **What is being killed** (1 sentence; which candidate solution, linked to its original brief or sketch).
+1. **What is being killed** (1 sentence; which candidate solution, linked to its original brief or sketch). Name the candidate solution *and* the opportunity it sat under — a kill without the opportunity context reads as a feature retreat rather than an OST update.
+   - ✅ *"Killing the standalone 'Confidence tab' candidate solution under the opportunity 'I don't trust the summary enough to forward it' — see [original brief, week of Oct 14](link)."*
+   - ❌ *"Killing the confidence feature."* (Which candidate? Under which opportunity? No link to the brief or sketch — the reader cannot reconstruct what was tested.)
 2. **Why** (3–5 bullets, evidence-linked — the specific test result or quote that invalidated the load-bearing assumption). Each bullet names the assumption and its invalidating evidence, not just a vibe. ✅ *"Desirability assumption failed: 4 of 5 interviewees in \[Dovetail: jtbd-interview-004..008\] said they would rather paste into the existing tool than open ours."* ❌ *"Users didn't seem to want it."*
 3. **What we learned** — what we now know about the opportunity or the user that we did not before. One short paragraph. The learning is phrased as a sharper claim about the user or the job, not as a self-assessment of the team.
    - ✅ *"Solo operators treat the summary as a draft to be pasted-and-edited, not a final artifact — so confidence belongs on the sentence level, not the summary level."*
    - ❌ *"We moved too fast and didn't validate the assumption."*
 4. **What we are redirecting to** — the next bet or opportunity the resources flow into. Name the OST node or the next bet; "TBD" is not a redirect. If the resources are being redirected *out of* the team entirely (hiring delay, shifted to another workstream), name that explicitly.
+   - ✅ *"Redirecting the two engineer-days per week and the designer's Monday-to-Wednesday attention to the sibling candidate solution 'inline confidence pill' under the same opportunity — now the active bet per [roadmap-bet #3, dated 2026-11-18]."*
+   - ❌ *"We'll figure out the next bet after we debrief."* (Debriefing is not a redirect; the resources are implicitly idle until the debrief lands, which is the pathology the kill note exists to prevent.)
 5. **The state of the surface** — did we rip it out, hide it behind a flag, or is it never going to ship? If the surface is already in users' hands, include the one-line sunset or migration message you will send.
    - ✅ *"Shipped behind a feature flag to 3% of traffic; flag will be removed and surface deleted in next Thursday's release. Users on the surface will see a one-line in-app notice: 'The sidebar summary is being replaced by inline confidence this Thursday — here's a link to the new flow.'"*
    - ❌ *"We'll figure out how to turn it off later."*
