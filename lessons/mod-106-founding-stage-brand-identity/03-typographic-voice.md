@@ -14,13 +14,13 @@ Before picking a typeface, know the licence landscape. Getting this wrong at fou
 
 The common licence shapes:
 
-- **SIL Open Font License (OFL).** Permissive open-source licence; free to use commercially, embed, and modify, with name-reserved and attribution conditions. The licence underneath most [Google Fonts](https://fonts.google.com/) <!-- needs-research: confirm all Google Fonts are OFL (there are also Apache-licensed exceptions) --> entries. Default-safe for software products at founding stage.
-- **Apache 2.0.** Also permissive; a small number of Google Fonts use it (notably Roboto <!-- needs-research: confirm Roboto's current licence (historically Apache 2.0) -->). Behaves similarly to OFL for product-use purposes.
-- **Commercial desktop licence.** Buy once (or per-user), use on the designer's machine. Does *not* include web use, app embedding, or marketing-site self-hosting. Common on foundries like [Klim Type Foundry](https://klim.co.nz/), [Dinamo](https://abcdinamo.com/), [Grilli Type](https://www.grillitype.com/), [Colophon Foundry](https://www.colophon-foundry.org/) <!-- needs-research: confirm Colophon Foundry's current URL -->.
+- **SIL Open Font License (OFL).** Permissive open-source licence; free to use commercially, embed, and modify, with name-reserved and attribution conditions. The licence underneath most [Google Fonts](https://fonts.google.com/) entries (though a smaller group use Apache 2.0 or the Ubuntu Font Licence). Default-safe for software products at founding stage.
+- **Apache 2.0.** Also permissive; a small number of Google Fonts use it (notably Roboto, historically Apache 2.0 and now dual-licensed with the OFL on Google Fonts). Behaves similarly to OFL for product-use purposes.
+- **Commercial desktop licence.** Buy once (or per-user), use on the designer's machine. Does *not* include web use, app embedding, or marketing-site self-hosting. Common on foundries like [Klim Type Foundry](https://klim.co.nz/), [Dinamo](https://abcdinamo.com/), [Grilli Type](https://www.grillitype.com/).
 - **Commercial web licence.** Self-host on a web property; usually priced by monthly page-views or by domains. **This is the licence most founding-stage designers miss**: setting a marketing-site typeface via a desktop-only licence is a violation.
 - **Commercial app-embedding licence.** Embed in an app binary. Usually separately priced from the web licence. Required for iOS / Android / Electron apps that ship the font file.
 - **Adobe Fonts subscription.** An Adobe Creative Cloud subscription includes web-font and desktop use for the subscribing seats; convenient at a very small team but couples your brand to an Adobe subscription and is weak for app embedding.
-- **Monotype / [MyFonts](https://www.myfonts.com/) <!-- needs-research: confirm MyFonts current licensing terms --> / [Type Network](https://typenetwork.com/) <!-- needs-research: confirm Type Network URL -->.** Large-foundry marketplaces with per-use pricing.
+- **Monotype / [MyFonts](https://www.myfonts.com/) / [Type Network](https://typenetwork.com/).** Large-foundry marketplaces with per-use pricing (desktop, web, app-embedding, and electronic-document licences priced separately).
 
 At founding stage, the defensible defaults:
 
@@ -34,7 +34,7 @@ Most founding-stage products ship with either a **single variable family** (one 
 
 A decision frame:
 
-- **Single variable family** when the brand voice is neutral, operator-focused, infrastructural, or technical. The type should recede so the content can carry. Examples that work: [Inter](https://rsms.me/inter/) (variable, OFL — the modal default for software UI), [IBM Plex](https://www.ibm.com/plex/) (free, open-source family with sans / serif / mono siblings), Söhne or Söhne-adjacent geometric sans (commercial, Klim Type Foundry), [Geist](https://vercel.com/font) <!-- needs-research: confirm Geist current licence (Vercel released under OFL) --> (Vercel's open-source sans + mono family).
+- **Single variable family** when the brand voice is neutral, operator-focused, infrastructural, or technical. The type should recede so the content can carry. Examples that work: [Inter](https://rsms.me/inter/) (variable, OFL — the modal default for software UI), [IBM Plex](https://www.ibm.com/plex/) (free, open-source family with sans / serif / mono siblings), Söhne or Söhne-adjacent geometric sans (commercial, Klim Type Foundry), [Geist](https://vercel.com/font) (Vercel's open-source sans + mono family, released under the OFL 1.1).
 - **Two-family pair (display + body)** when the brand voice is editorial, warm, consumer-facing, or needs a distinct personality beat. Examples that work: a humanist / editorial serif for display + a geometric sans for body (Airbnb-adjacent); a geometric display sans + a neutral body sans (the "distinctive hero, calm paragraph" shape used on many AI landing pages); a slab or wide display serif + a clean body sans for a warmer-than-Stripe technical product.
 - **Specialist third family — monospace** for products that display code, data, logs, or any technical content. Pair with the sans family's stylistic cousin where available (JetBrains Mono with the JetBrains sans; IBM Plex Mono with IBM Plex Sans; Geist Mono with Geist; [Fira Code](https://github.com/tonsky/FiraCode) with Fira Sans).
 
@@ -72,7 +72,7 @@ Notes:
 - **Weight is a separate axis.** The size tokens above do not encode weight; typical weight tokens are `regular (400)`, `medium (500)`, `semibold (600)`, `bold (700)` with `black (900)` reserved for display. Use `medium` for emphasis in body copy rather than `bold`; `bold` on small text often reads as heavier than intended.
 - **Do not invent sizes outside the scale.** If a specific surface needs an 19 px heading, the right move is either to pick the nearest token or to add a new token to the scale — never a one-off.
 
-The scale lives as design tokens (chapter will be picked up in detail in mod-107). The [W3C Design Tokens Format Module](https://www.w3.org/community/design-tokens/) <!-- needs-research: confirm current W3C Design Tokens Community Group URL --> shape is the forward-compatible way to author them; at founding stage a flat JSON or a CSS variables file is enough.
+The scale lives as design tokens (chapter will be picked up in detail in mod-107). The [W3C Design Tokens Format Module](https://www.w3.org/community/design-tokens/) shape is the forward-compatible way to author them; at founding stage a flat JSON or a CSS variables file is enough.
 
 ## Hierarchy — making the scale do work
 
@@ -104,7 +104,7 @@ Grounding references for voice-and-tone work:
 - **[GOV.UK style guide](https://www.gov.uk/guidance/style-guide)** — plain-English discipline, strong on clarity, avoidance of jargon, and inclusive language.
 - **[Shopify Polaris content guidelines](https://polaris.shopify.com/content/)** — product-specific writing conventions for a technical B2B product.
 - **[Apple Writing Style Guide / App Store content style guide](https://developer.apple.com/design/human-interface-guidelines/writing)** — HIG anchor for apps.
-- **[Atlassian Design — Writing guidelines](https://atlassian.design/content/writing-guidelines)** <!-- needs-research: confirm current Atlassian writing-guidelines URL --> — product writing at scale.
+- **[Atlassian Design — Writing guidelines](https://atlassian.design/content/writing-guidelines/)** — product writing at scale.
 
 A founding-stage voice document that can be read in ten minutes and used immediately beats a 100-page document that nobody opens. The test: a junior writer or a non-design co-founder can draft a new empty-state microcopy and the design reviewer can accept or redirect in two sentences, citing the voice doc.
 
@@ -114,8 +114,8 @@ Typography has accessibility obligations that are easy to meet and easy to miss.
 
 - **Minimum body size.** Do not ship UI with body text smaller than **14 px**, and prefer **16 px** as the body-copy default. [WCAG 2.2](https://www.w3.org/TR/WCAG22/) does not set a hard minimum, but 16 px is the long-established practical floor for comfortable reading. Marketing-site body in particular should be 16 px minimum; 15 px often slips in and should not.
 - **Line length.** Body paragraphs should wrap between **45 and 85 characters per line**, roughly 60 ideal. Use CSS `max-width` on body containers (e.g., `max-width: 65ch`), not fixed pixel widths that fail at different viewport sizes.
-- **Line-height.** Body text should have line-height ≥ **1.5**; headings can go tighter. This is a [WCAG 2.2 Success Criterion 1.4.12 (Text Spacing)](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) <!-- needs-research: confirm WCAG 2.2 SC 1.4.12 URL --> trigger.
-- **Resize to 200% without loss.** Users must be able to zoom text to 200% without content loss or horizontal scrolling. [WCAG 2.2 SC 1.4.4 (Resize Text)](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html) <!-- needs-research: confirm WCAG 2.2 SC 1.4.4 URL -->.
+- **Line-height.** Body text should have line-height ≥ **1.5**; headings can go tighter. This is a [WCAG 2.2 Success Criterion 1.4.12 (Text Spacing)](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) trigger.
+- **Resize to 200% without loss.** Users must be able to zoom text to 200% without content loss or horizontal scrolling. [WCAG 2.2 SC 1.4.4 (Resize Text)](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html).
 - **Do not set body text in all-caps.** All-caps is less legible for most readers and significantly less legible for readers with dyslexia. Reserve all-caps for `label-xs` / overlines, not body.
 - **Respect user font-size preferences.** `rem` / `em` units cascade from the user's root font-size setting; `px` units do not. Author the type scale in `rem` so a user who has set their browser font-size to 20 px gets a correspondingly scaled product.
 
@@ -125,7 +125,7 @@ Deeper accessibility treatment lives in [`mod-109`](../mod-109-accessibility-and
 
 A founding-stage type system usually ships as:
 
-- **A font-loading strategy** that avoids a flash-of-invisible-text (FOIT). Self-host via `@font-face` with `font-display: swap` or `font-display: optional`; use a fallback font metric-matched to the primary (so the swap does not shift layout). Tools: [`next/font`](https://nextjs.org/docs/app/api-reference/components/font) <!-- needs-research: confirm current Next.js /font docs URL --> automates most of this for Next.js products; [Fontsource](https://fontsource.org/) for self-hosting Google Fonts in non-Next projects.
+- **A font-loading strategy** that avoids a flash-of-invisible-text (FOIT). Self-host via `@font-face` with `font-display: swap` or `font-display: optional`; use a fallback font metric-matched to the primary (so the swap does not shift layout). Tools: [`next/font`](https://nextjs.org/docs/app/api-reference/components/font) automates most of this for Next.js products; [Fontsource](https://fontsource.org/) for self-hosting Google Fonts in non-Next projects.
 - **CSS custom properties** (or Tailwind theme extensions, or design-token files) that encode the size / weight / line-height tokens. The tokens are then consumed by components rather than re-authored per component.
 - **One or two canonical type-utility classes / components** (`<Heading level="display-md">`, `<Text size="body-md">`) that enforce the scale. If every component is free to set its own font-size, the scale will drift within six months.
 - **A single `fonts.css` or `typography.css`** that declares the `@font-face` entries, the scale CSS variables, and the base styles. Everything else consumes from this file.

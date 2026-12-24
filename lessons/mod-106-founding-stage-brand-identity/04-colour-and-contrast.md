@@ -20,7 +20,7 @@ The modal founding-stage colour-system mistake is over-palette: 12 brand colours
 The one-colour frame:
 
 - **A single brand hue** that owns the primary call-to-action, the key link treatment, the brand-moment surfaces (marketing hero accent, onboarding success state, logo), and — importantly — **nothing else**. The brand colour's job is to be scarce; if it is on every button, chip, icon, and chart segment, it stops meaning *brand* and starts meaning *generic highlight*.
-- **A full tint / shade ramp of that hue** (usually 10 or 11 stops: 50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950 — the [Tailwind CSS colour scale convention](https://tailwindcss.com/docs/customizing-colors) <!-- needs-research: confirm current Tailwind docs URL for customising colors --> is a reasonable default even if you do not use Tailwind). Each stop is tested for contrast against both light and dark backgrounds before shipping — see the WCAG section below.
+- **A full tint / shade ramp of that hue** (usually 10 or 11 stops: 50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950 — the [Tailwind CSS colour scale convention](https://tailwindcss.com/docs/customizing-colors) is a reasonable default even if you do not use Tailwind). Each stop is tested for contrast against both light and dark backgrounds before shipping — see the WCAG section below.
 - **A neutral grey ramp** of 10–11 stops that carries all the non-brand surfaces (backgrounds, borders, body text, secondary text, disabled states). The neutral ramp often has a slight tint of the brand hue (a cool grey for a blue brand; a warm grey for an orange brand) so it reads as integrated, not generic.
 - **No secondary brand colour unless there is a specific reason.** The need for a secondary almost always arrives later, when the product adds a second category or a sub-product. Resist adding it earlier.
 
@@ -35,7 +35,7 @@ Hue selection is one of the few places where a Founding Designer should run a sm
 3. **Pick from the under-represented regions.** Warm hues (reds, oranges, pinks, warm yellows) are currently under-represented in AI tooling and over-represented in consumer products; the reverse is true in developer tooling. Use the asymmetry.
 4. **Stress-test the chosen hue against the positioning.** A warm red for a mental-health product reads as alarm; a bright green for a meditation product reads as nausea; a bright yellow for a serious-financial product reads as construction-warning. Colour has cultural weight, and the positioning has to survive the hue.
 
-Formal colour-theory grounding, if you want to go deeper: [Josef Albers's *Interaction of Color*](https://yalebooks.yale.edu/book/9780300179354/interaction-of-color/) <!-- needs-research: confirm current Yale Books URL for Albers's Interaction of Color --> is the long-running foundation reference; [NN/g's practical colour articles](https://www.nngroup.com/topic/visual-design/) are usable at founding-stage altitude.
+Formal colour-theory grounding, if you want to go deeper: [Josef Albers's *Interaction of Color*](https://yalebooks.yale.edu/book/9780300179354/interaction-of-color/) is the long-running foundation reference; [NN/g's practical colour articles](https://www.nngroup.com/topic/visual-design/) are usable at founding-stage altitude.
 
 ### The accent colour, if there is one
 
@@ -78,7 +78,7 @@ Alongside the semantic hues, the UI needs a **surface palette**:
 
 The naming above follows a *role-based* convention (what the colour does) rather than a *value-based* one (what the colour is). A role-based system survives a rebrand (change the token value, components do not change); a value-based system (`grey-700`, `blue-500` referenced directly in components) is cheap at first and expensive at Series A, when every component that referenced `grey-700` has to be audited to decide whether it should now reference `fg-primary`, `border-primary`, or `bg-tertiary`.
 
-[Radix Colors](https://www.radix-ui.com/colors), [Tailwind CSS default palette](https://tailwindcss.com/docs/customizing-colors), [Material Design 3 colour system](https://m3.material.io/styles/color/system/overview), and [IBM Carbon colour tokens](https://carbondesignsystem.com/elements/color/overview/) <!-- needs-research: confirm current Carbon colour URL --> are usable references for role-based colour systems to study before authoring your own.
+[Radix Colors](https://www.radix-ui.com/colors), [Tailwind CSS default palette](https://tailwindcss.com/docs/customizing-colors), [Material Design 3 colour system](https://m3.material.io/styles/color/system/overview), and [IBM Carbon colour tokens](https://carbondesignsystem.com/elements/color/overview/) are usable references for role-based colour systems to study before authoring your own.
 
 ## Dark mode — designed in parallel, not translated after
 
@@ -114,7 +114,7 @@ The four success criteria that every founding-stage colour decision has to meet:
 
 Three practical rules for day-one compliance:
 
-- **Every text / background pair in the token system is contrast-tested before ship.** [WebAIM's Contrast Checker](https://webaim.com/resources/contrastchecker/) and [APCA (the newer research prototype)](https://www.myndex.com/APCA/) <!-- needs-research: confirm current Myndex APCA page URL; APCA is the perceptual-uniformity-based proposed successor to WCAG contrast ratios, not yet formally adopted --> are the two tools in current practice. WebAIM gives you the WCAG 2.2 ratio; APCA gives you a perceptually-tuned score that correlates better with actual readability but is not yet part of the WCAG spec.
+- **Every text / background pair in the token system is contrast-tested before ship.** [WebAIM's Contrast Checker](https://webaim.com/resources/contrastchecker/) and [APCA (the newer research prototype)](https://apcacontrast.com/) are the two tools in current practice. WebAIM gives you the WCAG 2.2 ratio; APCA gives you a perceptually-tuned score that correlates better with actual readability but is not yet part of the WCAG spec.
 - **Focus indicators at ≥ 3:1 against adjacent colour.** A thin light-grey focus ring on a near-white background is a common accessibility defect. Use the brand colour or a high-contrast neutral for focus; test the pair.
 - **Hover and active states still meet contrast.** A primary button that darkens on hover must keep text contrast; it is easy to design a hover state that fails even though the resting state passes.
 
@@ -122,8 +122,8 @@ A specific anti-pattern worth naming: **using the brand colour for body-text lin
 
 ### Contrast tooling for the workflow
 
-- **[Stark](https://www.getstark.co/)** <!-- needs-research: confirm current Stark URL and plugin availability --> — Figma / web plugin suite for contrast and accessibility checking directly in the design tool.
-- **[Contrast Finder (Tanaguru)](https://contrast-finder.tanaguru.com/)** <!-- needs-research: confirm current Contrast Finder URL --> — suggests the nearest passing colour to a failing pair.
+- **[Stark](https://www.getstark.co/)** — plugin suite (Figma, FigJam, Sketch, and major browsers) for contrast and accessibility checking directly in the design and review tools.
+- **[Contrast Finder (Tanaguru)](https://contrast-finder.tanaguru.com/)** — suggests the nearest passing colour to a failing pair.
 - **[Leonardo (Adobe)](https://leonardocolor.io/)** — a tool for authoring entire palettes to WCAG contrast targets; produces full ramps that pass by construction.
 - **[Chroma.js](https://gka.github.io/chroma.js/)** <!-- needs-research: confirm current Chroma.js URL --> — a colour-manipulation JavaScript library, useful for generating token ramps programmatically.
 - **Browser DevTools** — [Chrome DevTools](https://developer.chrome.com/docs/devtools/) <!-- needs-research: confirm current Chrome DevTools accessibility pane URL --> and [Firefox DevTools](https://firefox-source-docs.mozilla.org/devtools-user/accessibility_inspector/) <!-- needs-research: confirm current Firefox accessibility-inspector URL --> both report contrast in the computed-style inspector. Use them on the running product, not only on the Figma mocks.

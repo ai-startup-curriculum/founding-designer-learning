@@ -14,7 +14,7 @@ The chapters that follow (02–05) break out the four craft decisions the transl
 
 ## The Brand Gap — what Neumeier is pointing at
 
-Marty Neumeier's *The Brand Gap* <!-- needs-research: confirm first edition year and current revised edition of Marty Neumeier's "The Brand Gap" --> frames the problem this chapter opens on: between **strategy** (what the business is trying to be) and **creative** (what the product looks and sounds like) there is a chronic gap, and most brand failures happen inside it. The strategy team talks about positioning, differentiation, and market category; the creative team talks about logos, colour, and type; neither side speaks the other's language, so what ships is a visual identity that looks good but does not *say* the strategy, or a strategy deck that reads well but never gets rendered.
+Marty Neumeier's *The Brand Gap* (first published 2003; revised edition 2005) frames the problem this chapter opens on: between **strategy** (what the business is trying to be) and **creative** (what the product looks and sounds like) there is a chronic gap, and most brand failures happen inside it. The strategy team talks about positioning, differentiation, and market category; the creative team talks about logos, colour, and type; neither side speaks the other's language, so what ships is a visual identity that looks good but does not *say* the strategy, or a strategy deck that reads well but never gets rendered.
 
 At a small startup, there is no gap because there are no two teams — there is one Founding Designer and one founder. That does not mean the gap vanishes; it means **you are the bridge**, and the risk is that the gap collapses in the wrong direction. The two common failure modes:
 
@@ -25,7 +25,7 @@ Neumeier's bridge is the *brand* as something closer to **a gut-feel reputation*
 
 ## Zag — the radical-differentiation test
 
-Neumeier's follow-up, *Zag* <!-- needs-research: confirm year and current edition of "Zag: The Number One Strategy of High-Performance Brands" by Marty Neumeier -->, makes the differentiation argument concrete with the "when everybody zigs, zag" frame: the goal of brand is not to be **better** than the incumbent, which is a losing comparison, but to be **different** in a way that creates a new category the incumbent cannot own. Zag's practical test for a brand is a 17-step "onliness" exercise; the single sentence it tries to produce is:
+Neumeier's follow-up, *Zag* (2006), makes the differentiation argument concrete with the "when everybody zigs, zag" frame: the goal of brand is not to be **better** than the incumbent, which is a losing comparison, but to be **different** in a way that creates a new category the incumbent cannot own. Zag's practical test for a brand is a 17-step "onliness" exercise; the single sentence it tries to produce is:
 
 > Our [category] is the only [who] that [what], for [whom], in [where], who wants [why], during [when], via [how].
 
@@ -41,7 +41,7 @@ A warning: at founding stage, the zag is a hypothesis, not a settled fact. The i
 
 ## Dieter Rams' ten principles — the quality yardstick
 
-Dieter Rams articulated his [ten principles of good design](https://www.vitsoe.com/gb/about/good-design) <!-- needs-research: confirm Vitsoe's current URL for Rams' ten principles page --> at Braun in the 1970s, for industrial products, but the ten principles have survived the translation to software identity work because each one maps to a visual-decision question a Founding Designer actually asks. In Rams' original ordering, with the translation for a brand-identity context:
+Dieter Rams articulated his [ten principles of good design](https://www.vitsoe.com/gb/about/good-design) at Braun in the 1970s, for industrial products, but the ten principles have survived the translation to software identity work because each one maps to a visual-decision question a Founding Designer actually asks. In Rams' original ordering, with the translation for a brand-identity context:
 
 1. **Good design is innovative.** Is the identity doing something the category does not already do, or is it a reskin of the incumbent? ("Innovative" does not mean "novel for novelty's sake" — Rams explicitly cautions against that — it means "earns its place in the category".)
 2. **Good design makes a product useful.** Does the identity help the user find, parse, and navigate the product? A wordmark that is unreadable at 16 px is a failure at this altitude.
@@ -62,7 +62,7 @@ Three public identities worth studying as a Founding Designer, each anchoring a 
 
 ### Airbnb — the full brand-engagement example
 
-Airbnb's 2014 rebrand, led by [DesignStudio](https://design.studio/work/airbnb) <!-- needs-research: confirm DesignStudio's current project URL for Airbnb case study --> with the "Bélo" symbol and the full brand system, is the *maximalist* founding-stage reference — what a company can produce when it has the budget and the maturity to invest in a full identity engagement. The Bélo was designed around the "belong anywhere" positioning and is one of the few modern tech symbols that functions as a meaningful mark (plays as a heart, a location pin, an A, and a human). The full system includes custom type (Cereal), illustration, photography direction, motion, and tone-of-voice work.
+Airbnb's 2014 rebrand, led by [DesignStudio (now Further)](https://www.further.group/work/airbnb) with the "Bélo" symbol and the full brand system, is the *maximalist* founding-stage reference — what a company can produce when it has the budget and the maturity to invest in a full identity engagement. The Bélo was designed around the "belong anywhere" positioning and is one of the few modern tech symbols that functions as a meaningful mark (plays as a heart, a location pin, an A, and a human). The full system includes custom type (Cereal), illustration, photography direction, motion, and tone-of-voice work.
 
 **What a Founding Designer can learn from Airbnb's identity:** the *structure* of a full brand system — type / colour / symbol / illustration / motion / tone — is the complete surface, and if you do not have time for all of it you have to pick which parts to invest in and which to defer. Chapter 02 picks up that scope question directly.
 
@@ -80,7 +80,7 @@ What Stripe gets right for a Founding Designer to study is that **restraint does
 
 ### Linear — the opinionated-minimalist example
 
-Linear's identity sits between Airbnb and Stripe: more opinionated than Stripe, far more restrained than Airbnb. The visual identity is driven by a strong wordmark, a disciplined type scale, a dark-mode-first colour palette, a very specific motion signature (the "orbit" / gradient-sweep marks), and a tone-of-voice that is terse, operator-focused, and confident. [Linear's public writing on their brand and product philosophy](https://linear.app/method) <!-- needs-research: confirm current URL for Linear Method / Linear's public brand-method writing --> is itself part of the brand surface.
+Linear's identity sits between Airbnb and Stripe: more opinionated than Stripe, far more restrained than Airbnb. The visual identity is driven by a strong wordmark, a disciplined type scale, a dark-mode-first colour palette, a very specific motion signature (the "orbit" / gradient-sweep marks), and a tone-of-voice that is terse, operator-focused, and confident. [Linear's public writing on their brand and product philosophy](https://linear.app/method) is itself part of the brand surface.
 
 What Linear gets right for a Founding Designer to study is that **a strong, narrow point-of-view is cheaper to produce and more memorable than a broad, polished one**. Linear does not have illustration, photography, or a mascot; it has a type scale, a dark palette, a motion vocabulary, and a tone. The identity is small — and that smallness is the identity.
 
