@@ -20,13 +20,13 @@ Doing this lab before exercise 02 means the exercise's "write the quickstart con
 - **A fresh shell** — a new terminal window with no vendor env vars pre-set. (The point is to measure the published quickstart against a cold-start reader.)
 - Node 18+ **or** Python 3.10+ installed. (You pick the language the quickstart offers; one is enough per vendor.)
 - Three AI-SDK vendors open in tabs — pick any three that currently issue a free-tier API key without credit card or with a trivial credit. The chapters name several as references:
-  - [Anthropic](https://docs.anthropic.com/) <!-- needs-research: confirm Anthropic docs URL at lab date -->
-  - [OpenAI](https://platform.openai.com/docs) <!-- needs-research: confirm OpenAI docs URL -->
-  - [Resend](https://resend.com/docs) <!-- needs-research: confirm Resend docs URL -->
-  - [Stripe](https://docs.stripe.com/) <!-- needs-research: confirm Stripe docs URL -->
-  - [Supabase](https://supabase.com/docs) <!-- needs-research: confirm Supabase docs URL -->
-  - [Linear](https://linear.app/developers) <!-- needs-research: confirm Linear docs URL -->
-  - [Vercel](https://vercel.com/docs) <!-- needs-research: confirm Vercel docs URL -->
+  - [Anthropic](https://platform.claude.com/docs/)
+  - [OpenAI](https://developers.openai.com/api/docs/overview)
+  - [Resend](https://resend.com/docs)
+  - [Stripe](https://docs.stripe.com/)
+  - [Supabase](https://supabase.com/docs)
+  - [Linear](https://linear.app/developers)
+  - [Vercel](https://vercel.com/docs)
   - **Your own product's quickstart** is also a valid pick for the third slot if it exists.
   - **Pick vendors whose free tier does not require a credit card** where possible; if a card is required, use it only on a vendor you already trust and set a spend cap in the dashboard.
 - About 60 KB of disk for the deliverable. The temp code written during the walkthrough can be deleted afterwards.

@@ -57,7 +57,7 @@ Deliver as copy-pasteable `<script type="application/ld+json">...</script>` bloc
 
 - Write or auto-generate `sitemap.xml` listing every public URL on the site. Each entry has `<loc>` and `<lastmod>`; `<changefreq>` / `<priority>` optional.
 - Write `robots.txt` — `Allow: /`, `Sitemap:` line pointing at the absolute sitemap URL, specific `Disallow:` rules only for crawler-hostile paths (`/admin`, `/api`, `/preview`).
-- Register the site with [Google Search Console](https://search.google.com/search-console) <!-- needs-research: confirm URL -->, submit the sitemap, and screenshot the "success" state.
+- Register the site with [Google Search Console](https://search.google.com/search-console), submit the sitemap, and screenshot the "success" state.
 - Verify neither file accidentally disallows the site (the staging-robots-shipped-to-production failure from [chapter 05](../05-seo-and-og-baseline.md)).
 
 ### Part 5 — the pre-flight checklist (~15 min)
@@ -101,7 +101,7 @@ The exercise is complete when:
 
 ## Stretch goals
 
-- **Automate the OG image generation** via [`@vercel/og`](https://vercel.com/docs/functions/og-image-generation) <!-- needs-research: confirm URL --> or an equivalent — a URL like `/og?title=...&kind=...` returns a dynamic 1200 × 630 image. Integrate into the Next.js stack from [chapter 04](../04-stack-decision.md); test from the page metadata.
+- **Automate the OG image generation** via [`@vercel/og`](https://vercel.com/docs/og-image-generation) or an equivalent — a URL like `/og?title=...&kind=...` returns a dynamic 1200 × 630 image. Integrate into the Next.js stack from [chapter 04](../04-stack-decision.md); test from the page metadata.
 - **Add a `BreadcrumbList` schema** to the docs pages (`/docs` → `/docs/api` → `/docs/api/completions`) and validate it earns the rich-result in the Google Rich Results Test. Argue whether the result is worth maintaining.
 - **Add a `FAQPage` schema** to `/pricing`'s FAQ and validate it renders the rich-result snippet. Measure (with a controlled before/after if possible) whether CTR shifts.
 - **Set up a Lighthouse CI check** that runs on every deploy, reporting Performance / Accessibility / Best Practices / SEO scores against baseline thresholds. Shipping lets you catch regression without manual re-audit.

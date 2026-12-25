@@ -6,16 +6,16 @@ Curated reading, tooling, standards, and vendor documentation for the six chapte
 
 Shape and scope at founding stage:
 
-- [First Round Review — founding-team writing](https://review.firstround.com/) <!-- needs-research: confirm First Round Review URL and locate founding-stage marketing articles -->.
-- [Reforge — Growth Series](https://www.reforge.com/programs/growth-series) <!-- needs-research: confirm Reforge Growth Series URL -->.
-- [a16z — early-stage writing on product-led growth](https://a16z.com/category/software/) <!-- needs-research: confirm a16z category URL -->.
-- [Lenny's Newsletter — marketing-site posts](https://www.lennysnewsletter.com/) <!-- needs-research: confirm URL and locate marketing-site-specific posts -->.
+- [First Round Review — founding-team writing](https://review.firstround.com/).
+- [Reforge — growth and product courses](https://www.reforge.com/) (the former "Growth Series" program has been reorganised; browse the current course catalogue for its successor).
+- [a16z — software tag archive](https://a16z.com/tag/software/).
+- [Lenny's Newsletter](https://www.lennysnewsletter.com/).
 
 Public reference marketing sites (verify live before citing):
 
-- [Linear](https://linear.app/) <!-- needs-research: confirm URL -->.
-- [Vercel](https://vercel.com/) <!-- needs-research: confirm URL -->.
-- [Stripe](https://stripe.com/) <!-- needs-research: confirm URL -->.
+- [Linear](https://linear.app/).
+- [Vercel](https://vercel.com/).
+- [Stripe](https://stripe.com/).
 - [Anthropic](https://www.anthropic.com/) <!-- needs-research: confirm URL -->.
 - [OpenAI](https://openai.com/) <!-- needs-research: confirm URL -->.
 - [Resend](https://resend.com/) <!-- needs-research: confirm URL -->.

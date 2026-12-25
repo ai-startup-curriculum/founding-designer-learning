@@ -18,9 +18,9 @@ Doing this lab before exercise 01 means the exercise's "open three competitor ho
 - A web browser.
 - A plaintext editor.
 - Three homepages open in tabs. The chapters name several live references — treat these as **candidates** that may have changed since authoring; pick whichever three remain live and span the hero-shape taxonomy:
-  - **A demo-first hero** — e.g. [v0](https://v0.app/), [Replicate](https://replicate.com/), [OpenAI](https://openai.com/), [Claude](https://claude.com/product/overview). <!-- needs-research: confirm each URL is live at lab date -->
-  - **A docs-first hero** — e.g. [Stripe](https://stripe.com/), [Resend](https://resend.com/), [Supabase](https://supabase.com/), [Anthropic's API platform](https://claude.com/platform/api). <!-- needs-research: confirm each URL -->
-  - **A video-first hero** — e.g. [Linear](https://linear.app/), [Cursor](https://cursor.com/), [Granola](https://www.granola.ai/). <!-- needs-research: confirm each URL -->
+  - **A demo-first hero** — e.g. [v0](https://v0.app/), [Replicate](https://replicate.com/), [OpenAI](https://openai.com/), [Claude](https://claude.com/product/overview).
+  - **A docs-first hero** — e.g. [Stripe](https://stripe.com/), [Resend](https://resend.com/), [Supabase](https://supabase.com/), [Anthropic's Claude Platform](https://claude.com/platform).
+  - **A video-first hero** — e.g. [Linear](https://linear.app/), [Cursor](https://cursor.com/), [Granola](https://www.granola.ai/).
 - About 60 KB of disk for the deliverable. No `node_modules`.
 
 ## What you will produce

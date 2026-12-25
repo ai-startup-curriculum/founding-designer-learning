@@ -18,9 +18,9 @@ Doing this lab before exercise 05 means the exercise's "apply the baseline to a 
 - A Chromium or Firefox browser with DevTools.
 - A plaintext editor.
 - Access to the three load-bearing validator tools:
-  - [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) <!-- needs-research: confirm Facebook Sharing Debugger URL at lab date --> — renders the OG preview Facebook / LinkedIn / Slack would render; flags missing or too-small `og:image`, mismatched `og:url`.
-  - [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) <!-- needs-research: confirm LinkedIn Post Inspector URL --> — the LinkedIn-specific OG preview; useful because LinkedIn caches aggressively.
-  - [Google Rich Results Test](https://search.google.com/test/rich-results) <!-- needs-research: confirm Google Rich Results Test URL --> — validates JSON-LD schema.org blocks; tells you which rich results Google thinks the page is eligible for. The chapter notes that X / Twitter retired its dedicated card validator in 2022; preview X cards by pasting into the post composer.
+  - [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) — renders the OG preview Facebook / LinkedIn / Slack would render; flags missing or too-small `og:image`, mismatched `og:url`.
+  - [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) — the LinkedIn-specific OG preview; useful because LinkedIn caches aggressively.
+  - [Google Rich Results Test](https://search.google.com/test/rich-results) — validates JSON-LD schema.org blocks; tells you which rich results Google thinks the page is eligible for. The chapter notes that X / Twitter retired its dedicated card validator in 2022; preview X cards by pasting into the post composer.
 - **A target site** to audit. Pick one:
   - (a) Your real founding-stage marketing site.
   - (b) The spike you built in [exercise 04](../exercises/exercise-04-stack-decision-framer-vs-nextjs-vs-hosted-docs.md).
@@ -162,8 +162,8 @@ Reference anchors from [chapter 05](../05-seo-and-og-baseline.md):
 
 Pick three pages from the matrix: the homepage, one secondary page (pricing / docs root / changelog), and one blog or changelog entry (if the site has one). For each:
 
-1. Paste the URL into [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) <!-- needs-research: confirm URL -->. Click "Debug". The debugger renders the OG preview and flags issues (`og:image` below 200 × 200, `og:url` mismatch, `og:type` missing, etc.). Screenshot the preview card and the issues list.
-2. Paste the URL into [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) <!-- needs-research: confirm URL -->. Screenshot the rendered preview.
+1. Paste the URL into [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/). Click "Debug". The debugger renders the OG preview and flags issues (`og:image` below 200 × 200, `og:url` mismatch, `og:type` missing, etc.). Screenshot the preview card and the issues list.
+2. Paste the URL into [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/). Screenshot the rendered preview.
 3. Save the screenshots to `screenshots/fb-<page>.png` and `screenshots/li-<page>.png`.
 4. In the deliverable, paste or link the screenshots and add a one-line note per page naming any divergence between the two validators (LinkedIn caches aggressively — the two can disagree when the page was recently updated).
 
@@ -183,7 +183,7 @@ For the homepage and one secondary page:
 
 1. In DevTools → **Elements** → search for `application/ld+json` to find any JSON-LD blocks.
 2. Copy the content of each `<script type="application/ld+json">` block.
-3. Paste each URL into [Google Rich Results Test](https://search.google.com/test/rich-results) <!-- needs-research: confirm URL -->. Screenshot the result.
+3. Paste each URL into [Google Rich Results Test](https://search.google.com/test/rich-results). Screenshot the result.
 4. In the deliverable, catalogue what is present:
    - `Organization` — is it on the homepage? Does it have `name`, `url`, `logo`, `sameAs`?
    - `WebSite` — is it on the homepage? Does it have `url`, `name`, `publisher` ref?
