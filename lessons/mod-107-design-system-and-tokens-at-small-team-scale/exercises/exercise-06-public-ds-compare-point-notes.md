@@ -22,11 +22,11 @@ Pressure to build a bigger design system than founding stage warrants almost alw
 
 Spend roughly 3 minutes on each of:
 
-- [Shopify Polaris](https://polaris.shopify.com/) <!-- needs-research: confirm current Polaris URL --> — pick the Button page and the Alert page; read the "when to use / when not to use" sections and the content guidelines.
-- [Atlassian Design System](https://atlassian.design/) — browse the [tokens page](https://atlassian.design/tokens/design-tokens) <!-- needs-research: confirm current Atlassian tokens URL -->; note the role-based naming convention.
-- [GitLab Pajamas](https://design.gitlab.com/) <!-- needs-research: confirm current Pajamas URL --> — pick a component page; read how deprecation is documented inline.
-- [Salesforce Lightning Design System](https://www.lightningdesignsystem.com/) <!-- needs-research: confirm current SLDS URL --> — skim the component catalogue (not individual pages — just the list). Note the breadth.
-- [GOV.UK Design System](https://design-system.service.gov.uk/) <!-- needs-research: confirm current GOV.UK Design System URL --> — pick the Input and Error-Message components; read the accessibility and content sections.
+- [Shopify Polaris](https://shopify.dev/docs/api/polaris) — pick the Button page and the Alert page; read the "when to use / when not to use" sections and the content guidelines.
+- [Atlassian Design System](https://atlassian.design/) — browse the [tokens overview](https://atlassian.design/foundations/tokens/design-tokens); note the role-based naming convention.
+- [GitLab Pajamas](https://design.gitlab.com/) — pick a component page; read how deprecation is documented inline.
+- [Salesforce Lightning Design System](https://www.lightningdesignsystem.com/) — skim the component catalogue (not individual pages — just the list). Note the breadth.
+- [GOV.UK Design System](https://design-system.service.gov.uk/) — pick the Input and Error-Message components; read the accessibility and content sections.
 - [Material Design 3](https://m3.material.io/) — browse the [tokens overview](https://m3.material.io/foundations/design-tokens/overview) and the [motion overview](https://m3.material.io/styles/motion/overview).
 - [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/) — pick the Buttons page and the Menus page; note how interaction is described separately from visual style.
 
@@ -124,8 +124,8 @@ The deliverable is complete when:
 
 ## Stretch goals
 
-- **Read a Pajamas MR / issue thread** on a specific component decision (search the [GitLab Pajamas project](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com) <!-- needs-research: confirm current GitLab Pajamas project URL --> for an issue on a component you also ship, like Button or Toast). Summarise the thread in one paragraph; note what was decided and the trade-offs. This is the research exercise behind "transparent decision-making".
+- **Read a Pajamas MR / issue thread** on a specific component decision (search the [GitLab Pajamas project](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com) for an issue on a component you also ship, like Button or Toast). Summarise the thread in one paragraph; note what was decided and the trade-offs. This is the research exercise behind "transparent decision-making".
 - **Pick one Polaris component page and reproduce the one-sentence version.** For your Button or Dialog in Figma, write the when-to-use, when-not-to-use, accessibility note, and content guideline in a single description field. See if it fits; adjust for what fits.
 - **Produce a shadow component inventory** — the list of components you did *not* build because an SLDS browse confirmed you don't need them yet (Breadcrumbs, Combobox, Rating, StepIndicator, DatePicker). This is the "SLDS as check-list" artefact.
 - **Write the two-paragraph email to your founder** titled "Why our design system is smaller than Polaris's", using the compare-point note as evidence. Imagine it is a real conversation; practise the defence.
-- **Find a founding-stage public design system** (there are a few — [Vercel's Geist](https://vercel.com/geist/introduction) <!-- needs-research: confirm current Vercel Geist URL -->, [Resend's docs](https://resend.com/docs) <!-- needs-research: confirm current Resend docs URL and that it contains a design-system surface -->, [Linear's design-system-adjacent writing](https://linear.app/method)) and add an eighth compare-point section. The reference closest to your scale is often the most useful reference.
+- **Find a founding-stage public design system** (there are a few — [Vercel's Geist](https://vercel.com/geist/introduction), [Resend's docs](https://resend.com/docs) <!-- needs-research: confirm current Resend docs URL and that it contains a design-system surface -->, [Linear's design-system-adjacent writing](https://linear.app/method)) and add an eighth compare-point section. The reference closest to your scale is often the most useful reference.

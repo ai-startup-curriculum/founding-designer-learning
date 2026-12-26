@@ -112,7 +112,7 @@ Write a short audit note (3–5 bullets) in the cover page recording the state o
 ## Starter guidance
 
 - **Variables first, components second.** Finishing the primitive variables and the semantic/mode mappings before authoring any component means every component you draw is already token-backed. Starting with components and then "going back and tokenising" produces a library where half the components have raw hex and finding them later is painful.
-- **Use Figma's own [Variables template](https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma) as a shape reference** <!-- needs-research: confirm current Figma variables template URL -->, not as a template to copy. Their examples are deliberately broad; yours should be minimal.
+- **Use Figma's own [Guide to variables](https://help.figma.com/hc/en-us/articles/15339657135383-Guide-to-variables-in-Figma) as a shape reference**, not as a template to copy. Their examples are deliberately broad; yours should be minimal.
 - **If you already have a token file**, author the Figma variables to match the JSON — same names, same hierarchy, same references. Tokens Studio (exercise 04) will keep them in sync; manual sync for this exercise is fine.
 - **The slot pattern is the one worth practising.** Dialog and Card as slot compositions are the hardest components to get right the first time; they are also the ones that save the most work over the next twelve months.
 - **Figma's Dev Mode is live for consumers.** As soon as you publish, an engineer can copy JSX stubs from the library. Spend 5 minutes checking what Dev Mode shows for your Button — if it reads sensibly, you are done; if it shows raw hex and missing variant names, revisit variable usage.

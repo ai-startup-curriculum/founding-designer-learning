@@ -9,7 +9,7 @@ For a real product (your own, a co-founder's, a product you work on, or a well-d
 ## Prerequisites
 
 - Read [chapter 01 — The Lightweight Design System](../01-lightweight-design-system-one-person-can-own.md).
-- Access to a real product codebase (or a public one like [shadcn/ui's example apps](https://ui.shadcn.com/examples) <!-- needs-research: confirm current shadcn examples URL --> or [cal.com's open-source repo](https://github.com/calcom/cal.com) <!-- needs-research: confirm cal.com GitHub URL and that it uses shadcn --> if you do not have one of your own).
+- Access to a real product codebase (or a public one like the [shadcn/ui blocks and components catalogue](https://ui.shadcn.com/blocks) or [Cal's open-source scheduling repo](https://github.com/calcom/cal.com), which is widely studied as a production shadcn-style codebase, if you do not have one of your own).
 - A rough sense of the product's primary surfaces (3–6 pages or flows) — this is the input to the inventory audit.
 
 ## Problem statement

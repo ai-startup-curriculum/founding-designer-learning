@@ -10,7 +10,7 @@ Author the **full token file** for your product in the W3C Design Tokens Format 
 
 - Exercise 02 complete (Figma variables authored, so you know the shape your token file needs to match).
 - Read [chapter 03 — W3C Design Tokens Format](../03-w3c-design-tokens-format.md).
-- A code editor with JSON schema support (VS Code with the [DTCG JSON schema](https://github.com/design-tokens/tooling-schemas) <!-- needs-research: confirm current DTCG tooling-schemas GitHub URL --> installed is pleasant; any editor works).
+- A code editor with JSON schema support (VS Code with the [DTCG community-group specification and schemas](https://github.com/design-tokens/community-group) installed is pleasant; any editor works).
 - A `tokens/` directory in your engineering repo (or a scratch repo you will wire up in exercise 04).
 
 ## Problem statement
@@ -171,6 +171,6 @@ The deliverable is complete when:
 
 - **Author the composite `typography` tokens** in the DTCG draft shape — a `body` token with family + size + weight + line-height all composed. Compare to the separate-primitive approach; pick whichever reads better for your product and defend the choice in the README.
 - **Add density tokens** for a compact variant (a second mode on `space.*` that shrinks every spacing step by one level). Only do this if your product has a clear density need (data-dense dashboard); otherwise skip.
-- **Produce an [Oklch](https://oklch.com/) version of the brand ramp** <!-- needs-research: confirm current oklch.com URL --> alongside the hex version. Document both; note which is the current `$value`. This is a dry run of a modern-colour-space migration.
+- **Produce an [Oklch](https://oklch.com/) version of the brand ramp** alongside the hex version. Document both; note which is the current `$value`. This is a dry run of a modern-colour-space migration.
 - **Set up a GitHub Actions / pre-commit check** that runs a DTCG validator against the token files and fails the build on validation errors. This is the chapter-04 CI hygiene preview.
 - **Write a script that diffs light and dark key sets** and fails if they diverge. This prevents the "I added `color/accent/muted` to light but forgot dark" class of bug.

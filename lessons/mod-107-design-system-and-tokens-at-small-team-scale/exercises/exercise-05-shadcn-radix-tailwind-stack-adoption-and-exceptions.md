@@ -10,7 +10,7 @@ Stand up the **shadcn + Radix + Tailwind stack** in your product's repo, wire it
 
 - Exercise 04 complete (token pipeline working, Tailwind theme wired to CSS variables).
 - Read [chapter 05 — shadcn + Radix + Tailwind Default Stack](../05-shadcn-radix-tailwind-default-stack.md).
-- A Node.js + TypeScript + React app (Next.js 14+ or Vite + React). If you do not have one, [`npx create-next-app@latest`](https://nextjs.org/docs/app/api-reference/cli/create-next-app) <!-- needs-research: confirm current Next.js create-next-app URL --> is a good starting point.
+- A Node.js + TypeScript + React app (Next.js 14+ or Vite + React). If you do not have one, [`npx create-next-app@latest`](https://nextjs.org/docs/app/api-reference/cli/create-next-app) is a good starting point.
 - Tailwind CSS installed and configured (exercise 04 covered this).
 
 ## Problem statement
@@ -158,7 +158,7 @@ Keep the README short — one page. The point is to orient the next designer / e
 - **The design-system catalog page is the fastest audit.** Looking at every primitive at once shows token inconsistencies that are invisible when looking at components one by one.
 - **Deviations are not failures.** The chapter-05 argument is that `shadcn + Radix + Tailwind` is the default *because* it has clear exceptions. Writing the deviation note is engineering, not apology.
 - **Resist authoring custom primitives.** If you find yourself writing a `Checkbox` from scratch because "shadcn's doesn't quite fit", stop. Figure out what specifically doesn't fit; either add a variant, adjust the token, or write down the actual requirement so you can argue it with the next designer. Writing custom primitives is a Series-A cost paid now.
-- **Run the accessibility check.** Install [`eslint-plugin-jsx-a11y`](https://github.com/jsx-eslint/eslint-plugin-jsx-a11y) <!-- needs-research: confirm eslint-plugin-jsx-a11y GitHub URL --> and lint the component files. Install `axe-core` and run it against the catalog page. Both should pass cleanly on a shadcn-based stack; if they flag something, note it — it's one of the few real accessibility regressions you can catch at this stage.
+- **Run the accessibility check.** Install [`eslint-plugin-jsx-a11y`](https://github.com/jsx-eslint/eslint-plugin-jsx-a11y) and lint the component files. Install `axe-core` and run it against the catalog page. Both should pass cleanly on a shadcn-based stack; if they flag something, note it — it's one of the few real accessibility regressions you can catch at this stage.
 
 ## Acceptance criteria
 

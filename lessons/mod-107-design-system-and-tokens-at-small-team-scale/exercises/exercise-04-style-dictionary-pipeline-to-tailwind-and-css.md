@@ -11,7 +11,7 @@ Wire the token file from exercise 03 into a **working Style Dictionary build** t
 - Exercise 03 complete (three `.tokens.json` files in a `tokens/` directory).
 - Read [chapter 04 — The Token Pipeline](../04-tokens-studio-and-style-dictionary-pipeline.md).
 - Node.js 18+ and pnpm (or npm / yarn) installed.
-- A Figma account with the [Tokens Studio](https://tokens.studio/) <!-- needs-research: confirm current Tokens Studio URL --> plugin installed in the library file from exercise 02.
+- A Figma account with the [Tokens Studio](https://tokens.studio/) plugin installed in the library file from exercise 02.
 - A GitHub (or GitLab) repo for the tokens sync; a personal access token with repo scope.
 
 ## Problem statement
@@ -193,7 +193,7 @@ Add a `tokens:verify` script:
 
 In CI (GitHub Actions / GitLab CI), add a job that runs `pnpm tokens:verify`. It should fail if a developer committed a token source change without rebuilding the output, or edited the generated output directly.
 
-Add a pre-commit hook via [husky](https://typicode.github.io/husky/) <!-- needs-research: confirm husky current URL --> or [lefthook](https://github.com/evilmartians/lefthook) <!-- needs-research: confirm lefthook URL -->:
+Add a pre-commit hook via [husky](https://typicode.github.io/husky/) or [lefthook](https://github.com/evilmartians/lefthook):
 
 ```sh
 # .lefthook.yml or husky pre-commit
@@ -214,7 +214,7 @@ Commit the whole pipeline — config, generated output, CI config, pre-commit ho
 - **`outputReferences: true` on CSS is non-negotiable** for theming. Without it, you lose the ability to swap primitives at runtime; the CSS becomes a static dump of resolved values.
 - **The `selector` option is how you put dark-mode tokens under `[data-theme="dark"]`.** The chapter-04 walkthrough covers this; without it, both light and dark get `:root`, which breaks theming.
 - **Commit the generated output.** Founding-stage default (reviewability over cleanliness). The alternative (git-ignore `tokens-light.css`, generate at build time) is cleaner but obscures design-token changes in PR diffs.
-- **If Tokens Studio refuses to sync, check the file format.** The plugin expects specific metadata (`$metadata`, `$themes`) in the JSON. For a round-trip setup, the recommended move is to let Tokens Studio write the initial files (push an empty state from the plugin, then edit the JSON in the repo); alternatively, consult the [plugin's documentation on repo structure](https://docs.tokens.studio/sync-providers/github) <!-- needs-research: confirm Tokens Studio GitHub-sync docs URL -->.
+- **If Tokens Studio refuses to sync, check the file format.** The plugin expects specific metadata (`$metadata`, `$themes`) in the JSON. For a round-trip setup, the recommended move is to let Tokens Studio write the initial files (push an empty state from the plugin, then edit the JSON in the repo); alternatively, consult the [plugin's documentation on GitHub sync](https://docs.tokens.studio/token-storage/remote/sync-git-github).
 - **The round trip is the test.** If editing in Tokens Studio → pushing to GitHub → pulling → `tokens:build` → opening the app in dev mode does not show the change, the pipeline is broken. Debug the pipeline until that round trip is reliable.
 
 ## Acceptance criteria
@@ -232,7 +232,7 @@ The deliverable is complete when:
 ## Stretch goals
 
 - **Add a typography composite output.** Produce a `type-scale.css` with named type classes (`.type-body`, `.type-h1`, etc.) from the typography tokens, so components can use the class instead of composing five Tailwind utilities.
-- **Set up visual-regression smoke tests on the token file.** Build a minimal Storybook (one page per component), take baseline screenshots, fail CI if a token change produces a visual diff. [Chromatic](https://www.chromatic.com/) <!-- needs-research: confirm current Chromatic URL --> is the hosted default; [Loki](https://loki.js.org/) <!-- needs-research: confirm current Loki URL --> is the self-hosted alternative. Scope this to the five most-used components.
+- **Set up visual-regression smoke tests on the token file.** Build a minimal Storybook (one page per component), take baseline screenshots, fail CI if a token change produces a visual diff. [Chromatic](https://www.chromatic.com/) is the hosted default; [Loki](https://loki.js.org/) is the self-hosted alternative. Scope this to the five most-used components.
 - **Produce an accessibility-contrast dashboard** as a side effect of the build. Write a Style Dictionary transform that, for every `color/fg/*` + `color/bg/*` pair, computes the WCAG contrast ratio and writes the result to a JSON report. Fail the build on pairs below 4.5:1 (or 3:1 for large text).
 - **Multi-theme beyond light / dark** — add a `theme/high-contrast` or a `theme/brand-b` set in Tokens Studio and a parallel Style Dictionary build. Prove the pipeline scales beyond two themes. (Then, per chapter 07's scope-defence, actively defer shipping the extra theme to the product.)
 - **Document the round trip as a video or screen recording.** Thirty seconds of "edit here in Figma, see it in the repo, see it in the app." Ship it with the PR as the artefact that convinces the founder the pipeline is worth the setup cost.
