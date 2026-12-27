@@ -6,20 +6,20 @@ Curated reading, tooling, standards, and legal references for the seven chapters
 
 Primary standards:
 
-- [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) <!-- needs-research: confirm current WCAG 2.2 Recommendation URL and version -->. W3C Recommendation, October 2023.
-- [Understanding WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/) <!-- needs-research: confirm current Understanding WCAG 2.2 URL -->. Normative supporting document — criterion-by-criterion explanations with examples.
-- [Techniques for WCAG 2.2](https://www.w3.org/WAI/WCAG22/Techniques/) <!-- needs-research: confirm URL -->. How-to techniques mapping to each criterion.
-- [WCAG 2.2 Quick Reference (How to Meet)](https://www.w3.org/WAI/WCAG22/quickref/) <!-- needs-research: confirm URL -->. Interactive filterable checklist; the designer's daily reference.
+- [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/). W3C Recommendation, October 2023.
+- [Understanding WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/). Normative supporting document — criterion-by-criterion explanations with examples.
+- [Techniques for WCAG 2.2](https://www.w3.org/WAI/WCAG22/Techniques/). How-to techniques mapping to each criterion.
+- [WCAG 2.2 Quick Reference (How to Meet)](https://www.w3.org/WAI/WCAG22/quickref/). Interactive filterable checklist; the designer's daily reference.
 
 Shorter working checklists:
 
-- [WebAIM WCAG 2 Checklist](https://webaim.org/standards/wcag/checklist) <!-- needs-research: confirm current WebAIM WCAG checklist URL -->. The shortest usable checklist.
-- [A11y Project Checklist](https://www.a11yproject.com/checklist/) <!-- needs-research: confirm current A11y Project checklist URL -->. Community-maintained.
-- [Deque WCAG 2.2 Quick Reference](https://www.deque.com/blog/) <!-- needs-research: confirm Deque WCAG 2.2 reference URL -->. Vendor-published.
+- [WebAIM WCAG 2 Checklist](https://webaim.org/standards/wcag/checklist). The shortest usable checklist.
+- [A11y Project Checklist](https://www.a11yproject.com/checklist/). Community-maintained.
+- [Deque blog — accessibility articles](https://www.deque.com/blog/). Vendor-published WCAG commentary.
 
 Contrast tooling:
 
-- [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) <!-- needs-research: confirm URL -->. The default tool.
+- [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/). The default tool.
 - [APCA (Advanced Perceptual Contrast Algorithm)](https://www.myndex.com/APCA/) <!-- needs-research: confirm URL -->. Next-generation contrast under consideration for WCAG 3.0.
 - [Colour Contrast Analyser (TPGi)](https://www.tpgi.com/color-contrast-checker/) <!-- needs-research: confirm current TPGi colour contrast checker URL -->. Desktop app for designers.
 

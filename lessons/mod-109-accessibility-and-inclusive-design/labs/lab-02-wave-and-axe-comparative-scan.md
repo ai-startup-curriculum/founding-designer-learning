@@ -39,15 +39,15 @@ Optional stretch: a fourth-page scan, a Lighthouse cross-check, or a `eslint-plu
 
 Install both, in whichever browser you use day-to-day.
 
-- **WAVE browser extension** — the [WebAIM WAVE extension](https://wave.webaim.org/extension/) <!-- needs-research: confirm current WAVE extension URL --> for Chrome / Edge / Firefox. Click Add; accept the permissions.
-- **axe DevTools browser extension** — the [Deque axe DevTools extension](https://www.deque.com/axe/devtools/browser-extension/) <!-- needs-research: confirm current axe DevTools extension URL --> for Chrome / Edge / Firefox. Click Add; accept the permissions.
+- **WAVE browser extension** — the [WebAIM WAVE extension](https://wave.webaim.org/extension/) for Chrome / Edge / Firefox. Click Add; accept the permissions.
+- **axe DevTools browser extension** — the [Deque axe DevTools extension](https://www.deque.com/axe/devtools/extension/) for Chrome / Edge / Firefox. Click Add; accept the permissions.
 
 Once installed:
 
 - **WAVE** lives in the toolbar as an extension icon; clicking it toggles a right-side overlay plus annotations on the live page.
 - **axe DevTools** lives inside the browser's DevTools panel (right-click → Inspect, then look for an "axe DevTools" tab alongside Elements / Console / Network).
 
-Confirm both load without errors on a known-clean page — [WebAIM's own homepage](https://webaim.org/) <!-- needs-research: confirm URL --> or [The A11y Project](https://www.a11yproject.com/) <!-- needs-research: confirm URL -->. If WAVE shows **thousands** of errors on WebAIM's homepage, something is misconfigured — revisit the extension permissions.
+Confirm both load without errors on a known-clean page — [WebAIM's own homepage](https://webaim.org/) or [The A11y Project](https://www.a11yproject.com/). If WAVE shows **thousands** of errors on WebAIM's homepage, something is misconfigured — revisit the extension permissions.
 
 Create the working file:
 
@@ -191,9 +191,9 @@ Lab date: <YYYY-MM-DD>.
 
 Pick a page you expect to produce a **low** WAVE / axe profile. Good candidates:
 
-- The homepage of [WebAIM](https://webaim.org/) <!-- needs-research: confirm URL --> — accessibility consultancy, their own site is reviewed regularly.
-- The homepage of [The A11y Project](https://www.a11yproject.com/) <!-- needs-research: confirm URL --> — an accessibility-focused community site.
-- The [W3C WAI home](https://www.w3.org/WAI/) <!-- needs-research: confirm current W3C WAI URL --> — the authoring body itself.
+- The homepage of [WebAIM](https://webaim.org/) — accessibility consultancy, their own site is reviewed regularly.
+- The homepage of [The A11y Project](https://www.a11yproject.com/) — an accessibility-focused community site.
+- The [W3C WAI home](https://www.w3.org/WAI/) — the authoring body itself.
 - Your own design-system catalog page or a Radix / shadcn docs page — these are usually closer to clean than a typical product surface.
 
 Run both tools in sequence:
@@ -366,7 +366,7 @@ If any checkbox fails, go back and tighten before counting the lab complete.
 - **Install `eslint-plugin-jsx-a11y` locally** on a scratch React project. Lint a hand-rolled `<div onClick>` component and observe which rules fire. Chapter 03 names `eslint-plugin-jsx-a11y` as the write-time surface; this lab was browser-time. Doing both closes the write-time → CI-time → scan-time loop.
 - **Add Lighthouse to the mix** on the three pages. Open DevTools → Lighthouse → run the Accessibility audit on Mobile. Lighthouse uses axe-core under the hood for the accessibility category but adds performance / SEO / best-practices signals that reinforce the [chapter 06](../06-inclusive-design-beyond-compliance.md) slow-network concerns. Note any Lighthouse finding not surfaced by WAVE or axe standalone.
 - **Pair-cross-check.** If you can pair with a learner, each of you picks three pages independently and then compares. Where you picked different pages but produced the same cheat sheet, the chapter-03 patterns are generalising. Where your cheat sheets differ, the disagreement is the lesson — usually one of you picked pages that over-represent one failure class (e.g., all three heavy on ARIA, no contrast problems; or three marketing pages all with the same WAVE pattern).
-- **Scan a Radix / shadcn docs page.** [radix-ui.com/primitives/docs/components/dialog](https://www.radix-ui.com/primitives/docs/components/dialog) <!-- needs-research: confirm URL --> or [ui.shadcn.com](https://ui.shadcn.com/) <!-- needs-research: confirm URL -->. Compare the findings density against Page 1's clean reference and Page 3's older / pattern-heavy page. The gap is a crude proxy for "what Radix inherits for free" and reinforces chapter 02's foundation argument.
+- **Scan a Radix / shadcn docs page.** [radix-ui.com/primitives/docs/components/dialog](https://www.radix-ui.com/primitives/docs/components/dialog) or [ui.shadcn.com](https://ui.shadcn.com/). Compare the findings density against Page 1's clean reference and Page 3's older / pattern-heavy page. The gap is a crude proxy for "what Radix inherits for free" and reinforces chapter 02's foundation argument.
 - **Draft a one-paragraph "VPAT-row prompt" using the axe citations.** For each distinct WCAG criterion with a Serious or Critical axe finding across the three pages, draft the "Partially Supports / Does Not Support" row as if it were your own product. This is the paper warm-up for exercise 05's gap note and the first-pass VPAT work.
 
 ## What this lab is not

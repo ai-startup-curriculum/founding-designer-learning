@@ -210,7 +210,7 @@ Decoded on: <YYYY-MM-DD>.
 
 ### Step 2 — Decode Pattern 1: Dialog (modal) (~15 min)
 
-Open the [APG Dialog pattern page](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) <!-- needs-research: confirm current APG Dialog modal URL --> and the [Radix Dialog primitive page](https://www.radix-ui.com/primitives/docs/components/dialog) <!-- needs-research: confirm current Radix Dialog URL --> side-by-side.
+Open the [APG Dialog pattern page](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) and the [Radix Dialog primitive page](https://www.radix-ui.com/primitives/docs/components/dialog) side-by-side.
 
 Read the APG page end-to-end once before writing. Then fill in each field in the scaffold against both sources.
 
@@ -289,7 +289,7 @@ Write the Dialog section in the shape above, using the APG page and the Radix pa
 
 ### Step 3 — Decode Pattern 2: Menu Button (dropdown) (~15 min)
 
-Open the [APG Menu Button pattern page](https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/) <!-- needs-research: confirm current APG Menu Button URL --> and the [Radix Dropdown Menu primitive page](https://www.radix-ui.com/primitives/docs/components/dropdown-menu) <!-- needs-research: confirm current Radix Dropdown Menu URL -->.
+Open the [APG Menu Button pattern page](https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/) and the [Radix Dropdown Menu primitive page](https://www.radix-ui.com/primitives/docs/components/dropdown-menu).
 
 Reference anchor from [chapter 02](../02-aria-authoring-practices-and-radix.md) — conversion 2 (DIY menu to Radix Dropdown Menu) names the DIY failures: `<li onClick>` is not keyboard-operable, no arrow-key navigation between items, no Escape to close, no `aria-haspopup` or `aria-expanded` on the trigger.
 
@@ -304,7 +304,7 @@ Fill in the Pattern 2 section against both sources. Emphases to pay attention to
 
 ### Step 4 — Decode Pattern 3: Tabs (manual-activation) (~15 min)
 
-Open the [APG Tabs pattern page](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/) <!-- needs-research: confirm current APG Tabs URL --> and the [Radix Tabs primitive page](https://www.radix-ui.com/primitives/docs/components/tabs) <!-- needs-research: confirm current Radix Tabs URL -->.
+Open the [APG Tabs pattern page](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/) and the [Radix Tabs primitive page](https://www.radix-ui.com/primitives/docs/components/tabs).
 
 Reference anchor from [chapter 02](../02-aria-authoring-practices-and-radix.md) — conversion 3 (DIY tabs to Radix Tabs) names the DIY failures: tabs built from `<div>`, no arrow-key navigation, no `role="tablist"` / `role="tab"` / `role="tabpanel"`, no `aria-selected`, no linkage between tab and panel.
 
@@ -400,7 +400,7 @@ If any checkbox fails, go back and tighten before counting the lab complete.
 
 ## Stretch
 
-- **Decode a fourth pattern.** Pick [Combobox](https://www.w3.org/WAI/ARIA/apg/patterns/combobox/) <!-- needs-research: confirm current APG Combobox URL --> or [Disclosure (collapsible)](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/) <!-- needs-research: confirm current APG Disclosure URL -->. Combobox is the APG pattern chapter 02 flags as one of the most complex — the one where the recommendation is **do not re-implement it; use cmdk or the equivalent**. Decoding it reinforces why: the five extraction points are longer, the keyboard spec is denser, and the focus model (`aria-activedescendant` vs roving tabindex) is a design decision in itself. Note explicitly which cmdk / shadcn Command behaviours match APG Combobox and where they deviate.
+- **Decode a fourth pattern.** Pick [Combobox](https://www.w3.org/WAI/ARIA/apg/patterns/combobox/) or [Disclosure (collapsible)](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/). Combobox is the APG pattern chapter 02 flags as one of the most complex — the one where the recommendation is **do not re-implement it; use cmdk or the equivalent**. Decoding it reinforces why: the five extraction points are longer, the keyboard spec is denser, and the focus model (`aria-activedescendant` vs roving tabindex) is a design decision in itself. Note explicitly which cmdk / shadcn Command behaviours match APG Combobox and where they deviate.
 - **Decode an AI-specific component.** Streaming message bubble, tool-call card, or citation surface — none of which is an APG pattern. For each, write the "**defensible deviation**" paragraph chapter 02 names: which APG pattern it is closest to (Feed? Alert? Disclosure? Dialog?), what the deviation is, and why the deviation is defensible. Link to the [mod-104](../../mod-104-ai-specific-ux-patterns/) and [mod-105](../../mod-105-agent-interaction-and-tool-calling-ux/) chapters that cover the pattern language.
 - **Pair-cross-check.** If you can pair with a learner, each of you decodes the three patterns independently and then compares. Where you disagree on the keyboard spec or the focus model is the lesson — one of you likely read the spec more carefully, or one of you read a Radix-specific nuance and generalised it incorrectly to APG. The APG is the authoritative source; Radix is a specific implementation.
 - **Add the crib sheet to your design-system docs.** Commit `apg-crib-sheet.md` to `docs/design-system/` in your repo. Link it from `DESIGN_SYSTEM.md`'s "accessibility" section. Reference the three spec-reference sentences from the next mod-108 handoff spec that touches a Dialog, Menu, or Tabs component.
