@@ -156,9 +156,9 @@ The SDK is a **vocabulary and a pattern library**, not a design system. Treat it
 
 ### Related references worth knowing
 
-- **[CopilotKit](https://www.copilotkit.ai/)** <!-- needs-research: confirm current CopilotKit URL --> — React SDK for in-app AI copilots; its reference components are a good source of alternative-pattern examples (especially for agent-in-context surfaces).
-- **[LangChain's agent-UX reference patterns](https://langchain.com/)** <!-- needs-research: confirm LangChain URL and specifically that they publish agent-UX reference pattern code --> — more agent-shaped than chat-shaped; useful for the [mod-105](../mod-105-agent-interaction-and-tool-calling-ux/) kind of surfaces.
-- **[Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook)** <!-- needs-research: confirm current Anthropic Cookbook URL --> — more code-oriented than UI-oriented, but the notebooks contain many small-scale UX ideas worth lifting.
+- **[CopilotKit](https://www.copilotkit.ai/)** — React SDK for in-app AI copilots; its reference components are a good source of alternative-pattern examples (especially for agent-in-context surfaces).
+- **[LangChain's Agent Chat UI](https://github.com/langchain-ai/agent-chat-ui)** — reference web app for interacting with LangGraph agents; more agent-shaped than chat-shaped, useful for the [mod-105](../mod-105-agent-interaction-and-tool-calling-ux/) kind of surfaces.
+- **[Claude Cookbooks](https://github.com/anthropics/claude-cookbooks)** — more code-oriented than UI-oriented, but the notebooks contain many small-scale UX ideas worth lifting.
 
 ## The founding-stage discipline — keep the toolchain small
 

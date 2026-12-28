@@ -9,7 +9,7 @@ Ship a **working marketing-site spike** for your product in Framer AI — hero, 
 ## Prerequisites
 
 - Read [chapter 01](../01-the-ai-prototype-portfolio.md) and [chapter 03](../03-lovable-framer-ai-and-artifacts.md).
-- A [Framer](https://www.framer.com/) <!-- needs-research: confirm current Framer URL --> account with Framer AI available.
+- A [Framer](https://www.framer.com/) account with Framer AI available.
 - Your [mod-106 brand sprint](../../mod-106-founding-stage-brand-identity/) outputs — logo, type, colour, voice. Framer AI needs direction; your brand is the direction.
 - A rough positioning statement for the product. One paragraph of "what is this and who is it for".
 
@@ -53,11 +53,11 @@ The Framer AI output is a scaffold; your content design (see [mod-111](../../mod
 
 ### Part 4 — publish and share (~15 min)
 
-- **Set up a custom domain.** If you have one (`yourstartup.com`), point it to Framer per [Framer's domain documentation](https://www.framer.com/help/articles/connect-a-custom-domain/). <!-- needs-research: confirm current Framer custom-domain URL --> If not, publish to `yourstartup.framer.website` for now.
+- **Set up a custom domain.** If you have one (`yourstartup.com`), point it to Framer per [Framer's domain documentation](https://www.framer.com/help/articles/how-to-connect-a-custom-domain/). If not, publish to `yourstartup.framer.website` for now.
 - **Verify SSL** and that the site loads on a cold browser.
 - **Test the wait-list form.** Submit a test entry; confirm it lands in the CMS or your email provider.
 - **Verify mobile.** Open on a real phone. Does the site survive at 375px width?
-- **Run [Lighthouse](https://developer.chrome.com/docs/lighthouse)** <!-- needs-research: confirm current Lighthouse URL --> or [PageSpeed Insights](https://pagespeed.web.dev/) <!-- needs-research: confirm current PageSpeed Insights URL --> against the published URL. Framer sites typically score reasonably well; note any regressions.
+- **Run [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/)** or [PageSpeed Insights](https://pagespeed.web.dev/) <!-- needs-research: confirm current PageSpeed Insights URL --> against the published URL. Framer sites typically score reasonably well; note any regressions.
 
 Capture a screenshot of the live site in both desktop and mobile widths.
 

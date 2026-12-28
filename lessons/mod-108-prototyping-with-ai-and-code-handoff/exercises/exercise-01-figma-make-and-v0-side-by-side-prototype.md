@@ -9,7 +9,7 @@ Produce the **same component** two ways — once via Figma Make (as a Figma fram
 ## Prerequisites
 
 - Read [chapter 01 — The AI-Prototype Portfolio](../01-the-ai-prototype-portfolio.md) and [chapter 02 — Figma Make and Vercel v0](../02-figma-make-and-vercel-v0.md).
-- Access to [Figma](https://www.figma.com/) with [Figma Make](https://help.figma.com/hc/en-us/articles/23955406528279-Guide-to-Figma-Make) <!-- needs-research: confirm current Figma Make guide URL --> available in your plan.
+- Access to [Figma](https://www.figma.com/) with [Figma Make](https://help.figma.com/hc/en-us/articles/31304412302231-Explore-Figma-Make) available in your plan.
 - A [v0.dev](https://v0.dev/) account.
 - Your product's Figma library with variables and components, and your shadcn-stacked repo with tokens (completed [mod-107 exercises 01–05](../../mod-107-design-system-and-tokens-at-small-team-scale/exercises/)).
 
@@ -112,7 +112,7 @@ The deliverable is complete when:
 ## Stretch goals
 
 - **Do the same comparison for a second component** of a different kind — one component is container-shaped (`EmptyState`, `PageHeader`), the other is agent-shaped (`AgentToolCard`, `CitationChip`). Does the right-tool-for-the-job answer change with the component kind? If yes, your decision rule gets a second line.
-- **Add [Figma Code Connect](https://www.figma.com/developers/code-connect) wiring** <!-- needs-research: confirm current Figma Code Connect URL --> so the Figma component shows your shadcn JSX in Dev Mode. Now the two tools' outputs are explicitly connected — the Figma frame knows which code it maps to.
+- **Add [Figma Code Connect](https://help.figma.com/hc/en-us/articles/23920389749655-Code-Connect) wiring** so the Figma component shows your shadcn JSX in Dev Mode. Now the two tools' outputs are explicitly connected — the Figma frame knows which code it maps to.
 - **Share both artefacts with an engineer on your team** and ask them to implement the component from each. Which handoff was faster? Which produced code closer to your codebase's conventions? The engineer's report is a real signal about the handoff value of each tool.
 - **Try the same component in Lovable** (from chapter 03) as a flow. Does the component look different when rendered inside a running three-screen flow than when rendered as a static Figma frame or an isolated v0 sandbox? If yes, flag the change — the context can reveal design decisions a static mock hides.
 - **Write the mini-chapter** for your team's internal design-ops doc — "which prototyping tool, for which component kind, in our repo". Three paragraphs, pinned in the design system docs. The next designer on the team reads it and skips a week of trial-and-error.

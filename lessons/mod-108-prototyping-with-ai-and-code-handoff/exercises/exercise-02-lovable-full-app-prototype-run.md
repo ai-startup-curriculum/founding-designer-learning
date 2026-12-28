@@ -9,7 +9,7 @@ Produce a **whole-flow prototype** of a slice of your product — three or four 
 ## Prerequisites
 
 - Read [chapter 01](../01-the-ai-prototype-portfolio.md) and [chapter 03](../03-lovable-framer-ai-and-artifacts.md).
-- Access to [Lovable](https://lovable.dev/) <!-- needs-research: confirm current Lovable URL --> (or a close equivalent — [Bolt.new](https://bolt.new/) <!-- needs-research: confirm Bolt URL -->, [v0 in app mode](https://v0.dev/), [Replit Agent](https://replit.com/ai) <!-- needs-research: confirm Replit Agent URL --> — each has slightly different properties; name which you're using).
+- Access to [Lovable](https://lovable.dev/) (or a close equivalent — [Bolt.new](https://bolt.new/), [v0 in app mode](https://v0.app/), [Replit Agent](https://replit.com/ai) — each has slightly different properties; name which you're using).
 - A clear idea of the flow you want to prototype (ideally from your [mod-102 discovery work](../../mod-102-discovery-and-small-n-research/) or from a current founder question).
 
 ## Problem statement
@@ -109,6 +109,6 @@ The deliverable is complete when:
 
 - **Share the URL with a real research participant** (if you have a [mod-102 study](../../mod-102-discovery-and-small-n-research/) running) and ask them to complete the primary flow. The usability signal from clicking a real app vs a Figma prototype is noticeably sharper. Write up the top three findings.
 - **Rebuild one flow from the Lovable version against your real stack** — pick the best flow, open your real repo in Cursor, and author the real screens against your tokens and shadcn primitives. Measure the time delta. The exercise shows exactly how much Lovable's shortcut is worth.
-- **Try a second tool** — [Bolt.new](https://bolt.new/) <!-- needs-research: confirm Bolt URL -->, [v0 in app mode](https://v0.dev/), or [Replit Agent](https://replit.com/ai) <!-- needs-research: confirm Replit Agent URL --> — with the same brief. Compare the outputs for your use case. Which tool handled auth best? Which handled visual direction best? Add a paragraph to the reflection note.
+- **Try a second tool** — [Bolt.new](https://bolt.new/), [v0 in app mode](https://v0.app/), or [Replit Agent](https://replit.com/ai) — with the same brief. Compare the outputs for your use case. Which tool handled auth best? Which handled visual direction best? Add a paragraph to the reflection note.
 - **Write the "when to reach for Lovable" paragraph** for your team's design-ops doc. Three sentences: what Lovable is good for, what it is bad for, the decision rule.
 - **Capture the full flow as a frame sequence in Figma** — for the audience that prefers a Figma walkthrough to a URL (investors sometimes do). A Figma file with the Lovable screenshots walks nicely in a slide deck.

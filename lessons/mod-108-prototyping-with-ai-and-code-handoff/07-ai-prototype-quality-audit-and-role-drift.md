@@ -21,7 +21,7 @@ This chapter covers:
 
 ### The framing
 
-Ethan Mollick's book [*Co-Intelligence: Living and Working with AI*](https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/) <!-- needs-research: confirm Penguin Random House URL for Mollick's Co-Intelligence --> (Portfolio / Penguin, 2024) frames AI tools as a collaborator — specifically, a collaborator with four persistent properties:
+Ethan Mollick's book [*Co-Intelligence: Living and Working with AI*](https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/) (Portfolio / Penguin, 2024) frames AI tools as a collaborator — specifically, a collaborator with four persistent properties:
 
 1. **Always invite AI to the table.** The default assumption is that any task benefits from trying the AI first; the outlier is a task where the AI would clearly be worse.
 2. **Be the human in the loop.** The AI's output is one input; your judgement is another. Final decisions are yours.
@@ -174,7 +174,7 @@ Scan 2025–2026 hiring pages at AI startups and a specific pattern is visible:
 
 A few concrete observations from the market (as of late 2026):
 
-- Vercel, Linear, Stripe, Raycast, Figma, and a long tail of smaller AI-native startups all have either a Design Engineer role or an explicit design-engineer expectation in their Founding Designer posts. <!-- needs-research: confirm which of these companies currently have Design Engineer roles or design-engineer expectations in Founding Designer posts; this list is plausible but should be verified against current postings before citing in production work -->
+- Vercel, Linear, Stripe, Raycast, and a long tail of smaller AI-native startups all have either a Design Engineer role or an explicit design-engineer expectation in their Founding Designer posts.
 - The shift is faster at infrastructure-and-developer-tools startups than at consumer products.
 - Pay bands are rising to match; design-engineer roles at seed stage are often paid at senior-engineer levels.
 
