@@ -49,6 +49,15 @@ For **one** of the candidate solutions above, specify the single riskiest load-b
 - **Method.** The specific tool / technique from [chapter 05](../05-research-tool-stack.md)'s tool table (e.g., a Maze unmoderated prompt, a Lookback 30-minute moderated session, a fake-door landing page, a prompt-eval benchmark run). Reference the tool by name — "we'll run a user test" is not a method.
 - **Success / failure conditions.** Both stated in advance, as `N of M` counts per [chapter 04](../04-small-n-analytics-and-session-replay.md)'s small-N discipline. Example: *"Success: 3 of 5 users click through to source on a low-confidence sentence before pasting the summary. Failure: 3 of 5 users delete the low-confidence sentence without clicking through. If 2 of 5 do each, the result is inconclusive and we rerun with a sharper task next week."*
 
+A worked example — the six fields assembled against the action-item opportunity from [chapter 01](../01-continuous-discovery-at-founding-scale.md)'s illustrative sketch, so you can see the shape before you write your own:
+
+- **Opportunity.** *"The summary is good but the action items are generic."*
+- **Solution.** Role-specific action-item templates learned from the first three meetings.
+- **Assumption.** CS managers will accept a role-shaped action item ("follow up with procurement by Friday") unedited more often than a generic one ("follow up with the customer") on the same underlying meeting.
+- **Category.** Desirability — the "accept unedited" behaviour is the proxy signal that the role-shaping is actually worth the model-cost of generating it.
+- **Method.** A [Lookback](https://www.lookback.com/) 30-minute moderated session with three CS-manager participants from the existing design-partner list, each shown the same meeting replayed twice — once with generic action items, once with the role-shaped variant — and asked to walk through their edit behaviour out loud.
+- **Success / failure conditions.** Success: 2 of 3 participants accept at least 2 of 3 role-shaped action items unedited *and* edit at least 2 of 3 generic ones. Failure: acceptance is undifferentiated across the two variants (e.g., both variants fully edited, or both fully accepted). A split result (role-shape wins for one participant, loses for two) is inconclusive — rerun with three new participants and tighter task framing before escalating to build.
+
 ### The evidence stub
 
 For each opportunity, note what evidence *would* justify it. Three sources per opportunity is the target. An opportunity carried on *zero* sources is a hunch; an opportunity carried on *one* source is not yet triangulated per [chapter 04](../04-small-n-analytics-and-session-replay.md) — flag it in the deliverable rather than hide it.
