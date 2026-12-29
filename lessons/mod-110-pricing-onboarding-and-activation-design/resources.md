@@ -6,15 +6,15 @@ Curated reading, tooling, standards, and vendor documentation for the six chapte
 
 Primary references:
 
-- [OpenView — SaaS Benchmarks Report (annual)](https://openviewpartners.com/benchmarks/) <!-- needs-research: confirm current OpenView benchmarks URL; OpenView wound down in 2023, research is now archived or republished under new ownership and the latest edition may be elsewhere -->.
-- [OpenView — Usage-Based Pricing archive](https://openviewpartners.com/usage-based-pricing) <!-- needs-research: confirm current URL for OpenView's usage-based-pricing research post wind-down -->.
-- [Stripe Atlas Guides](https://stripe.com/atlas/guides) <!-- needs-research: confirm Stripe Atlas Guides URL -->.
-- [Stripe Atlas — "How to price your SaaS product"](https://stripe.com/atlas/guides) <!-- needs-research: confirm Stripe Atlas has a specific SaaS-pricing guide and locate the exact URL -->.
-- [Patrick Campbell / ProfitWell / Paddle research](https://www.paddle.com/blog) <!-- needs-research: confirm Paddle has absorbed ProfitWell research and locate current research URL -->.
+- OpenView SaaS Benchmarks Report (annual, co-published with Paddle; OpenView halted new investments in December 2023, and ongoing SaaS-benchmarks research now sits with Paddle / ProfitWell).
+- OpenView usage-based-pricing research (archive; the firm's follow-on research on usage-based pricing has largely moved to Paddle post-wind-down).
+- [Stripe Atlas Guides](https://stripe.com/atlas/guides).
+- [Stripe Atlas — "Pricing low-touch SaaS"](https://stripe.com/guides/atlas/saas-pricing).
+- [Paddle Blog (home of ProfitWell research after Paddle's 2022 ProfitWell acquisition)](https://www.paddle.com/blog).
 
 Pricing page references (live / public, verify before citing):
 
-- [Linear — pricing](https://linear.app/pricing) <!-- needs-research: confirm Linear pricing URL and current structure -->.
+- [Linear — pricing](https://linear.app/pricing).
 - [Vercel — pricing](https://vercel.com/pricing) <!-- needs-research: confirm URL -->.
 - [Stripe — pricing](https://stripe.com/pricing) <!-- needs-research: confirm URL -->.
 - [OpenAI API — pricing](https://openai.com/api/pricing/) <!-- needs-research: confirm URL -->.

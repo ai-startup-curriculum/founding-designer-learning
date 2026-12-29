@@ -13,7 +13,7 @@ This exercise is **the measurement contract, not a growth-strategy exercise.** T
 - Read [chapter 05 — The Analytics Funnel and Cohort Wire](../05-analytics-funnel-and-cohort-wire.md).
 - Exercises 01–04 complete (the surfaces the wiring instruments).
 - An analytics tool account — [PostHog](https://posthog.com/), [Amplitude](https://amplitude.com/), or [Mixpanel](https://mixpanel.com/) — free tier is enough.
-- Access to the product repo so the event-emission lines can be added. If the product does not yet exist, use [v0](https://v0.dev/) <!-- needs-research: confirm --> or [Figma Make](https://www.figma.com/make/) <!-- needs-research: confirm --> to generate a minimal next-14-app with the four pages (pricing, signup, dashboard, upgrade modal) and instrument that.
+- Access to the product repo so the event-emission lines can be added. If the product does not yet exist, use [v0](https://v0.app/) or [Figma Make](https://www.figma.com/make/) to generate a minimal next-14-app with the four pages (pricing, signup, dashboard, upgrade modal) and instrument that.
 - Sample traffic — a seed script, a Playwright flow, or 5 real friends-and-family signups to produce a few hundred events.
 
 ## Problem statement
@@ -31,7 +31,7 @@ A short memo (200–300 words):
 - Which tool — PostHog / Amplitude / Mixpanel — and why.
 - The decision matrix from chapter 05 applied to your product (one-tool-for-everything vs. analytics-first vs. known-already).
 - The things the chosen tool does *not* do well; what you accept giving up.
-- Whether to put [Segment](https://segment.com/) <!-- needs-research: confirm URL --> or [RudderStack](https://www.rudderstack.com/) <!-- needs-research: confirm URL --> in front as a collector. Default is no at founding stage; justify if yes.
+- Whether to put [Segment](https://segment.com/) or [RudderStack](https://www.rudderstack.com/) in front as a collector. Default is no at founding stage; justify if yes.
 
 ### Part 2 — ship the event taxonomy (~45 min)
 
@@ -127,7 +127,7 @@ A short paragraph noting:
 - User-deletion handler on the `user_deleted` event (API calls to the analytics tool).
 - The rule that prompt text is never sent as an event property — only metadata (length, model, latency).
 
-Flag counsel review if unsure. Coordinate with [`ai-privacy-engineer-learning`](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning) <!-- needs-research: confirm peer repo URL --> if the team has one.
+Flag counsel review if unsure. Coordinate with [`ai-privacy-engineer-learning`](https://github.com/ai-governance-curriculum/ai-privacy-engineer-learning) if the team has one.
 
 ## Starter guidance
 

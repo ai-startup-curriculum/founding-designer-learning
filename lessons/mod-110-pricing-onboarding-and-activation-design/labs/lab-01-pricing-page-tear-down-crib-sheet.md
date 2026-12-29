@@ -18,9 +18,9 @@ Doing this lab before exercise 01 means the exercise's "pull three competitor re
 - A web browser.
 - A plaintext editor.
 - Three pricing pages open in tabs. The chapter names several live references — treat these as **candidates** that may have changed since authoring; pick whichever three remain live and span the model-framing taxonomy:
-  - **A usage-based reference** — e.g. [OpenAI API pricing](https://platform.openai.com/docs/pricing), [Anthropic pricing](https://claude.com/pricing), [Replicate pricing](https://replicate.com/pricing). <!-- needs-research: confirm each URL is live at lab date -->
-  - **A seat-based reference** — e.g. [Linear pricing](https://linear.app/pricing), [Notion pricing](https://www.notion.com/pricing), [Figma pricing](https://www.figma.com/pricing/). <!-- needs-research: confirm each URL -->
-  - **A hybrid / flat-with-usage reference** — e.g. [Vercel pricing](https://vercel.com/pricing), [Stripe pricing](https://stripe.com/pricing). <!-- needs-research: confirm each URL -->
+  - **A usage-based reference** — e.g. [OpenAI API pricing](https://developers.openai.com/api/docs/pricing), [Anthropic pricing](https://claude.com/pricing), [Replicate pricing](https://replicate.com/pricing).
+  - **A seat-based reference** — e.g. [Linear pricing](https://linear.app/pricing), [Notion pricing](https://www.notion.com/pricing), [Figma pricing](https://www.figma.com/pricing/).
+  - **A hybrid / flat-with-usage reference** — e.g. [Vercel pricing](https://vercel.com/pricing), [Stripe pricing](https://stripe.com/pricing).
 - About 60 KB of disk for the deliverable. No `node_modules`.
 
 ## What you will produce

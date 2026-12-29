@@ -17,13 +17,13 @@ Doing this lab before exercise 04 means the decision memo's "what hosted and emb
 - Read [chapter 04 — Checkout Integration with Stripe](../04-stripe-checkout-and-elements.md) in full.
 - A Chromium or Firefox browser, able to accept redirects to `checkout.stripe.com`.
 - A plaintext editor.
-- A **Stripe test-mode account** — the free `stripe.com/sign-up` <!-- needs-research: confirm Stripe signup URL at lab date --> dashboard. The account can be brand new; you will not provision production keys, add a real bank account, or activate payouts. Everything in this lab runs in **test mode** (the mode toggle in the Dashboard's top-right; `sk_test_...` and `pk_test_...` keys only).
-- [Stripe's test card numbers](https://docs.stripe.com/testing) <!-- needs-research: confirm Stripe testing docs URL --> open in a second tab — in particular:
+- A **Stripe test-mode account** — the free `dashboard.stripe.com/register` dashboard. The account can be brand new; you will not provision production keys, add a real bank account, or activate payouts. Everything in this lab runs in **test mode** (the mode toggle in the Dashboard's top-right; `sk_test_...` and `pk_test_...` keys only).
+- [Stripe's test card numbers](https://docs.stripe.com/testing) open in a second tab — in particular:
   - `4242 4242 4242 4242` — generic success.
   - `4000 0027 6000 3184` — requires 3DS authentication (SCA challenge).
   - `4000 0000 0000 9995` — insufficient funds (failed-payment flow).
   - `4000 0000 0000 0341` — succeeds on first charge, fails on recurring (dunning simulation).
-- [Stripe Checkout docs](https://docs.stripe.com/payments/checkout) <!-- needs-research: confirm URL --> and [Stripe Customer Portal docs](https://docs.stripe.com/customer-management) <!-- needs-research: confirm URL --> open as scan references.
+- [Stripe Checkout docs](https://docs.stripe.com/payments/checkout) and [Stripe Customer Portal docs](https://docs.stripe.com/customer-management) open as scan references.
 - About 60 KB of disk for the deliverable. **No `node_modules` and no code**; everything runs via the Stripe Dashboard's built-in "preview" / "create test session" surfaces or against the Dashboard-provided demo links. **If your Stripe account version does not expose a one-click test Checkout Session in the Dashboard, the Stripe-hosted `stripe.com/docs/payments/checkout` page includes a live-rendered demo you can walk against with the test cards above** — note that path in Step 2 and continue.
 
 ## What you will produce
@@ -45,7 +45,7 @@ Optional stretch: a receipt-email branding configuration pass, a trial-mode walk
 
 ### Step 1 — Create the Stripe test account and scaffold the file (~10 min)
 
-Sign up at [stripe.com/sign-up](https://stripe.com/sign-up) <!-- needs-research: confirm URL -->. You can skip the "activate your account" / banking-details step — test mode is available immediately without activation. **Verify you are in test mode** via the Dashboard header: the mode toggle in the top-right should read "Test mode" with an orange / warning styling (the exact colour and copy may have shifted since authoring; the key is the explicit test-mode indicator).
+Sign up at [dashboard.stripe.com/register](https://dashboard.stripe.com/register). You can skip the "activate your account" / banking-details step — test mode is available immediately without activation. **Verify you are in test mode** via the Dashboard header: the mode toggle in the top-right should read "Test mode" with an orange / warning styling (the exact colour and copy may have shifted since authoring; the key is the explicit test-mode indicator).
 
 Create a test Product and Price so you have something to check out against:
 
@@ -152,7 +152,7 @@ Create a Stripe-hosted Checkout Session against the test product.
 
 The simplest path, if your Dashboard version exposes it: Dashboard → **Payments** → **Checkout** → **Create test session** (exact navigation may have moved; look for "create a Checkout Session" or "preview checkout"). Pick the test price you created in Step 1. For `success_url` and `cancel_url`, Stripe accepts placeholder URLs in test mode — `https://example.com/success` and `https://example.com/cancel` work.
 
-If that path is not available in your Dashboard: open the [Stripe Checkout product page](https://stripe.com/payments/checkout) <!-- needs-research: confirm --> or the [Checkout docs example](https://docs.stripe.com/payments/checkout) <!-- needs-research: confirm --> — both historically include a live-rendered demo you can walk against using the test cards above. The exact behaviour will be the same as a real Checkout Session; the observation pass is identical.
+If that path is not available in your Dashboard: open the [Stripe Checkout product page](https://stripe.com/payments/checkout) or the [Checkout docs example](https://docs.stripe.com/payments/checkout) — the product page's "Try a demo" link opens a Stripe-hosted demo at `checkout.stripe.dev/checkout` you can walk against using the test cards above. The exact behaviour will be the same as a real Checkout Session; the observation pass is identical.
 
 Walk the hosted Checkout surface end-to-end:
 
@@ -184,7 +184,7 @@ Fill in the "What I still own" list against the six surrounding surfaces chapter
 
 The embedded Checkout path is the same Checkout Session machinery with a different mount — instead of redirecting the user to `checkout.stripe.com`, the session is embedded in your page via a Stripe-served iframe or web component.
 
-The simplest observation path, without writing code: open the [Embedded Checkout docs](https://docs.stripe.com/payments/accept-a-payment?platform=web&ui=embedded-form) <!-- needs-research: confirm URL and whether it exposes a live demo at lab date --> or the [Embedded Checkout product page](https://stripe.com/payments/checkout#embedded) <!-- needs-research: confirm URL --> — Stripe historically includes a live demo of the embedded UI on these pages. Interact with it using the same test cards.
+The simplest observation path, without writing code: open the [Embedded form quickstart](https://docs.stripe.com/checkout/form/quickstart) or the [Stripe Checkout product page](https://stripe.com/payments/checkout) and follow its "Try a demo" link, which renders the embedded Checkout UI you can interact with using the same test cards.
 
 For each of the following, note the specific delta vs. the hosted walkthrough:
 
@@ -238,7 +238,7 @@ Run the remaining two test cards and fill in the four-row test-card findings tab
   - What the Dashboard event stream shows — look for `payment_intent.payment_failed` with the decline reason code.
   - The product design implication — your **failed-payment banner** copy (chapter 04: "Your card was declined — [Update payment method]", not "URGENT: Account suspended!").
 - **`4000 0000 0000 0341` — succeeds on first charge, fails on recurring (dunning simulation).** This card is harder to walk live inside a 75-minute lab because the dunning simulation requires the recurring invoice to fire. Two options:
-  - **Option A (recommended, five minutes).** Walk the first charge with this card; observe `payment_intent.succeeded` and `invoice.paid`. For the recurring fail, read [Stripe's dunning / recovery documentation](https://docs.stripe.com/billing/revenue-recovery/smart-retries) <!-- needs-research: confirm URL --> and note what Stripe does (SmartRetries, email reminders, grace period) rather than walking it live. Fill the table row from the docs + your observation of the first successful charge.
+  - **Option A (recommended, five minutes).** Walk the first charge with this card; observe `payment_intent.succeeded` and `invoice.paid`. For the recurring fail, read [Stripe's dunning / recovery documentation](https://docs.stripe.com/billing/revenue-recovery/smart-retries) and note what Stripe does (SmartRetries, email reminders, grace period) rather than walking it live. Fill the table row from the docs + your observation of the first successful charge.
   - **Option B (stretch, thirty minutes).** Use the Dashboard's **Test clock** feature (`Developers → Test clocks`) to advance time past the billing cycle so the recurring invoice fires. Observe the `invoice.payment_failed` event, the retry schedule, and the eventual `subscription.updated` state change. Fill the table row from live observation.
 - **Generic success recap (`4242 4242 4242 4242`).** You already walked this in Step 2; fill in the row as the baseline reference against which the two failure modes contrast.
 - **SCA / 3DS recap (`4000 0027 6000 3184`).** You already walked this in Step 2; fill in the row as the "Stripe handled the SCA surface for free; here is what the user saw" reference.
@@ -307,7 +307,7 @@ If any checkbox fails, go back and walk the specific surface again before counti
 ## What this lab is not
 
 - **It is not [exercise 04](../exercises/exercise-04-stripe-elements-checkout-integration.md).** Exercise 04 **writes the decision memo** (hosted vs. embedded vs. Elements), **designs the six surrounding surfaces** (pre-checkout, post-checkout, billing settings, failed-payment banner, receipt email, trial-ending reminder), writes the Stripe Dashboard branding handoff doc, lists the analytics events, and writes the compliance paragraph — all for a chosen founding-stage product. This lab **walks Stripe's test-mode surfaces on paper** and produces an observation crib sheet — no decision memo, no surface designs, no shipped artefacts. Doing both means the exercise's "what hosted gives you for free" and "what the product still owns" paragraphs are written from direct observation rather than doc skim.
-- **It is not a Stripe integration tutorial.** The lab does not install the Stripe SDK, write any backend code, configure webhook listeners, or deploy anything. Stripe's own [quickstart docs](https://docs.stripe.com/payments/quickstart) <!-- needs-research: confirm URL --> are the integration tutorial; this lab is one layer upstream of that — the designer-literacy walkthrough that informs what to spec.
+- **It is not a Stripe integration tutorial.** The lab does not install the Stripe SDK, write any backend code, configure webhook listeners, or deploy anything. Stripe's own [quickstart docs](https://docs.stripe.com/payments/quickstart) are the integration tutorial; this lab is one layer upstream of that — the designer-literacy walkthrough that informs what to spec.
 - **It is not production data.** Every step runs in **test mode**. Do not enter a real card number at any point; do not activate the Stripe account's payouts in this lab; do not create real customers or real products. If you accidentally slip to Live mode in the Dashboard, close the tab and re-open in Test mode.
 - **It is not a compliance review.** The lab observes PCI / SCA / tax surfaces but does not establish compliance posture — counsel and the engineering lead own that call. [Chapter 04's](../04-stripe-checkout-and-elements.md) "Tax, compliance, and the regulatory surface" section names what to flag; the lab produces the ground-truth surface observations that inform the flag.
 - **It is not the pricing decision.** The lab does not critique the $20 price point or the Pro / Team tier split used in the test product. Those are deferred decisions ([chapter 06](../06-ownership-boundary-with-gtm.md)). The lab critiques the **checkout surface shape** — what Stripe handles, what the product handles, what the transition between them feels like.
