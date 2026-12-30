@@ -125,8 +125,8 @@ A specific anti-pattern worth naming: **using the brand colour for body-text lin
 - **[Stark](https://www.getstark.co/)** — plugin suite (Figma, FigJam, Sketch, and major browsers) for contrast and accessibility checking directly in the design and review tools.
 - **[Contrast Finder (Tanaguru)](https://contrast-finder.tanaguru.com/)** — suggests the nearest passing colour to a failing pair.
 - **[Leonardo (Adobe)](https://leonardocolor.io/)** — a tool for authoring entire palettes to WCAG contrast targets; produces full ramps that pass by construction.
-- **[Chroma.js](https://gka.github.io/chroma.js/)** <!-- needs-research: confirm current Chroma.js URL --> — a colour-manipulation JavaScript library, useful for generating token ramps programmatically.
-- **Browser DevTools** — [Chrome DevTools](https://developer.chrome.com/docs/devtools/) <!-- needs-research: confirm current Chrome DevTools accessibility pane URL --> and [Firefox DevTools](https://firefox-source-docs.mozilla.org/devtools-user/accessibility_inspector/) <!-- needs-research: confirm current Firefox accessibility-inspector URL --> both report contrast in the computed-style inspector. Use them on the running product, not only on the Figma mocks.
+- **[Chroma.js](https://gka.github.io/chroma.js/)** — a colour-manipulation JavaScript library, useful for generating token ramps programmatically.
+- **Browser DevTools** — [Chrome DevTools](https://developer.chrome.com/docs/devtools/accessibility/reference) and [Firefox DevTools](https://source.firefox.dev/docs/devtools-user/accessibility_inspector/) both report contrast in the computed-style inspector. Use them on the running product, not only on the Figma mocks.
 - **[axe DevTools](https://www.deque.com/axe/devtools/)** — automated accessibility scans including contrast; useful in CI as a regression guard.
 
 The workflow that ships compliant from day one looks like: Leonardo (or equivalent) to author the ramp → tokens in code → Stark / DevTools check in Figma and browser → axe in CI. The alternative (design first, test accessibility later) produces a palette that is 40% non-compliant on the day of the accessibility audit.
@@ -140,9 +140,9 @@ The workflow that ships compliant from day one looks like: Leonardo (or equivale
 - **Charts use shape and pattern, not only hue**, to differentiate series. A dashed line vs. a solid line; a circle marker vs. a square.
 - **Status chips include text**: "Success", "Error", "Pending" — not just green / red / amber circles.
 
-Approximately 8% of men and 0.5% of women have some form of colour-vision deficiency ([Colour Blind Awareness statistics](http://www.colourblindawareness.org/colour-blindness/types-of-colour-blindness/) <!-- needs-research: confirm current Colour Blind Awareness URL and statistics -->); shipping colour-only state encoding is shipping a product that is unreadable to a meaningful fraction of users.
+Approximately 8% of men and 0.5% of women have some form of colour-vision deficiency ([Colour Blind Awareness statistics](https://www.colourblindawareness.org/colour-blindness/types-of-colour-blindness/)); shipping colour-only state encoding is shipping a product that is unreadable to a meaningful fraction of users.
 
-Tools to pressure-test: [Sim Daltonism (macOS)](https://michelf.ca/projects/sim-daltonism/) <!-- needs-research: confirm current Sim Daltonism project URL -->, [Color Oracle](https://colororacle.org/) <!-- needs-research: confirm current Color Oracle URL -->, and [Chrome DevTools's vision-deficiency rendering mode](https://developer.chrome.com/docs/devtools/rendering/apply-effects/) <!-- needs-research: confirm current Chrome Rendering pane URL for CVD simulations -->.
+Tools to pressure-test: [Sim Daltonism (macOS)](https://michelf.ca/projects/sim-daltonism/), [Color Oracle](https://colororacle.org/), and [Chrome DevTools's vision-deficiency rendering mode](https://developer.chrome.com/docs/devtools/rendering/apply-effects/).
 
 ## Encoding the system — tokens, not hex values
 
@@ -192,7 +192,7 @@ The colour system should ship as **design tokens**, not as hex values scattered 
 
 Two layers: **primitive tokens** (the ramps, `--brand-600`, `--neutral-900`) and **role tokens** (`--fg-primary`, `--accent-primary`) that reference the primitives. Components reference *only the role tokens*; primitives are an implementation detail. A rebrand then changes a dozen role-token assignments, not every component.
 
-[`mod-107`](../mod-107-design-system-and-tokens-at-small-team-scale/) picks up the W3C Design Tokens Format Module shape, which authors the same structure in JSON and transforms to CSS variables, SwiftUI colours, and Android XML through [Style Dictionary](https://amzn.github.io/style-dictionary/) <!-- needs-research: confirm current Style Dictionary docs URL -->. At this chapter's altitude, CSS custom properties are enough; the structure is what matters.
+[`mod-107`](../mod-107-design-system-and-tokens-at-small-team-scale/) picks up the W3C Design Tokens Format Module shape, which authors the same structure in JSON and transforms to CSS variables, SwiftUI colours, and Android XML through [Style Dictionary](https://styledictionary.com/). At this chapter's altitude, CSS custom properties are enough; the structure is what matters.
 
 ## Common anti-patterns
 

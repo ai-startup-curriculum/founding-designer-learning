@@ -16,7 +16,7 @@ This chapter is deliberately short. Most of the discipline is in the five chapte
 
 ### Brand architecture
 
-Brand architecture is the system of how a company's sub-brands, product brands, parent brand, and endorsed brands relate. ("Google" as the parent brand; "Google Drive", "Google Docs", "Pixel" as product brands; "NotebookLM" as a sub-brand or standalone depending on the moment.) [Wally Olins's *The Brand Handbook*](https://www.thameshudson.com/the-brand-handbook-9780500514085) <!-- needs-research: confirm current Thames & Hudson page URL and ISBN for Wally Olins's The Brand Handbook --> and [DesignStudio's and Pentagram's public case studies](https://www.pentagram.com/) <!-- needs-research: confirm Pentagram current URL --> are the public references.
+Brand architecture is the system of how a company's sub-brands, product brands, parent brand, and endorsed brands relate. ("Google" as the parent brand; "Google Drive", "Google Docs", "Pixel" as product brands; "NotebookLM" as a sub-brand or standalone depending on the moment.) [Wally Olins's *The Brand Handbook*](https://thamesandhudson.com/olins-the-brand-handbook-9780500514085) and [DesignStudio's and Pentagram's public case studies](https://www.pentagram.com/) are the public references.
 
 Why it is out of scope for the Founding Designer: at founding stage there is one brand. There are not sub-brands, not product families, not endorsed brands. Designing a brand-architecture system for a one-product company is designing for a future that does not yet exist and will not exist in its anticipated form. The right move is to design the one brand well and defer architecture until there is a second brand to architect.
 
@@ -24,7 +24,7 @@ Belongs to: a brand designer or brand-strategy practice at Series B or later, in
 
 ### Naming
 
-Naming — of the company, of a product, of a feature — is its own craft. [Lexicon Branding](https://www.lexiconbranding.com/) <!-- needs-research: confirm current Lexicon Branding URL -->, [Catchword](https://www.catchwordbranding.com/) <!-- needs-research: confirm current Catchword URL -->, and [Interbrand](https://interbrand.com/) are the known commercial practices; [Christopher Johnson's *Microstyle*](https://www.amazon.com/Microstyle-Art-Writing-Little/dp/0393341933) <!-- needs-research: confirm Microstyle current reference, Christopher Johnson, Norton publisher --> is one of the few public naming-craft books. The craft involves linguistics, trademark search, domain availability, international connotation testing, and a distinctive-mark legal analysis.
+Naming — of the company, of a product, of a feature — is its own craft. [Lexicon Branding](https://www.lexiconbranding.com/), [Catchword](https://www.catchwordbranding.com/), and [Interbrand](https://interbrand.com/) are the known commercial practices; [Christopher Johnson's *Microstyle* (W. W. Norton)](https://www.amazon.com/Microstyle-Writing-Little-Christopher-Johnson/dp/039334181X) is one of the few public naming-craft books. The craft involves linguistics, trademark search, domain availability, international connotation testing, and a distinctive-mark legal analysis.
 
 Why it is out of scope: at founding stage the company already has a name (either chosen by the founder or imposed by prior-art constraints), and the cost of re-naming before product-market-fit is proven is almost never worth the benefit. The Founding Designer may surface a naming concern (a name that fails one of the chapter-01 Zag tests, a name that conflicts with a trademarked competitor) but the correct output is a flag to the founder and legal counsel, not an in-house renaming engagement.
 
@@ -32,7 +32,7 @@ Belongs to: a naming firm or a specialist consultant, engaged if and when the fo
 
 ### Deep brand strategy
 
-Brand strategy — the extended discipline that includes positioning-against-competitors, target-audience research, brand-equity measurement, brand personality archetypes, brand story and narrative design, and multi-year brand roadmaps — is a separate practice from brand design. [Marty Neumeier's *Brand Gap*](https://marty.neumeier.com/) <!-- needs-research: confirm Marty Neumeier's current personal / brand-practice URL --> chapter 01 opened on sits inside this discipline; the Founding Designer uses one or two of its frames (zag, the five disciplines) but does not attempt the full practice.
+Brand strategy — the extended discipline that includes positioning-against-competitors, target-audience research, brand-equity measurement, brand personality archetypes, brand story and narrative design, and multi-year brand roadmaps — is a separate practice from brand design. [Marty Neumeier's *Brand Gap*](https://www.martyneumeier.com/) chapter 01 opened on sits inside this discipline; the Founding Designer uses one or two of its frames (zag, the five disciplines) but does not attempt the full practice.
 
 Why it is out of scope: at founding stage the "strategy" is the positioning sentence the founder is using in investor conversations. The positioning is still being discovered through user research (covered in [`mod-102`](../mod-102-discovery-and-small-n-research/)); it is not yet stable enough to anchor a multi-year brand strategy. Pretending otherwise produces a brand strategy deck that is obsolete on the day it is signed off.
 

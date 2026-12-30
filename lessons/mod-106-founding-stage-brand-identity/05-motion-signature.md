@@ -20,7 +20,7 @@ A workable founding-stage primitive set:
 - **Slide in / out (from a direction)** — translate and fade. Modals, side sheets, drawer surfaces, stacked notifications.
 - **Scale in / out** — grow or shrink from a point. Popovers, context menus, "created" confirmations. Almost always paired with a fade.
 - **Expand / collapse** — height (or width) 0 → auto or reverse. Accordion sections, "show more" rows, expandable cards.
-- **Reorder / position** — translate from position A to position B with the rest of the layout filling in. List sorting, drag-and-drop. [FLIP animation](https://aerotwist.com/blog/flip-your-animations/) <!-- needs-research: confirm Paul Lewis's original FLIP post URL --> is the canonical implementation technique.
+- **Reorder / position** — translate from position A to position B with the rest of the layout filling in. List sorting, drag-and-drop. [FLIP animation](https://aerotwist.com/blog/flip-your-animations/) is the canonical implementation technique.
 - **Loading pulse / shimmer** — a repeating low-amplitude animation on a placeholder (see [`mod-104 chapter 04`](../mod-104-ai-specific-ux-patterns/04-streaming-cancel-and-motion-signature.md) for the skeleton / shimmer treatment). The *waiting* animation.
 - **Feedback micro-pulse** — a small scale or opacity shift on a successful action (button press, star-favouriting, copying). Signals "the system heard you".
 - **Streaming cursor / thinking indicator** — the AI-specific primitive: a cursor that blinks or breathes while tokens stream, and a "thinking" indicator (often a breathing dot or gradient shimmer) while the model is pre-stream processing. The chapter's brand-signature decision.
@@ -46,7 +46,7 @@ Motion feels right not because of what animates but because of *how fast* and *w
 
 Three cross-cutting rules:
 
-- **Exits are 50–80% of the duration of their entrances.** An exit that takes as long as the entrance feels slow; a user dismissing a modal expects the modal gone, not escorted out. This is the [Material Design 3 motion](https://m3.material.io/styles/motion/overview) convention <!-- needs-research: confirm current Material 3 motion URL and the exit-shorter-than-enter guidance -->.
+- **Exits are 50–80% of the duration of their entrances.** An exit that takes as long as the entrance feels slow; a user dismissing a modal expects the modal gone, not escorted out. Shorter exits are the convention in major motion systems — see [Material Design 3 motion](https://m3.material.io/styles/motion/overview).
 - **Durations scale with distance.** A 20 px slide at 150 ms looks fine; a 600 px slide at 150 ms is a blur. Longer travel = longer duration.
 - **Never over 600 ms for interactive transitions.** Anything longer either needs a loading state (the transition is implying work is happening), or it is too slow — users notice above 600 ms and begin reading transitions as lag.
 
@@ -64,7 +64,7 @@ Three more specialised curves, used sparingly:
 - **Linear** — no easing. Only correct for continuous indeterminate motions: a streaming cursor blink, a continuous progress bar, a loop that is meant to feel mechanical. Interactive transitions on linear feel robotic; never use linear for enter / exit.
 - **Custom brand curve** — a `cubic-bezier` tuned for your product specifically. Rarely worth the effort at founding stage; the Material three-curve set covers 95% of needs.
 
-[Material Design 3 Motion](https://m3.material.io/styles/motion/easing-and-duration/applying-easing-and-duration) <!-- needs-research: confirm current M3 easing-and-duration page URL -->, [Apple HIG — Motion](https://developer.apple.com/design/human-interface-guidelines/motion), and [Microsoft Fluent Motion](https://fluent2.microsoft.design/motion) <!-- needs-research: confirm current Fluent Motion URL --> are the three big-platform anchors; they converge on the same three-curve set with small cosmetic differences.
+[Material Design 3 Motion](https://m3.material.io/styles/motion/easing-and-duration/applying-easing-and-duration), [Apple HIG — Motion](https://developer.apple.com/design/human-interface-guidelines/motion), and [Microsoft Fluent Motion](https://fluent2.microsoft.design/motion) are the three big-platform anchors; they converge on the same three-curve set with small cosmetic differences.
 
 ### The duration + curve table — the whole motion spec in one view
 
@@ -91,7 +91,7 @@ Every AI product makes a motion-signature decision for the *"model is thinking"*
 [`mod-104 chapter 04`](../mod-104-ai-specific-ux-patterns/04-streaming-cancel-and-motion-signature.md) covered this from the AI-UX angle. Picking up from a brand perspective:
 
 - **A product-specific motion signature is cheaper to produce than a product-specific symbol and carries more brand weight.** A good signature animation becomes recognisable in a loading GIF embedded in a tweet, in a product-launch video, in a demo on a phone across a room. A symbol has to be taught; a motion signature teaches itself because the user watches it repeatedly during normal use.
-- **The current public references in 2025–2026:** the ChatGPT streaming cursor (blinking block), Claude's gradient-shimmer "thinking" pulse <!-- needs-research: confirm exact Claude thinking-state animation and version; it has changed across releases -->, Perplexity's four-dot bounce <!-- needs-research: confirm Perplexity's current loading / thinking animation -->, Gemini's gradient-sweep. Each is recognisable to its user base and connects to the broader brand.
+- **Public references.** Each major AI product ships a distinctive thinking indicator — a blinking cursor, a shimmering gradient, a rotating orbit, a pulsing sparkle — that users learn to recognise. The specific animations shipped by ChatGPT, Claude, Perplexity, and Gemini have each been refreshed within a single year, but the role is stable: a small, continuous motion that identifies the product while the model works.
 - **Trade-offs at founding stage.** A custom "thinking" animation takes a day or two of focused motion work; a generic shimmer takes an hour. The former is a brand-defining investment; the latter is adequate. Most products start with the latter and upgrade when the product is validated. There is no wrong answer here — the wrong answer is to invest six weeks on a thinking animation before the product has an onboarding flow.
 - **The streaming cursor is a separate decision.** The thinking animation ends when tokens start arriving; the streaming cursor animates during the stream. A product can have a signature thinking animation and use a default cursor; or a default thinking state and a custom cursor; or both custom; or neither. The recommended founding-stage default: a tuned blinking cursor (2 or 3 Hz, no fade) and a generic shimmer for thinking, with the option to invest in a custom thinking animation once the product is launched.
 
@@ -101,7 +101,7 @@ At founding stage, three tools cover ~95% of the motion authoring work. Each has
 
 ### Motion One (and Framer Motion) — in-product UI motion
 
-[Motion One](https://motion.dev/) is a small, modern web animation library built on the Web Animations API. [Framer Motion](https://www.framer.com/motion/) <!-- needs-research: confirm current Framer Motion URL; Framer has rebranded Motion several times --> is the React-specific library from the same author with a declarative component API. Use either (or the lower-level Web Animations API directly) for **in-product UI motion** — the entrance / exit / feedback primitives that every component uses.
+[Motion One](https://motion.dev/) is a small, modern web animation library built on the Web Animations API. [Motion (formerly Framer Motion)](https://motion.dev/) is the React-oriented library from the same author with a declarative component API. Use either (or the lower-level Web Animations API directly) for **in-product UI motion** — the entrance / exit / feedback primitives that every component uses.
 
 Reasons to use it:
 
@@ -120,7 +120,7 @@ Reasons to use it:
 - **Portable.** One JSON file plays identically on web, iOS, and Android.
 - **Scalable.** Vector, so no pixel loss at any size.
 - **Small.** JSON compresses well; a complex Lottie is often smaller than the equivalent GIF.
-- **Friendly to the motion-design workflow**: a motion designer works in After Effects (or [Haiku](https://www.haiku.ai/) <!-- needs-research: confirm Haiku Animator current URL and status; Haiku has been through multiple ownership changes -->, or now in [LottieFiles' own authoring tool](https://lottiefiles.com/)) and exports; no code needed from the author side.
+- **Friendly to the motion-design workflow**: a motion designer works in After Effects (or [Haiku Animator (open-sourced on GitHub, no longer actively maintained)](https://github.com/HaikuTeam/animator), or now in [LottieFiles' own authoring tool](https://lottiefiles.com/)) and exports; no code needed from the author side.
 
 Reasons to be careful:
 
@@ -188,7 +188,7 @@ Motion is encoded alongside colour and typography as design tokens. A minimal sh
 
 Two layers: **primitive tokens** (durations and curves) and **role usage** (components reference the tokens). The `prefers-reduced-motion` media-query block collapses motion to effectively-instant across the whole system with a single override — more below.
 
-The W3C Design Tokens Format Module shape, picked up in [`mod-107`](../mod-107-design-system-and-tokens-at-small-team-scale/), extends this to cross-platform motion tokens (iOS `.animation`, Android `Duration`, CSS variables) through [Style Dictionary](https://amzn.github.io/style-dictionary/) <!-- needs-research: confirm Style Dictionary motion-token support --> or similar transformer.
+The W3C Design Tokens Format Module shape, picked up in [`mod-107`](../mod-107-design-system-and-tokens-at-small-team-scale/), extends this to cross-platform motion tokens (iOS `.animation`, Android `Duration`, CSS variables) through [Style Dictionary](https://styledictionary.com/) (which supports the DTCG `duration` and `cubicBezier` token types in v4+) or similar transformer.
 
 ## Accessibility — `prefers-reduced-motion`
 
@@ -199,10 +199,10 @@ The practical rules:
 - **Respect `prefers-reduced-motion: reduce` everywhere.** Users with vestibular disorders, migraine triggers, or attention-related conditions can toggle "reduce motion" in their OS. Your motion system must respond. The CSS media query (see the token block above) is the easiest pattern; it collapses durations to effectively zero and replaces easing with `step-end` so animations snap rather than tween.
 - **Do not just disable motion — replace it.** A motion-reduced user still needs feedback that a state has changed. Instead of a 300 ms slide-in, show the element at final position with a short opacity fade (under 100 ms, which many users with vestibular sensitivity can tolerate). Instead of a scroll-triggered animation, show the element in its final state. The reduced-motion mode should feel decisive, not broken.
 - **Essential motion that cannot be reduced** (a loading indicator — the user has to know something is happening) still minimises amplitude. A pulsing dot can pulse less; a spinning loader can spin slower. Do not disable it outright.
-- **Test with the system setting on.** macOS → Accessibility → Display → Reduce Motion. Windows → Settings → Accessibility → Visual Effects → Animation. iOS → Accessibility → Motion → Reduce Motion. [Chrome DevTools has a Rendering emulation for it](https://developer.chrome.com/docs/devtools/rendering/) <!-- needs-research: confirm current Chrome DevTools emulate-reduced-motion URL -->.
+- **Test with the system setting on.** macOS → Accessibility → Display → Reduce Motion. Windows → Settings → Accessibility → Visual Effects → Animation. iOS → Accessibility → Motion → Reduce Motion. [Chrome DevTools has a Rendering emulation for it](https://developer.chrome.com/docs/devtools/rendering/).
 - **Auto-playing animations over 5 seconds need a pause control.** A hero-video loop on the marketing site needs a pause button, or it needs to auto-pause when out of viewport.
 
-Shipping a product without a `prefers-reduced-motion` handler is both an accessibility defect and — increasingly — a legal risk; the [EU Accessibility Act (EAA)](https://ec.europa.eu/social/main.jsp?catId=1202) <!-- needs-research: confirm current EAA reference URL; deadline for application was 28 June 2025 --> brings WCAG 2.2 AA into enforceable scope for many products in the EU. Deeper accessibility treatment is in [`mod-109`](../mod-109-accessibility-and-inclusive-design/).
+Shipping a product without a `prefers-reduced-motion` handler is both an accessibility defect and — increasingly — a legal risk; the [EU Accessibility Act (EAA)](https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030/european-accessibility-act_en), enforceable since 28 June 2025, brings WCAG 2.1 AA (via EN 301 549) into enforceable scope for many products in the EU. Deeper accessibility treatment is in [`mod-109`](../mod-109-accessibility-and-inclusive-design/).
 
 ## Common anti-patterns
 
