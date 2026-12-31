@@ -16,36 +16,36 @@ Public reference marketing sites (verify live before citing):
 - [Linear](https://linear.app/).
 - [Vercel](https://vercel.com/).
 - [Stripe](https://stripe.com/).
-- [Anthropic](https://www.anthropic.com/) <!-- needs-research: confirm URL -->.
-- [OpenAI](https://openai.com/) <!-- needs-research: confirm URL -->.
-- [Resend](https://resend.com/) <!-- needs-research: confirm URL -->.
-- [Supabase](https://supabase.com/) <!-- needs-research: confirm URL -->.
+- [Anthropic](https://www.anthropic.com/).
+- [OpenAI](https://openai.com/).
+- [Resend](https://resend.com/).
+- [Supabase](https://supabase.com/).
 
 Trust and security surface references:
 
-- [Vercel Trust Center](https://vercel.com/security) <!-- needs-research: confirm URL -->.
-- [Linear Security](https://linear.app/security) <!-- needs-research: confirm Linear security page URL -->.
-- [SOC 2 overview — AICPA](https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services) <!-- needs-research: confirm AICPA SOC URL -->.
-- [GDPR — official text (EU 2016/679)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) <!-- needs-research: confirm URL -->.
+- [Vercel Trust Center](https://vercel.com/security).
+- [Linear Security](https://linear.app/security).
+- [SOC 2 overview — AICPA](https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services).
+- [GDPR — official text (EU 2016/679)](https://eur-lex.europa.eu/eli/reg/2016/679/oj).
 
 ## Chapter 02 — Landing Page Hero and Conversion Pattern
 
 Conversion and hero pattern writing:
 
-- [Julian Shapiro — The Landing Page Guide](https://www.julian.com/guide/growth/landing-pages) <!-- needs-research: confirm URL -->.
-- [Nielsen Norman Group — above-the-fold and homepage research](https://www.nngroup.com/) <!-- needs-research: confirm NN/g has articles on homepage hero patterns and locate URLs -->.
-- [Growth.Design — case studies archive](https://growth.design/case-studies) <!-- needs-research: confirm URL -->.
-- [Reforge — positioning programs](https://www.reforge.com/programs) <!-- needs-research: confirm URL -->.
+- [Julian Shapiro — The Landing Page Guide](https://www.julian.com/guide/startup/landing-pages).
+- [Nielsen Norman Group — above-the-fold and homepage research](https://www.nngroup.com/).
+- [Growth.Design — case studies archive](https://growth.design/case-studies).
+- [Reforge — positioning programs](https://www.reforge.com/programs).
 
 Public reference heroes (demo-first / docs-first / video-first):
 
-- Demo-first — [OpenAI homepage](https://openai.com/) <!-- needs-research: confirm shape at authoring time -->, [v0.dev](https://v0.dev/) <!-- needs-research: confirm -->, [Replicate](https://replicate.com/) <!-- needs-research: confirm -->, [Anthropic / Claude](https://www.anthropic.com/claude) <!-- needs-research: confirm -->.
-- Docs-first — [Stripe](https://stripe.com/) <!-- needs-research: confirm -->, [Resend](https://resend.com/) <!-- needs-research: confirm -->, [Supabase](https://supabase.com/) <!-- needs-research: confirm -->, [Anthropic API](https://www.anthropic.com/api) <!-- needs-research: confirm -->.
-- Video-first — [Linear](https://linear.app/) <!-- needs-research: confirm -->, [Arc Browser](https://arc.net/) <!-- needs-research: confirm -->, [Cursor](https://cursor.com/) <!-- needs-research: confirm -->, [Granola](https://www.granola.ai/) <!-- needs-research: confirm -->.
+- Demo-first — [OpenAI homepage](https://openai.com/), [v0.dev](https://v0.dev/), [Replicate](https://replicate.com/), [Anthropic / Claude](https://www.anthropic.com/claude).
+- Docs-first — [Stripe](https://stripe.com/), [Resend](https://resend.com/), [Supabase](https://supabase.com/), [Anthropic API](https://www.anthropic.com/api).
+- Video-first — [Linear](https://linear.app/), [Cursor](https://cursor.com/), [Granola](https://www.granola.ai/).
 
 Enterprise landing surfaces:
 
-- [Linear Enterprise](https://linear.app/enterprise) <!-- needs-research: confirm URL -->.
+- [Linear Enterprise](https://linear.app/enterprise).
 - [Vercel Enterprise](https://vercel.com/enterprise) <!-- needs-research: confirm URL -->.
 - [Stripe Enterprise](https://stripe.com/enterprise) <!-- needs-research: confirm URL -->.
 
